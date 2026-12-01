@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-01T15:00:02Z",
+  "generated": "2026-12-01T15:01:02Z",
   "source": "semanticscholar:2253396549",
-  "count": 16,
+  "count": 18,
   "papers": [
     {
       "id": "84c65a406994d8d57628f09f1e47b3521196efc9",
@@ -19,6 +19,28 @@
       ],
       "preprint": false,
       "overridden": true
+    },
+    {
+      "id": "eecbc770a0546296df7f30ebd6bac9bfbc7659ec",
+      "title": "CTLink: A Text-Prompted Segmentation Model for Linking Radiology Report Findings to 3D Chest CT Scans",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.31222",
+      "arxiv": "2611.31222",
+      "doi": null,
+      "venues": [],
+      "preprint": true,
+      "overridden": false
+    },
+    {
+      "id": "82495a286b1f98db30646e93851110187db2d130",
+      "title": "Grounding Radiology Reports in 3D Chest CT: Results of the ReXGrounding Challenge",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.23862",
+      "arxiv": "2611.23862",
+      "doi": null,
+      "venues": [],
+      "preprint": true,
+      "overridden": false
     },
     {
       "id": "786a35096b3def0684f70119cece682b4ff43069",
