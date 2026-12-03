@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Citations — December 3, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.subtitle{font-size:.85rem;color:#888;margin-bottom:2.5rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem;margin-bottom:.75rem}
+h2 em{font-style:italic;text-transform:none;font-size:1rem;letter-spacing:0}
+h3{font-size:1.05rem;font-weight:500;margin:0 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.83rem;color:#666;margin-bottom:.5rem}
+.summary{font-size:.95rem;line-height:1.65;margin:.5rem 0}
+.contexts{list-style:none;padding:0;margin:.6rem 0 0}
+.ctx{font-size:.88rem;line-height:1.6;color:#444;background:#fff;border-left:3px solid #d0b0b8;padding:.5rem .9rem;margin-bottom:.4rem;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:.75rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+</style></head><body>
+<h1>New Citations — December 3, 2026</h1>
+<p class="subtitle">7 new citations found via Semantic Scholar</p>
+<h2>Citing: <em>ReXGroundingCT: A 3D Chest CT Dataset for Segmentation of Findings from Free-Text Reports</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.00408" target="_blank">Learning to localize and verify CT findings from radiology reports</a></h3>
+<p class="meta">Hao-Zhe Luo, Zi-Yu Zhou, Meng-Fan Li, P. Grigoropoulos et al. (15 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> ReXGroundingCT ("ReXGround") is the dataset used to evaluate grounding, i.e. how well 3D-DiFocuser localizes findings. Its annotated scans come from both the CT-RATE partitions.</p>
+<ul class='contexts'><li class="ctx">Grounding uses ReXGroundingCT (ReXGround) [33], whose annotated scans are drawn from both CT-RATE partitions.</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.00189" target="_blank">SCoPE: Leveraging Search and Confirmatory Patterns in Eye-Gaze Improves Gaze-Guided Medical Image Analysis</a></h3>
+<p class="meta">M. Glöckler, Hannah Kniesel, Xi Wang, T. Ropinski · 2026</p>
+<p class="summary"><strong>What they say:</strong> For CT data, SCoPE uses ReXGroundingCT as the dataset on which it prioritizes CT slices. It does this by following the XGLASS protocol as applied to ReXGroundingCT.</p>
+<ul class='contexts'><li class="ctx">CT slice prioritization follows the XGLASS protocol on ReXGroundingCT [3].</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2611.36039" target="_blank">Clinical Reports Are Not Image Captions</a></h3>
+<p class="meta">O. F. Durugol, Jia-Yi Wang, Teodora Spasojević, Hadrien Reynaud et al. (10 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> ReXGroundingCT appears to be the benchmark for the paper's zero-shot segmentation of findings described in free text. On the same 50 test cases GLINT-CT used, STAT's query maps (thresholded on cosine similarity tuned on 300 masked training scans) reach a Dice of .137. That is slightly above GLINT-CT (.128) and a U-Net baseline (.127), but well below the supervised VoxTell (.282).
+
+The sentences you gave don't actually show ReXGroundingCT's citation number, so I'm inferring it is the source of these 50 cases and the masked training scans.</p>
+<ul class='contexts'><li class="ctx">GLINT-CT [42] and RadZero3D [40] match one-finding sentences from a language model to patch tokens, and GLINT-CT segments findings zero-shot.</li><li class="ctx">The query maps achieve a Dice score of .137, slightly above GLINT-CT’s .128, but remain well below the supervised VoxTell [47] (.282).</li><li class="ctx">On GLINT-CT’s 50 cases, the U-Net reaches .127, below the query map alone (Tab.</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2611.33958" target="_blank">Where Does Free-Text 3D Grounding Fail? An Error Analysis of Report-Sentence Segmentation in Chest CT</a></h3>
+<p class="meta">Abdullah Arif Sheikh, Kamalaker Dadi, R. Bapi · 2026</p>
+<p class="summary"><strong>What they say:</strong> ReXGroundingCT is credited with making free-text 3D grounding measurable: it pairs report sentences from 3,142 non-contrast chest CTs from CT-RATE with radiologist-drawn 3D masks. The authors use its MICCAI 2026 challenge release, follow its evaluation protocol, and cite it for clinical uses such as linking a report sentence to its lesion, comparing findings at follow-up, flagging sentences with no image evidence, and turning report archives into voxel-level labels without manual contouring.</p>
+<ul class='contexts'><li class="ctx">We follow the challenge evaluation protocol [1].</li><li class="ctx">We use the MICCAI 2026 challenge release of ReXGroundingCT [1], with Metrics.</li><li class="ctx">Clinically, this could let readers jump from a report sentence to the lesion it describes, support comparison of reported findings at follow-up, flag sentences without matching image evidence, and turn report archives into voxel-level labels without manual contouring [1].</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2611.31849" target="_blank">JECT: Addressing the Context Shortcut in Joint-Embedding Predictive Learning for Chest CT</a></h3>
+<p class="meta">Han-Bin Ko, Hong-Jun Choi, Jihun Kim, Young-Gon Kim et al. (6 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> ReX-GroundingCT appears in the list of public, de-identified external datasets. It supplies the finding segmentation masks used in the hidden-finding and readout tests, which check whether the encoder still represents a masked finding (such as a small nodule) or falls back to predicting normal anatomy, the failure the paper calls the "context shortcut."</p>
+<ul class='contexts'><li class="ctx">All external data are public and de-identified: CT-RATE [13] (bridge pretraining, probes, retrieval), ReX-GroundingCT [4] (finding masks for the hidden-finding and readout tests), LUNA16 [28] from LIDC-IDRI [2] via TCIA [10], LUNA25 [26] from the National Lung Screening Trial [25] (CC BY 4.0),…</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2512.14421" target="_blank">LCMem: Latent Consistent Image Memorization Detection</a></h3>
+<p class="meta">Mischa Dombrowski, Felix Nützel, B. Kainz · 2025</p>
+<p class="summary"><strong>What they say:</strong> The LCMem authors use ReXGroundingCT's finding annotations (Baharoon et al.) to sort chest CT slices into those that contain annotated abnormal findings and those that don't. They warn that the "negative" slices aren't guaranteed to be healthy, because ReXGroundingCT's labeling isn't exhaustive.</p>
+<ul class='contexts'><li class="ctx">Note that such “negative” slices are not guaranteed to be healthy, as the labeling process in RexGrounding-CT is not exhaustive [4].</li><li class="ctx">Using RexGrounding-CT annotations from Baharoon et al. [4], we identify and retain slices that either include or exclude abnormal findings.</li></ul>
+</div><hr><h2>Citing: <em>Segment Anything in Medical Images and Videos: Benchmark and Deployment</em></h2><div class="card">
+<h3><a href="https://doi.org/10.1038/s41598-026-68620-5" target="_blank">Boundary aware dual encoder learning for accurate cell segmentation</a></h3>
+<p class="meta">H. Khujamatov, Furkat Safarov, M. Rakhimov, Djurayeva Nigora et al. (8 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> They describe it as MedSAM2, an extension of the Segment Anything line that adapts the architecture to 3D medical volumes and surgical video. They credit it with strong zero-shot transfer across CT, MRI and ultrasound.</p>
+<ul class='contexts'><li class="ctx">Building on this trajectory, MedSAM2 17 further specializes the architecture for 3D medical volumes and surgical video, achieving strong zero shot transfer across CT, MRI, and ultrasound modalities.</li></ul>
+</div>
+</body></html>
