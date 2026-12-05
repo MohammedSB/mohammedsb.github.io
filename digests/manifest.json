@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-12-05",
+      "research": false,
+      "journals": false,
+      "news": true
+    },
+    {
       "date": "2026-12-04",
       "research": false,
       "journals": false,
