@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Citations — December 6, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.subtitle{font-size:.85rem;color:#888;margin-bottom:2.5rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem;margin-bottom:.75rem}
+h2 em{font-style:italic;text-transform:none;font-size:1rem;letter-spacing:0}
+h3{font-size:1.05rem;font-weight:500;margin:0 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.83rem;color:#666;margin-bottom:.5rem}
+.summary{font-size:.95rem;line-height:1.65;margin:.5rem 0}
+.contexts{list-style:none;padding:0;margin:.6rem 0 0}
+.ctx{font-size:.88rem;line-height:1.6;color:#444;background:#fff;border-left:3px solid #d0b0b8;padding:.5rem .9rem;margin-bottom:.4rem;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:.75rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+</style></head><body>
+<h1>New Citations — December 6, 2026</h1>
+<p class="subtitle">13 new citations found via Semantic Scholar</p>
+<h2>Citing: <em>MedSAM2: Segment Anything in 3D Medical Images and Videos</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.06248" target="_blank">Dr. SAM3: Towards Generalizable Text-Prompted 3D Medical Segmentation</a></h3>
+<p class="meta">Sangwoo Youn, Xiaoke Huang, Joonhyuk Seo, Fei Xia et al. (6 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> MedSAM2 is listed alongside SAM-Med3D as one of the works that take SAM's promptable segmentation interface, which MedSAM first adapted to medical images, and extend it beyond 2D. MedSAM2 is credited with the extension to medical videos and 3D volumes; the paper names it only as prior work and makes no specific claims about its results.</p>
+<ul class='contexts'><li class="ctx">MedSAM adapts this interface to medical images [26]; MedSAM2 and SAM-Med3D extend it to videos and volumes [29, 44].</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.04626" target="_blank">Is an AI Agent a Medical Reader? A Controlled Human-Agent Annotation Study for Medical Image Segmentation</a></h3>
+<p class="meta">Lorenzo Borghi, F. Bolelli · 2026</p>
+<p class="summary"><strong>What they say:</strong> MedSAM2 is cited as one of several 3D medical adaptations of promptable segmentation models (with [7, 13, 42]). These models segment an object from prompts such as clicks, boxes or scribbles, and the paper contrasts them with nnInteractive, which accepts prompts in any plane and returns a 3D mask. The second sentence is garbled from text extraction: "[18, 31]" there looks like a range around "25%" of human annotation time saved, not a substantive citation of MedSAM2.</p>
+<ul class='contexts'><li class="ctx">Prompt-able models segment an object from clicks, boxes or scrib-bles [24, 36, 39, 46], with medical variants in 2D [30] and 3D [7, 13, 31, 42]; nnInteractive [17] accepts points, boxes, scribbles and lassos in any plane and returns a 3D mask.</li><li class="ctx">1 Sol saved 25 [18, 31]% of recorded human time on waived for retrospective collection and was released under CC BY 4.0 [5].</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2611.36109" target="_blank">RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?</a></h3>
+<p class="meta">Abdullah Hamdi, Carlos Hinojosa · 2026</p>
+<p class="summary"><strong>What they say:</strong> MedSAM2 is listed as one of the promptable "segment anything" models adapted to medical imaging at scale. It is also named as one of the "foundation" segmenters trained on ever-larger labeled datasets, which is the approach RadContour sets out to avoid. In the appendix, MedSAM2 replaces the frozen MLLM as the tracer in pipeline variants, and the per-organ and per-region scores for those variants are reported next to the published results of trained models.</p>
+<ul class='contexts'><li class="ctx">Promptable “segment any-thing” models [30, 49] were adapted to medicine at scale in MedSAM [38], MedSAM2 [39, 67], SAM-Med3D [58], VISTA3D [21], and nnInteractive [25].</li><li class="ctx">This section gives the per-organ and per-region scores in the layouts of the original protocol [8], with the published numbers of trained models and the variants of our pipeline in which MedSAM2 [39] replaces the MLLM tracer.</li><li class="ctx">The field’s answer has been to curate ever-larger labeled collections and train “foun-dation” segmenters on them [13, 38, 39, 50, 59, 63, 65].</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2611.36242" target="_blank">Do Segmentation Encoders Learn Diagnostic Representations? A Skin-Lesion Classification Study</a></h3>
+<p class="meta">J. Guinea-Pérez, Alessandro Ceressi, A. Fernández García, P. Perdomo-Quinteiro et al. (5 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> MedSAM2 is described as extending the SAM line of work by adapting SAM2 to 3D medical images and videos, using medical-domain fine-tuning to improve segmentation on CT, MRI, PET, ultrasound and endoscopy data. Its medically fine-tuned encoder is then tested as a frozen feature extractor for skin-lesion classification, where it beats the original SAM2 encoder and is compared against DINOv2.</p>
+<ul class='contexts'><li class="ctx">MedSAM2 extends this line of work by adapting SAM2 to 3D medical images and videos, using medical-domain fine-tuning to improve segmentation across CT, MRI, PET, ultrasound, and endoscopy data [10].</li></ul>
+</div><div class="card">
+<h3><a href="https://doi.org/10.3389/fneur.2026.1979682" target="_blank">SAMSeeK: nervous centralis lesion diagnostic report generation via SAM 2 and vision-language models</a></h3>
+<p class="meta">Ye Tian, Lu-Hao Wang, Ya-Hui Kang, Xin-Ming Yang et al. (8 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> With no citation sentences and a cut-off abstract, I can't say exactly what this paper claims about MedSAM2. My best guess: SAMSeeK builds its lesion segmentation on SAM 2, so it probably cites MedSAM2 as prior work adapting SAM 2 to 3D medical images and videos, either as a starting point for its segmentation component or as a baseline to compare against.</p>
+
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2611.35179" target="_blank">Steering to the Point: Cross-Modal Activation Steering for Few-Shot Adaptation of Promptable Segmentation Models</a></h3>
+<p class="meta">Nuren Zhaksylyk, Philipp Christmann, M. Fritz · 2026</p>
+<p class="summary"><strong>What they say:</strong> No citation sentences were available, so this is inferred from the abstract rather than taken from the paper's text. MedSAM2 is most likely cited as an example of a domain-adapted, SAM-style promptable segmentation model for 3D medical images and videos. The point would be that even such medically adapted models stay vulnerable to small distribution shifts, like different imaging protocols or target structures, and that their support for point or click prompts lets one click fix many of those errors.</p>
+
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2608.10635" target="_blank">MedUP: Bridging Medical Understanding and Perception with Adaptive Region Tokens</a></h3>
+<p class="meta">Yuan Wang, Hualiang Wang, Yixin Chen, Song-Tao Jiang et al. (11 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> With no citation sentences available, MedSAM2 is most likely cited as one of the **external segmentors** that Med-VLMs call to get masks. The abstract criticizes this approach because it keeps spatial perception outside the language sequence, so regions can't be read, generated or composed as tokens. That reading comes only from the abstract's wording; the actual citing sentence wasn't available to confirm it.</p>
+
+</div><div class="card">
+<h3><a href="https://doi.org/10.1007/s10278-026-01895-2" target="_blank">AI-Generated Synthetic Panoramic Radiograph for Enhanced Dental Image Analysis</a></h3>
+<p class="meta">Xing-Yu Fu, Xiao-Shuang Li, E. Delamare, Zi-Mo Huang et al. (7 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> MedSAM2 is named as one of several recent medical foundation models, alongside MedSAM and LVM-Med. The authors say these models generalize well across segmentation and classification tasks in many medical imaging modalities.</p>
+<ul class='contexts'><li class="ctx">Recent advances in FMs such as MedSAM [19], Med-SAM2 [29], and LVM-Med [30] have shown strong generalizability across segmentation tasks and classification tasks in a variety of medical modalities [30].</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2410.09210" target="_blank">Cross-Domain Distribution Alignment for Segmentation of Private Unannotated 3D Medical Images</a></h3>
+<p class="meta">Rui Sun, M. Rostami · 2024</p>
+<p class="summary"><strong>What they say:</strong> No citation sentences were available, so this is an inference from the abstract, not a quote. MedSAM2 is most likely cited as a recent foundation model ("segment anything") for 3D medical image and video segmentation. It probably serves as background or an alternative approach that still depends on large annotated datasets or user prompts. The authors' source-free unsupervised domain adaptation method is meant to avoid that dependence when target 3D data is private and unannotated.</p>
+
+</div><hr><h2>Citing: <em>State-of-the-Art Text-Prompted Medical Segmentation Models Struggle to Ground Chest CT Findings</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2611.33958" target="_blank">Where Does Free-Text 3D Grounding Fail? An Error Analysis of Report-Sentence Segmentation in Chest CT</a></h3>
+<p class="meta">Abdullah Arif Sheikh, Kamalaker Dadi, R. Bapi · 2026</p>
+<p class="summary"><strong>What they say:</strong> They cite it as evidence that label-prompted medical segmentation foundation models mostly fail at free-text 3D grounding of chest CT findings, the ReXGroundingCT report-sentence segmentation task. They contrast this with VoxTell, which encodes free text with a large language-model encoder and leads the public benchmark.</p>
+<ul class='contexts'><li class="ctx">Label-prompted foundation models largely fail on it [7], whereas VoxTell [8], which embeds free text with a large language-model encoder, leads the public benchmark 1 .</li></ul>
+</div><hr><h2>Citing: <em>ReXrank: A Public Leaderboard for AI-Powered Radiology Report Generation</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.02892" target="_blank">AdaOPD: Mitigating Language-Style Gap in On-Policy Distillation for Medical VLM Post-Training</a></h3>
+<p class="meta">Cheng Wan, Chen-Jun Li, Hao-Miao Chen, Rachit Saluja et al. (7 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> ReXrank is the public benchmark where chest X-ray report generators such as MAIRA-2, CheXagent, LLaVA-Rad and UniRG-CXR are compared. Its test splits are used for evaluation: the MIMIC-CXR test set, scored on the 1,624 studies whose reference has both findings and impression, and the external IU X-ray test set of 590 studies, each using ReXrank's key frontal image.</p>
+<ul class='contexts'><li class="ctx">The test sets are ReXrank’s [47]: MIMIC-CXR test, of which we score the 1,624 studies whose reference has both findings and impression, and IU X-ray test (590 studies from Indiana University), with ReXrank’s key frontal image.</li><li class="ctx">Chest X-ray report generators such as MAIRA-2 [4], CheXa-gent [5], LLaVA-Rad [44] and UniRG-CXR [17] are trained on large report corpora and are compared on ReXrank [47]; medical VQA models are increasingly post-trained with RL [16, 21, 25].</li><li class="ctx">Reports are tested on ReXrank’s MIMIC-CXR test set [47] and on the external IU X-ray set [7], VQA on PMC-VQA, MedXpertQA [49] and the health-and-medicine subjects of MMMU [43] (MMMU-H&amp;M; Sec.</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2611.35399" target="_blank">Learning Entity-Informed Token Weights for Local Vision-Language Pretraining in Chest X-rays</a></h3>
+<p class="meta">Kang Liu, Zhuo-Qi Ma, Kun Xie, Yunan Li et al. (8 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> ReXrank is used as the evaluation protocol for report generation, combining lexical and clinically oriented metrics, including 1/RadCliQ-v1. Its ReXRank-MIMIC subset, 2,347 studies from the MIMIC-CXR test set, serves as a benchmark for measuring report-generation quality, peak GPU memory and per-sample inference time.</p>
+<ul class='contexts'><li class="ctx">Following ReXRank [44], we report 1 / RadCliQ - V1 .</li><li class="ctx">Following the ReXRank [44] protocol, report generation performance is assessed using both lexical and clinically oriented metrics.</li><li class="ctx">…by task-specific prediction heads. b , Peak GPU memory consumption and average inference time per sample for report generation on the ReXRank-MIMIC [44] test subset ( n = 2 , 347 ). c, Quantitative comparison of report generation performance across ReXRank-MIMIC ( n = 2 , 347 ), CheXpert Plus ( n…</li></ul>
+</div><hr><h2>Citing: <em>Evaluating General Purpose Vision Foundation Models for Medical Image Analysis: An Experimental Study of DINOv2 on Radiology Benchmarks</em></h2><div class="card">
+<h3><a href="https://doi.org/10.21203/rs.3.rs-10817915/v1" target="_blank">A Fine-Grained Benchmark for Ophthalmic Foundation Models with Point-Based Classification and Retrieval</a></h3>
+<p class="meta">Hyunmin Kim, Michael Grün, R. Jonas, Heesuk Kim et al. (40 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> They cite it, as reference 24, as earlier evidence from medical imaging that general-purpose vision foundation models like DINOv2 can perform comparably to specialized models on radiology benchmarks. They use it to support the claim that such models can be competitive in medicine, including ophthalmology, alongside recent ophthalmology comparisons that reached the same conclusion.</p>
+<ul class='contexts'><li class="ctx">Previous evaluations in the medical ﬁeld, including ophthalmology, have reported that general-purpose foundation models can achieve comparable performance, 24 and recent head-to-head comparisons in ophthalmology have reached similar conclusions.</li></ul>
+</div>
+</body></html>
