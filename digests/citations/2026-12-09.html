@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Citations — December 9, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.subtitle{font-size:.85rem;color:#888;margin-bottom:2.5rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem;margin-bottom:.75rem}
+h2 em{font-style:italic;text-transform:none;font-size:1rem;letter-spacing:0}
+h3{font-size:1.05rem;font-weight:500;margin:0 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.83rem;color:#666;margin-bottom:.5rem}
+.summary{font-size:.95rem;line-height:1.65;margin:.5rem 0}
+.contexts{list-style:none;padding:0;margin:.6rem 0 0}
+.ctx{font-size:.88rem;line-height:1.6;color:#444;background:#fff;border-left:3px solid #d0b0b8;padding:.5rem .9rem;margin-bottom:.4rem;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:.75rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+</style></head><body>
+<h1>New Citations — December 9, 2026</h1>
+<p class="subtitle">6 new citations found via Semantic Scholar</p>
+<h2>Citing: <em>CRIMSON: A Clinically-Grounded LLM-Based Metric for Generative Radiology Report Evaluation</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.10377" target="_blank">Agreement of chest CT report metrics with radiologist-adjudicated errors</a></h3>
+<p class="meta">Han-Bin Ko, Rong Yang, Ji-Young Lee, D. Lee et al. (5 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> CRIMSON was run using its authors' released open-weight fine-tuned MedGemma judge checkpoint, and its predicted error count was used as the metric rather than its aggregate score, because that aggregate score counterintuitively *rose* rather than fell as the number of radiologist-adjudicated errors increased. Additionally, CRIMSON (like GREEN) counts normal statements as findings, which differs from the standard used in the citing paper.</p>
+<ul class='contexts'><li class="ctx">[1, 18, 19] Chest CT reports describe more findings in a larger vocabulary, and metrics built on chest radiograph label sets, such as F1CheXbert, cover only part of that content.</li><li class="ctx">The standards also differ on normal statements, which GREEN counts as findings[19] and our standard does not.</li><li class="ctx">CRIMSON[19] was run from the released open-weight judge checkpoint of its authors, a fine-tuned MedGemma model,[37] and is represented by its predicted error count, because its aggregate score rose rather than fell with the number of adjudicated errors (Supplementary Table 1).</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.10040" target="_blank">MAGFIND-CXR: A Multi-Task VLM for Multi-View Grounding of Findings and Anatomy in Chest X-rays</a></h3>
+<p class="meta">Pablo Messina, Andrés Villa, Karen Sánchez, J. Alcázar et al. (9 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> CRIMSON is used as an evaluation metric in the citing paper, run specifically with OpenAI's GPT-5, and applied to assess generated radiology reports in both main and supplementary results tables (Tables 5 and S19).</p>
+<ul class='contexts'><li class="ctx">In training, 30% of draws take the evaluation path below, and the others are augmented with CLAHE (clip limit drawn from [1 , 4] , p = 0 .</li><li class="ctx">CRIMSON [1] (Tables 5 and S19) runs with OpenAI’s GPT-5.</li><li class="ctx">Metrics: CRIMSON [1] (GPT-5.</li></ul>
+</div><hr><h2>Citing: <em>ReXGroundingCT: A 3D Chest CT Dataset for Segmentation of Findings from Free-Text Reports</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.11265" target="_blank">MedGRES: Generalized Referring Expression Segmentation of Anatomy in CT and MRI</a></h3>
+<p class="meta">Chiara Albisani, Giulia Manno, Martina Tuccio, Francesco Correnti et al. (9 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> No context snippets are available showing what the citing paper says about ReXGroundingCT, so the specific claims or findings attributed to that work cannot be determined from the provided information.</p>
+
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.06672" target="_blank">CT Reasoning with Fewer Visual Tokens through Adaptive 3D Inspection</a></h3>
+<p class="meta">Zhi-Peng Tang, Wu-Ao Liu, Ben Wang, Jia-Qing Yu et al. (9 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> The citing paper uses ReXGroundingCT (alongside LIDC-IDRI) as one of the two training datasets for their main model, referring to it simply as "ReX."</p>
+<ul class='contexts'><li class="ctx">We train our main model on LIDC-IDRI (LIDC) [4] and ReXGroundingCT (ReX) [5].</li></ul>
+</div><hr><h2>Citing: <em>Segment Anything in Medical Images and Videos: Benchmark and Deployment</em></h2><div class="card">
+<h3><a href="https://doi.org/10.36227/techrxiv.173387978.85520380/v1" target="_blank">OHIF-SAM2: Accelerating Radiology Workflows with Segment Anything Model 2</a></h3>
+<p class="meta">Jaeyoung Cho, Aditya Rastogi, Jing-Yun Liu, P. Vollmuth et al. (5 authors) · 2024</p>
+<p class="summary"><strong>What they say:</strong> The work is cited as one of several early studies demonstrating that SAM2 can be effectively adapted for 3D medical imaging, and it is also noted as one of the existing SAM2-based tools that have already emerged, though only a few of these (like the presented OHIF-SAM2) incorporate a web-based medical imaging viewer.</p>
+<ul class='contexts'><li class="ctx">Early research has already demonstrated that SAM2 can also be effectively adapted for 3D medical imaging [16,13,6,3].</li><li class="ctx">Although several SAM2-based tools have already emerged [6,14,10], only a few incorporate a web-based medical imaging viewer, such as OHIF Viewer [17].</li></ul>
+</div><hr><h2>Citing: <em>ReXrank: A Public Leaderboard for AI-Powered Radiology Report Generation</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.08974" target="_blank">Region-aware Hilbert-ordered Vision Mamba for radiology report generation</a></h3>
+<p class="meta">Khan Ziaullah, Md Ariful Islam Mozumder, Rashadul Islam Sumon, Hee-Cheol Kim · 2026</p>
+<p class="summary"><strong>What they say:</strong> Baseline scores used for comparison in the paper are sourced from the original papers and ReXrank [53], indicating that ReXrank serves as a reference leaderboard for obtaining standardized performance benchmarks of radiology report generation methods.</p>
+<ul class='contexts'><li class="ctx">Baseline scores are from the original papers and ReXrank [53].</li></ul>
+</div>
+</body></html>
