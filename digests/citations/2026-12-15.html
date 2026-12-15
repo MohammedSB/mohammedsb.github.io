@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Citations — December 15, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.subtitle{font-size:.85rem;color:#888;margin-bottom:2.5rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem;margin-bottom:.75rem}
+h2 em{font-style:italic;text-transform:none;font-size:1rem;letter-spacing:0}
+h3{font-size:1.05rem;font-weight:500;margin:0 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.83rem;color:#666;margin-bottom:.5rem}
+.summary{font-size:.95rem;line-height:1.65;margin:.5rem 0}
+.contexts{list-style:none;padding:0;margin:.6rem 0 0}
+.ctx{font-size:.88rem;line-height:1.6;color:#444;background:#fff;border-left:3px solid #d0b0b8;padding:.5rem .9rem;margin-bottom:.4rem;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:.75rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+</style></head><body>
+<h1>New Citations — December 15, 2026</h1>
+<p class="subtitle">4 new citations found via Semantic Scholar</p>
+<h2>Citing: <em>CRIMSON: A Clinically-Grounded LLM-Based Metric for Generative Radiology Report Evaluation</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.18376" target="_blank">Calibrating the weight of normal and abnormal findings in radiology report evaluation</a></h3>
+<p class="meta">L. Buess, Tri-Thien Nguyen, Hannah Schuster, P. A. Pérez-Toro et al. (6 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> CRIMSON is used as a baseline LLM-based metric, alongside RadMatch, and as the source of the radiologist-labelled RadJudge benchmark. A RadJudge case is used to illustrate why normal and abnormal findings need different weights: one candidate report leaves out a nodule and the other leaves out normal findings. CRIMSON is also grouped with benchmarks that mostly provide error counts, quality ratings or preferences, and its distilled MedGemma 4B model is described as able to run locally, though its training annotations are not public.</p>
+<ul class='contexts'><li class="ctx">2 for CRIM-SON [1] and Claude Opus 4.8 for RadMatch [35].</li><li class="ctx">( a) RadJudge example [1]: Candidate 1 omits the nodule (red), whereas Candidate 2 omits the normal findings (green).</li><li class="ctx">CRIM-SON’s distilled MedGemma 4B runs locally, but its training annotations are not public [1].</li></ul>
+</div><hr><h2>Citing: <em>ReXGroundingCT: A 3D Chest CT Dataset for Segmentation of Findings from Free-Text Reports</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.18862" target="_blank">LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models</a></h3>
+<p class="meta">T. Danielou, Antoine Saporta, P. Manceron, Corentin Dancette · 2026</p>
+<p class="summary"><strong>What they say:</strong> Without any citation sentences, this is my best inference from the abstract: ReXGroundingCT is likely cited as an existing text-grounded 3D CT segmentation benchmark that pairs free-text report findings with 3D chest CT lesion masks. The authors probably group it with benchmarks that prompt with whole reports or report findings. Those benchmarks never isolate whether a model uses the stated lesion location, which is the gap LesionCompass is built to test.</p>
+
+</div><hr><h2>Citing: <em>MedSAM2: Segment Anything in 3D Medical Images and Videos</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.18150" target="_blank">Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding</a></h3>
+<p class="meta">Jun-Tao Jiang, Wen-Qi Zhong, Guangyu Guo, Yi-Ming Huang et al. (12 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> MedSAM2 is one of three frozen visual teachers in HiPPO's heterogeneous teacher pool, alongside DINOv3-H+ and BiomedCLIP, with the HuluMed-4B VLM as a fourth teacher. HiPPO uses features from the last stage of MedSAM2's Hiera image encoder and skips the memory-attention module, so no prompts or temporal context are used. In an ablation, removing MedSAM2 lowers the student's AUC from about 90 (the exact figure is cut off in the excerpt), which suggests it contributes localization knowledge the other teachers don't.</p>
+<ul class='contexts'><li class="ctx">For MedSAM2, we take features from the last stage of its Hiera image encoder and bypass the memory-attention module, so no prompt or temporal context is used.</li><li class="ctx">The pool comprises three visual teachers, DINOv3-H+, BiomedCLIP, and MedSAM2, and one medical VLM, HuluMed-4B, which supplies the privileged semantic target detailed in App.</li><li class="ctx">Removing MedSAM2 reduces AUC from 90 .</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.18696" target="_blank">Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets</a></h3>
+<p class="meta">Hallee E. Wong, Etienne Chollet, Neel Dey, Andrew Hoopes et al. (6 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> MedSAM2 is cited as one of several interactive segmentation methods that predict masks from user clicks, scribbles, or bounding boxes, which makes each volume faster to label. The paper lists it only as an example of this category and makes no specific claims about its results or design.</p>
+<ul class='contexts'><li class="ctx">Interactive segmentation methods [100, 115, 145, 221] predict masks from user-provided clicks, scribbles, and bounding boxes, making each volume faster to label.</li></ul>
+</div>
+</body></html>
