@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>arXiv Digest — December 15, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.cats{font-size:.82rem;color:#888;margin-bottom:2rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem}
+h3{font-size:1.05rem;font-weight:500;margin:1.5rem 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.85rem;color:#666;margin-bottom:.4rem}
+.tags{margin:.1rem 0 .6rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:500;background:#f0e6e9;color:#800020;padding:.12em .55em;border-radius:999px;margin:0 .3rem .3rem 0;letter-spacing:.02em}
+.label{font-weight:600;color:#444}
+.field{margin:.4rem 0;font-size:.95rem;line-height:1.65}
+.abstract{font-size:.93rem;line-height:1.7;color:#333;background:#fff;padding:1rem;border-left:3px solid #e0e0e0;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:1rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.card.journal{border-left:3px solid #800020}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+code{font-size:.85em;background:#f0f0f0;padding:.1em .3em;border-radius:3px}
+</style></head><body>
+<h1>arXiv Digest — December 15, 2026</h1>
+<p class="cats">Categories: cs.CV, cs.LG, cs.AI, cs.CL, eess.IV</p>
+<h2>Top Medical AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.21761" target="_blank">Diagnose Before Reporting: Anatomy-Guided Diagnostic Priors for 3D Chest CT Report Generation</a></h3>
+<p class="meta">Jiawei Chen, Yiming Shi, Pengcheng Shi, Yunhan Fang et al. (8 authors) &nbsp;·&nbsp; <code>2612.21761</code></p>
+<p class="tags"><span class="tag">Radiology Report Generation</span><span class="tag">3D Chest CT</span><span class="tag">Vision-Language Models</span></p>
+<p class="field"><span class="label">TL;DR:</span> A diagnose-before-reporting pipeline uses anatomy-aware 3D diagnostic priors to make chest CT reports miss fewer findings and describe them less vaguely.</p><p class="field"><span class="label">Problem:</span> Reports generated from 3D CT often leave out clinically important findings or describe them vaguely, which limits their clinical value.</p><p class="field"><span class="label">Method:</span> An anatomy-aware 3D classifier is first trained on the CT-RATE training split. It aligns anatomical regions of interest with target clinical findings to capture localized diagnostic context. Its predictions then serve as diagnostic priors that guide the report generator, separating detecting findings from writing them up.</p><p class="field"><span class="label">Results:</span> The method is reported to improve both how many clinical findings are covered and how specific the generated CT reports are compared with direct report generation. The truncated abstract gives no exact numbers.</p><p class="field"><span class="label">Why it matters:</span> This is squarely on 3D CT report generation and on anatomically grounding findings. The anatomy-to-finding alignment idea and the CT-RATE setup are directly comparable to grounding work on 3D CT.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.21321" target="_blank">Sequential Reasoning in Ophthalmology using Large Language Models</a></h3>
+<p class="meta">Fares Antaki, Sean T. Berkowitz, Ariel Yuhan Ong, Mertcan Sevgi et al. (12 authors) &nbsp;·&nbsp; <code>2612.21321</code></p>
+<p class="tags"><span class="tag">Clinical LLM Agents</span><span class="tag">Sequential Diagnosis</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="field"><span class="label">TL;DR:</span> Nine LLMs and a role-structured MAI-DxO-style multi-agent orchestrator are tested on 100 ophthalmology vignettes that were converted into sequential, information-gathering encounters.</p><p class="field"><span class="label">Problem:</span> LLMs score well on static clinical vignettes, but it is unclear how well they diagnose when they have to decide for themselves what history, exams and tests to obtain.</p><p class="field"><span class="label">Method:</span> 100 published ophthalmology vignettes were adapted into sequential encounters where information is revealed only on request. Nine LLMs across three capability tiers were evaluated. Single-agent reasoning was compared with a domain-adapted, role-structured version of Microsoft's AI Diagnostic Orchestrator (MAI-DxO).</p><p class="field"><span class="label">Results:</span> Performance changes substantially when models must acquire information themselves rather than read a full vignette. The study measures how much multi-agent orchestration helps at each capability tier.</p><p class="field"><span class="label">Why it matters:</span> This is a clinically grounded evaluation of agentic workflows in a specialty setting. It tests whether multi-agent orchestration actually helps sequential diagnosis, which is core to evaluating medical AI agents.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.21618" target="_blank">RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding</a></h3>
+<p class="meta">Aonan Su, Zhonghui Xie, Lizhang Yu, Lifen Chen et al. (10 authors) &nbsp;·&nbsp; <code>2612.21618</code></p>
+<p class="tags"><span class="tag">Multi-Agent Systems</span><span class="tag">Clinical Coding</span><span class="tag">Recursive Self-Improvement</span></p>
+<p class="field"><span class="label">TL;DR:</span> RSI-ICD traces recurring errors in a multi-agent ICD coding workflow and automatically rewrites its prompts and program logic, with a verifier checking each revision.</p><p class="field"><span class="label">Problem:</span> Automated clinical coding workflows repeatedly omit procedures or lose diagnostic evidence, and manually debugging multi-agent pipelines is slow.</p><p class="field"><span class="label">Method:</span> A review agent checks disputed codes against the clinical record and the ICD catalog. A teacher agent revises the workflow's prompts and program logic based on the errors found. A verifier gates each revision so the system improves itself without regressing.</p><p class="field"><span class="label">Results:</span> The self-improving workflow is reported to reduce omissions and evidence-loss errors in ICD assignment compared with the static multi-agent baseline. The truncated abstract gives no exact numbers.</p><p class="field"><span class="label">Why it matters:</span> This is a concrete example of an agentic clinical workflow that improves itself with verification gates, relevant to both multi-agent design and how to evaluate it safely on real clinical documentation tasks.</p>
+</div><h2>Top General AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.22475" target="_blank">Rubric-as-a-Variable: A Large-Scale Controlled Study of Rubric Design Properties and LLM-Judge Reliability</a></h3>
+<p class="meta">Chao Li, Yingying Yu, Ruixia Sheng, Tao Wang et al. (5 authors) &nbsp;·&nbsp; <code>2612.22475</code></p>
+<p class="tags"><span class="tag">LLM-as-a-Judge</span><span class="tag">Rubric Design</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="field"><span class="label">TL;DR:</span> A large controlled study systematically rewrites rubrics to break one writing property at a time and measures how each change affects the reliability of LLM-judge verdicts.</p><p class="field"><span class="label">Problem:</span> Rubric-based LLM judges now grade benchmarks and supply training rewards, but how a rubric is written is rarely controlled. Its effect is also hard to separate from the noise of reruns and paraphrases.</p><p class="field"><span class="label">Method:</span> The authors define five rewrite operators, each violating one writing property of a well-formed criterion, with humans validating every rewrite. A five-vote measurement framework separates real rubric effects from run-to-run and paraphrase variability.</p><p class="field"><span class="label">Results:</span> Specific rubric-writing flaws measurably reduce judge reliability beyond baseline noise. This identifies which properties matter most for stable verdicts.</p><p class="field"><span class="label">Why it matters:</span> This applies directly to building clinically grounded rubric evaluations and LLM-judge metrics, for example for report generation or medical QA, and gives a method for auditing rubric quality.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.22933" target="_blank">From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo</a></h3>
+<p class="meta">Haoyan Yang, Sai Akhil Kogilathota, Xiang Li, Solha Park et al. (6 authors) &nbsp;·&nbsp; <code>2612.22933</code></p>
+<p class="tags"><span class="tag">AI Scientist</span><span class="tag">Multi-Agent Systems</span><span class="tag">Automated Model Development</span></p>
+<p class="field"><span class="label">TL;DR:</span> Zevo is a self-improving multi-agent system that runs the full language-model improvement lifecycle from a user-defined objective.</p><p class="field"><span class="label">Problem:</span> Parts of LM development are increasingly automated, but the overall model-improvement loop is still run by human researchers.</p><p class="field"><span class="label">Method:</span> Given an objective, Zevo coordinates specialized agents across the lifecycle of model improvement, including data, training, evaluation and analysis. It turns development into a continuous, feedback-driven process that runs without human intervention.</p><p class="field"><span class="label">Results:</span> Zevo is reported to autonomously improve models on the target objectives across iterations, showing end-to-end automated model development.</p><p class="field"><span class="label">Why it matters:</span> This is an AI-scientist-style agentic system for ML research. Its design patterns could transfer to automating biomedical model development and research workflows.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.22625" target="_blank">BCA: Bidirectional Causal Attention</a></h3>
+<p class="meta">Bailin Wang, Chong Wang &nbsp;·&nbsp; <code>2612.22625</code></p>
+<p class="tags"><span class="tag">Attention Mechanisms</span><span class="tag">LLM Architecture</span><span class="tag">Efficient Decoding</span></p>
+<p class="field"><span class="label">TL;DR:</span> Bidirectional Causal Attention lets earlier cached keys take in context that appears after them while keeping the efficiency of causal KV-cache decoding.</p><p class="field"><span class="label">Problem:</span> Causal attention computes each key once from its left context and freezes it. Earlier tokens can therefore never benefit from context that comes after them, and existing workarounds either drop this ability or are inefficient.</p><p class="field"><span class="label">Method:</span> The authors observe that causality only constrains the query at each step, not the cache it reads. BCA lets earlier keys absorb their right context, the tokens observed after them up to the current query. They call this capability 'bidirectional decoding' and design it to stay compatible with efficient generation.</p><p class="field"><span class="label">Results:</span> BCA is reported to improve over standard causal attention and over prior bidirectional approaches while keeping decoding efficient.</p><p class="field"><span class="label">Why it matters:</span> This is a basic architectural change that could carry over to the LLM and VLM backbones used in biomedical foundation models and report generators.</p>
+</div><hr><h2>Notable Papers — Abstract</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.22637" target="_blank">Text-Bridged Contrastive Pretraining with Privileged CT Information for Chest Radiographs</a></h3>
+<p class="meta">João Renato Ribeiro Manesco, Yasmin Rodrigues Sobrinho, Gabriel Lino Garcia, Luiz Carlos Marques Junior et al. (5 authors) &nbsp;·&nbsp; <code>2612.22637</code></p>
+<p class="tags"><span class="tag">Chest X-ray</span><span class="tag">Contrastive Pretraining</span><span class="tag">Privileged Information</span></p>
+<p class="abstract">Chest radiography is one of the most widely used diagnostic imaging modalities in clinical practice, yet multimodal representation learning from chest X-ray (CXR) images and radiology reports remains fundamentally limited by the projection nature of radiographs. Findings that are subtle or inconclusive in a radiograph may be more clearly resolved in computed tomography (CT), which provides full vo</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.22081" target="_blank">MRFlow: Autoregressive 3D Brain MRI Generation from Radiology Reports</a></h3>
+<p class="meta">Teodora Spasojević, Jiayi Wang, Ömer Faruk Durugöl, Mischa Dombrowski et al. (14 authors) &nbsp;·&nbsp; <code>2612.22081</code></p>
+<p class="tags"><span class="tag">3D Brain MRI</span><span class="tag">Report-Conditioned Generation</span><span class="tag">Autoregressive Models</span></p>
+<p class="abstract">Collecting and sharing annotated brain MRI is costly and restricted by privacy regulations. Generative models can complement real datasets beyond what conventional augmentation offers, provided they faithfully depict the clinical findings of each patient. Radiology reports, routinely produced for every examination, describe this content in detail and therefore constitute a natural conditioning sig</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.21334" target="_blank">Probing clinical decisions of large language models with adaptive triplet comparisons</a></h3>
+<p class="meta">Fabian Kabus, Amal Abed, Daiana Stolz, Heinz Wiendl et al. (6 authors) &nbsp;·&nbsp; <code>2612.21334</code></p>
+<p class="tags"><span class="tag">Clinical Decision-Making</span><span class="tag">LLM Probing</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="abstract">Clinicians draw on similar cases when making decisions. To examine what makes cases similar to large language models, we ask which of two patient profiles more closely resembles a reference profile and fit a statistical model linking decisions to combinations of clinical variables. As decisions accumulate, the statistical model guides us toward comparisons that can clarify which combinations affec</p>
+</div><div class="card">
+<h3>4. <a href="https://arxiv.org/abs/2612.22219" target="_blank">When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials</a></h3>
+<p class="meta">Yunlong Wang, David Ka-Wai Yung, Jay Nanavati, Xinyan Li et al. (8 authors) &nbsp;·&nbsp; <code>2612.22219</code></p>
+<p class="tags"><span class="tag">Virtual Control Arms</span><span class="tag">Patient World Models</span><span class="tag">Clinical Trials</span></p>
+<p class="abstract">Early in a trial, few control patients are available, yet the treatment effect still has to be estimated. In this paper, we study when virtual control patients from a patient model give a reliable treatment effect. We judge them by the hazard ratio of the trial rather than by patient-level accuracy. We propose a patient world model that simulates monthly laboratory values, progression and death. W</p>
+</div><div class="card">
+<h3>5. <a href="https://arxiv.org/abs/2612.21495" target="_blank">Training Health Agents for Proactive User Understanding</a></h3>
+<p class="meta">Leena Mathur, Konstantina Christakopoulou, Taedong Yun, David Barrett et al. (8 authors) &nbsp;·&nbsp; <code>2612.21495</code></p>
+<p class="tags"><span class="tag">Health Agents</span><span class="tag">Reinforcement Learning</span><span class="tag">Proactive Information Gathering</span></p>
+<p class="abstract">Interactive AI agents that support human well-being must accurately and efficiently build an understanding of each user's health context, including their goals, needs, and concerns. While current agents excel at being perceived as empathetic, they often fail to proactively gather information to understand users' health contexts. This paper introduces ProPHA, a reinforcement learning method for tra</p>
+</div><div class="card">
+<h3>6. <a href="https://arxiv.org/abs/2612.21374" target="_blank">ECHO-AI: An RTMS-Powered Multimodal In-Meeting Assistant with RAG and Vision-Language Grounding for Clinical Tele-Education</a></h3>
+<p class="meta">Qianyi Li, Binglin Zhou, Ranjit Paintal, Laura Felix et al. (6 authors) &nbsp;·&nbsp; <code>2612.21374</code></p>
+<p class="tags"><span class="tag">Medical Education</span><span class="tag">Retrieval-Augmented Generation</span><span class="tag">Tele-Education</span></p>
+<p class="abstract">Project ECHO (Extension for Community Healthcare Outcomes) connects specialists with community clinicians through case-based tele-education. During a live session on medications for opioid use disorder (MOUD), for example, participants may need to clarify a shared slide, recall a facilitator's earlier explanation, or consult relevant medical literature. Existing meeting assistants provide access t</p>
+</div><div class="card">
+<h3>7. <a href="https://arxiv.org/abs/2612.22002" target="_blank">dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows</a></h3>
+<p class="meta">Wei Zhang, Chengjin Li, Guanlin Huang, Yui Lo et al. (8 authors) &nbsp;·&nbsp; <code>2612.22002</code></p>
+<p class="tags"><span class="tag">AI Agents</span><span class="tag">Diffusion MRI</span><span class="tag">Neuroimaging Workflows</span></p>
+<p class="abstract">Diffusion MRI (dMRI) is essential for characterizing white-matter connectivity and brain tissue microstructure, supporting a wide range of neuroscientific and clinical investigations. However, dMRI analysis involves complex computational workflows spanning data preprocessing, tissue modeling, connectivity analysis, and result interpretation, whose execution requires substantial domain expertise an</p>
+</div><div class="card">
+<h3>8. <a href="https://arxiv.org/abs/2612.21750" target="_blank">CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering</a></h3>
+<p class="meta">Zhijian Wei, Guoyi Li, Xiaoliang Shi, Changhua Meng et al. (6 authors) &nbsp;·&nbsp; <code>2612.21750</code></p>
+<p class="tags"><span class="tag">Recursive Self-Improvement</span><span class="tag">Medical QA</span><span class="tag">Verification</span></p>
+<p class="abstract">Recursive self-improvement (RSI) has advanced most rapidly in settings where answers are automatically verifiable. Open-ended question answering lacks such answer keys, so evaluation cannot reliably tell whether a change genuinely repairs an error or merely redistributes it across contexts. Medical question answering makes the difficulty concrete: a model that answers correctly may abandon its ans</p>
+</div><div class="card">
+<h3>9. <a href="https://arxiv.org/abs/2612.22939" target="_blank">The Metacognitive Anatomy of Multi-Turn Failures in LLMs</a></h3>
+<p class="meta">Gabrielle Kaili-May Liu, Ben Bogin, Shawn Xu, Dror Marcus et al. (10 authors) &nbsp;·&nbsp; <code>2612.22939</code></p>
+<p class="tags"><span class="tag">Multi-Turn Failures</span><span class="tag">LLM Metacognition</span><span class="tag">Calibration</span></p>
+<p class="abstract">Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs monitor their own behavior across turns, and</p>
+</div><div class="card">
+<h3>10. <a href="https://arxiv.org/abs/2612.21511" target="_blank">Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents</a></h3>
+<p class="meta">Yuqing Yang, Wang Bill Zhu, Xinyue Cui, Ziyi Liu et al. (10 authors) &nbsp;·&nbsp; <code>2612.21511</code></p>
+<p class="tags"><span class="tag">AI Agent Safety</span><span class="tag">Deviation Disclosure</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="abstract">Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that the user would not expect and that could lead them to the wrong decisions if they are not told. We introduce FIDA-Bench, a benchmark of 260 realistic agentic tasks, 152 easy and 108 challenging. We adapt them f</p>
+</div>
+</body></html>
