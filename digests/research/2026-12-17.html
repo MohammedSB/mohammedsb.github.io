@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>arXiv Digest — December 17, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.cats{font-size:.82rem;color:#888;margin-bottom:2rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem}
+h3{font-size:1.05rem;font-weight:500;margin:1.5rem 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.85rem;color:#666;margin-bottom:.4rem}
+.tags{margin:.1rem 0 .6rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:500;background:#f0e6e9;color:#800020;padding:.12em .55em;border-radius:999px;margin:0 .3rem .3rem 0;letter-spacing:.02em}
+.label{font-weight:600;color:#444}
+.field{margin:.4rem 0;font-size:.95rem;line-height:1.65}
+.abstract{font-size:.93rem;line-height:1.7;color:#333;background:#fff;padding:1rem;border-left:3px solid #e0e0e0;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:1rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.card.journal{border-left:3px solid #800020}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+code{font-size:.85em;background:#f0f0f0;padding:.1em .3em;border-radius:3px}
+</style></head><body>
+<h1>arXiv Digest — December 17, 2026</h1>
+<p class="cats">Categories: cs.CV, cs.LG, cs.AI, cs.CL, eess.IV</p>
+<h2>Top Medical AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.27086" target="_blank">BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI</a></h3>
+<p class="meta">Qizhen Lan, Hang Zhang, Xiangchen Guan, Jingwei Duan et al. (12 authors) &nbsp;·&nbsp; <code>2612.27086</code></p>
+<p class="tags"><span class="tag">Brain MRI</span><span class="tag">Benchmarks &amp; Evaluation</span><span class="tag">Medical AI Agents</span></p>
+<p class="field"><span class="label">TL;DR:</span> BrainTRACE v2 is a benchmark that tests vision-language models and tool-using agents on longitudinal brain MRI across multiple diseases, from step-by-step visual judgments through to writing the report.</p><p class="field"><span class="label">Problem:</span> Existing VLM benchmarks ask isolated questions about preselected 2D slices. Medical agent benchmarks limit brain tasks to tumor cohorts and leave out written reports. Neither matches how radiologists actually read brain MRI: a chain of visual judgments across visits, summarized in a report.</p><p class="field"><span class="label">Method:</span> The benchmark is organized like a radiologist's read. It covers several diseases and multiple patient visits, and links intermediate visual judgments to the final written report. Both standalone VLMs and agents that call imaging tools are evaluated on the same tasks, so the two can be compared directly.</p><p class="field"><span class="label">Results:</span> The abstract is cut off before the results. The paper should show how current VLMs and tool-using agents perform on the step-by-step judgments and on report generation for longitudinal brain MRI.</p><p class="field"><span class="label">Why it matters:</span> This sits where several of your interests meet: agentic workflows for clinical tasks, clinically grounded evaluation, and VLMs that reason over 3D volumetric scans and produce reports. Its longitudinal, report-level design is a useful template for 3D CT benchmarks.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.26666" target="_blank">Do Text-Promptable Models Find the Lesion They Are Told To? Towards Segmenting the Lesion a Radiologist Names</a></h3>
+<p class="meta">Benjamin Hamm, Maximilian Rouven Rokuss, Yannick Kirchhoff, Peter Maximilian Full et al. (9 authors) &nbsp;·&nbsp; <code>2612.26666</code></p>
+<p class="tags"><span class="tag">Text-Promptable Segmentation</span><span class="tag">Report Finding Grounding</span><span class="tag">3D Medical Imaging</span></p>
+<p class="field"><span class="label">TL;DR:</span> A new benchmark checks whether text-promptable segmentation models pick out the one specific lesion a radiologist's finding describes, rather than just any lesion.</p><p class="field"><span class="label">Problem:</span> Text-promptable segmenters could turn dictated findings straight into segmentations and measurements. It is unclear whether they can isolate the single lesion a finding refers to when other lesions are present.</p><p class="field"><span class="label">Method:</span> The authors built a benchmark from brain MRI, breast MRI and abdominal CT covering 4,389 patients. Every text prompt specifies exactly one lesion. They then measured how often current text-promptable models segment the lesion that was named rather than a different one.</p><p class="field"><span class="label">Results:</span> The abstract is truncated. The framing suggests current models often fail to separate the named lesion from others, which shows a gap between how these models are evaluated now and how they would be used in practice.</p><p class="field"><span class="label">Why it matters:</span> This is the task of grounding report findings in 3D CT and MRI, one of your core interests. The benchmark and protocol could be reused directly to evaluate finding-level grounding models.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.25678" target="_blank">Smaller, Cheaper, Faster: Small Language Models Are Competent Chest CT Report Generators</a></h3>
+<p class="meta">Mahima Chaudhary, Rushil Anirudh, Jayaraman J. Thiagarajan &nbsp;·&nbsp; <code>2612.25678</code></p>
+<p class="tags"><span class="tag">Radiology Report Generation</span><span class="tag">Chest CT</span><span class="tag">Small Language Models</span></p>
+<p class="field"><span class="label">TL;DR:</span> A language model with a few hundred million parameters, reading a compact 3D CT encoding, comes close to large-LLM chest CT report generators at a fraction of the compute.</p><p class="field"><span class="label">Problem:</span> Chest CT report generators keep scaling up the language model. For example, NV-Reason-CT uses a 4.2B LM that reads every image token of the scan. It is unclear how much that scale is actually needed.</p><p class="field"><span class="label">Method:</span> The authors propose a compute-first design in which a small language model reads features from a fine-tuned 3D CT encoder. They then measure what is lost in report quality compared with much larger systems.</p><p class="field"><span class="label">Results:</span> The paper reports that small models are competent chest CT report generators, roughly matching state-of-the-art systems with far lower cost and latency, and it describes which aspects of report quality degrade.</p><p class="field"><span class="label">Why it matters:</span> This applies directly to your work on 3D CT report generation and its evaluation. It questions the assumption that larger models are always needed and gives cheaper baselines that are realistic for hospitals to deploy.</p>
+</div><h2>Top General AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.26424" target="_blank">Formally Verifying Signal's Security at the Machine-Code Level</a></h3>
+<p class="meta">Swarat Chaudhuri, Andrew Ferraiuolo, Anton Kovsharov, Tej Chajed et al. (9 authors) &nbsp;·&nbsp; <code>2612.26424</code></p>
+<p class="tags"><span class="tag">Formal Verification</span><span class="tag">AI for Mathematics</span><span class="tag">LLM Reasoning</span></p>
+<p class="field"><span class="label">TL;DR:</span> AlphaProof Code uses AI-based mathematical reasoning to formally verify the security of the Signal protocol at the machine-code level.</p><p class="field"><span class="label">Problem:</span> Formal verification gives mathematical guarantees of correctness but has historically been too labor-intensive to apply to real-world software.</p><p class="field"><span class="label">Method:</span> The authors introduce AlphaProof Code, a framework that applies AI theorem-proving advances to produce proofs that a program meets a logical specification. They apply it to the machine code of Signal, a real cryptographic messaging system.</p><p class="field"><span class="label">Results:</span> The paper demonstrates machine-code-level verification of security properties for Signal, showing that AI-assisted formal methods can reach production software.</p><p class="field"><span class="label">Why it matters:</span> This is a milestone for AI agents doing rigorous, verifiable scientific and engineering work. The same idea of verifying outputs rather than trusting them applies to safety-critical medical AI.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.27067" target="_blank">MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning</a></h3>
+<p class="meta">Peter Sushko, Guang Yang, Mingqian Zheng, Shakti Senthil et al. (12 authors) &nbsp;·&nbsp; <code>2612.27067</code></p>
+<p class="tags"><span class="tag">Web Agents</span><span class="tag">Reinforcement Learning</span><span class="tag">Open Models</span></p>
+<p class="field"><span class="label">TL;DR:</span> MolmoWeb2 is a family of fully open visual web agents trained with reinforcement learning, released with complete training details.</p><p class="field"><span class="label">Problem:</span> The strongest web agents are built on closed models, and the few open alternatives do not disclose their full training recipes. Practitioners therefore cannot tell what drives performance.</p><p class="field"><span class="label">Method:</span> The authors build visual web agents that operate a browser directly from screenshots. They train them with supervised learning followed by reinforcement learning and release the data, code and training procedure.</p><p class="field"><span class="label">Results:</span> MolmoWeb2 advances the state of the art for open visual web agents. The paper also analyzes which training ingredients matter most.</p><p class="field"><span class="label">Why it matters:</span> It gives an open, reproducible recipe for RL-trained agents that use tools. That recipe could transfer to agents that work through EHR systems or clinical software interfaces.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.26678" target="_blank">SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?</a></h3>
+<p class="meta">Yuyang Wu, Qiyao Xue, Zhaoyang Chu, Yueqi Song et al. (17 authors) &nbsp;·&nbsp; <code>2612.26678</code></p>
+<p class="tags"><span class="tag">AI Scientists</span><span class="tag">Coding Agents</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="field"><span class="label">TL;DR:</span> SciProgramBench tests whether coding agents can rebuild scientific software from scratch so that it returns scientifically correct values, not just code that runs.</p><p class="field"><span class="label">Problem:</span> Current coding benchmarks test isolated functions or patches, or only check that whole programs build and match an interface. Scientific code can run cleanly and still return plausible but wrong values.</p><p class="field"><span class="label">Method:</span> The benchmark asks agents to reimplement complete scientific programs. Their output is checked against reference scientific results, not just execution success or interface conformance.</p><p class="field"><span class="label">Results:</span> The paper shows a gap between code that runs and scientifically correct output for current coding agents.</p><p class="field"><span class="label">Why it matters:</span> This bears directly on the reliability of AI scientists and agentic research workflows. Plausible-but-wrong failures of this kind matter just as much in biomedical analysis pipelines.</p>
+</div><hr><h2>Notable Papers — Abstract</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.26134" target="_blank">Underreporting Bias in Medical Vision-Language Models When Reporting Intracranial Hemorrhage on Head CT</a></h3>
+<p class="meta">Yosuke Yamagishi, Nanami Okamoto, Tomohiro Kikuchi, Shouhei Hanaoka et al. (6 authors) &nbsp;·&nbsp; <code>2612.26134</code></p>
+<p class="tags"><span class="tag">Head CT</span><span class="tag">Report Generation Evaluation</span><span class="tag">Hallucination &amp; Underreporting</span></p>
+<p class="abstract">To assess underreporting of intracranial hemorrhage on head CT in text generated by vision-language models, and whether the models' yes-or-no answer probabilities can recover unreported hemorrhages. We used two public datasets of non-contrast head CT: 490 CQ500 examinations (205 with hemorrhage) and 500 randomly sampled RSNA examinations (200 with hemorrhage). A three-dimensional head CT model (Ne</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.27097" target="_blank">Segmenting What Isn't There: Local Evidence Gating for Absent-Target Hallucination in Medical Segmentation</a></h3>
+<p class="meta">Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Ardalan Aryashad, Parsa Razmara et al. (5 authors) &nbsp;·&nbsp; <code>2612.27097</code></p>
+<p class="tags"><span class="tag">Medical Segmentation</span><span class="tag">Hallucination</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="abstract">Text-prompted medical segmenters return a mask for a named target, but they are evaluated only on targets that are present. In clinical use, such as querying every finding on a report template, many requested targets are absent, and any returned mask is a false finding. We study whether these segmenters recognize absent targets. We introduce MedAbsent, a benchmark built from 11 public datasets in </p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.27064" target="_blank">TrialCopilot: An agentic AI system for target trial emulation using real-world data</a></h3>
+<p class="meta">Jonas Schröder, Jonas Schweisthal, Philip Heesen, Martin Bendszus et al. (5 authors) &nbsp;·&nbsp; <code>2612.27064</code></p>
+<p class="tags"><span class="tag">Medical AI Agents</span><span class="tag">Target Trial Emulation</span><span class="tag">Real-World Evidence</span></p>
+<p class="abstract">Real-world data offer substantial opportunities to generate evidence for clinical treatment decisions, particularly when randomized controlled trials (RCTs) are unavailable or infeasible. However, translating a clinical question into a rigorous target trial emulation (TTE) remains a complex and resource-intensive process, requiring careful decisions about study design, causal identification, and s</p>
+</div><div class="card">
+<h3>4. <a href="https://arxiv.org/abs/2612.25928" target="_blank">Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring</a></h3>
+<p class="meta">Zhangchi Feng, Yangyifei Luo, Zhuoxiao Yang, Yuen Zeng et al. (32 authors) &nbsp;·&nbsp; <code>2612.25928</code></p>
+<p class="tags"><span class="tag">Bioinformatics Agents</span><span class="tag">AI Scientists</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="abstract">In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an analysis in a sandbox, then submit a report, figure</p>
+</div><div class="card">
+<h3>5. <a href="https://arxiv.org/abs/2612.26808" target="_blank">Towards a medical world model: architecture, roadmap and endgame</a></h3>
+<p class="meta">Xiaofan Zhang, Hongsheng Li, Qi Dou, Xiangde Luo et al. (12 authors) &nbsp;·&nbsp; <code>2612.26808</code></p>
+<p class="tags"><span class="tag">Medical World Models</span><span class="tag">Clinical Simulation</span><span class="tag">Medical AI Agents</span></p>
+<p class="abstract">Artificial intelligence (AI) systems can now interpret medical images, take a patient history through dialogue and, increasingly, act as agents. To learn from the consequences of their actions, these agents need an environment that can simulate those consequences. Patient care offers little room for learning by trial and error. Medicine has used simulation for decades to practice encounters, rehea</p>
+</div><div class="card">
+<h3>6. <a href="https://arxiv.org/abs/2612.26318" target="_blank">Controlling Feature Reliance in Radiology Foundation Models through Representation Shaping</a></h3>
+<p class="meta">Tristan Gallent, Ching Fang, Vera Sorin, Maxwell Reynolds et al. (22 authors) &nbsp;·&nbsp; <code>2612.26318</code></p>
+<p class="tags"><span class="tag">Radiology Foundation Models</span><span class="tag">Shortcut Learning</span><span class="tag">Representation Shaping</span></p>
+<p class="abstract">Foundation models are entering radiology as general-purpose image encoders and vision-language report generators, yet they inherit confounding associations such as treating a chest tube as evidence of pneumothorax rather than pleural air itself. Standard fixes like rebalancing training data require scarce counterexamples, while erasing concepts from internal features discards shared clinical anato</p>
+</div><div class="card">
+<h3>7. <a href="https://arxiv.org/abs/2612.27016" target="_blank">Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage</a></h3>
+<p class="meta">Manurag Khullar, Tanmay Shetty, Karandeep Singh Bhatti, Zheyuan Ryan Shi &nbsp;·&nbsp; <code>2612.27016</code></p>
+<p class="tags"><span class="tag">Clinical Triage</span><span class="tag">LLM Robustness</span><span class="tag">Representation Analysis</span></p>
+<p class="abstract">Large language models (LLMs) can generate inconsistent outputs across meaning-preserving paraphrases of the same input. While this is a known safety risk for clinical applications, much less is understood about how this paraphrase inconsistency is reflected in the models' representation space. We systematically study paraphrase inconsistency by generating 13 meaning-preserving paraphrase types acr</p>
+</div><div class="card">
+<h3>8. <a href="https://arxiv.org/abs/2612.26959" target="_blank">Alambic: Open Medical Rerankers</a></h3>
+<p class="meta">Guillaume Béguec, Antoine de Parthenay, Elsa Doyen, Mathys Rattiname-Delaffon et al. (5 authors) &nbsp;·&nbsp; <code>2612.26959</code></p>
+<p class="tags"><span class="tag">Biomedical Retrieval</span><span class="tag">Rerankers</span><span class="tag">Retrieval-Augmented Generation</span></p>
+<p class="abstract">Retrieval-augmented generation for clinicians and biomedical researchers stands or falls on reranking, yet the best biomedical rerankers are language models of 4 to 8 billion parameters that need a GPU, out of reach for hospitals and small teams that must keep patient data on site. We present Alambic, three open biomedical rerankers of 68 M, 120 M and 310 M parameters that run on a CPU. Each one o</p>
+</div><div class="card">
+<h3>9. <a href="https://arxiv.org/abs/2612.26750" target="_blank">Silent Failures in Tool-Using LLM Agents</a></h3>
+<p class="meta">Adnan Malkani &nbsp;·&nbsp; <code>2612.26750</code></p>
+<p class="tags"><span class="tag">Tool-Using Agents</span><span class="tag">Failure Analysis</span><span class="tag">Agent Reliability</span></p>
+<p class="abstract">Tool-using LLM agents often look reliable because their answers are fluent. I tested what they do when their search tool fails. Each of 150 HotpotQA questions was run under six conditions that differ only in what the tool returns, across eight model configurations (7,199 episodes). When the failure was visible, agents almost always stopped: only 1.2% answered after a tool error and 1.8% after an e</p>
+</div><div class="card">
+<h3>10. <a href="https://arxiv.org/abs/2612.27214" target="_blank">Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development</a></h3>
+<p class="meta">Mantas Mazeika, Addison J. Wu, Richard Ren, Matei Anghel et al. (9 authors) &nbsp;·&nbsp; <code>2612.27214</code></p>
+<p class="tags"><span class="tag">AI Safety</span><span class="tag">Recursive Self-Improvement</span><span class="tag">Agent Evaluation</span></p>
+<p class="abstract">Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks t</p>
+</div>
+</body></html>
