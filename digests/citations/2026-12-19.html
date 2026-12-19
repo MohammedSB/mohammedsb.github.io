@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Citations — December 19, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.subtitle{font-size:.85rem;color:#888;margin-bottom:2.5rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem;margin-bottom:.75rem}
+h2 em{font-style:italic;text-transform:none;font-size:1rem;letter-spacing:0}
+h3{font-size:1.05rem;font-weight:500;margin:0 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.83rem;color:#666;margin-bottom:.5rem}
+.summary{font-size:.95rem;line-height:1.65;margin:.5rem 0}
+.contexts{list-style:none;padding:0;margin:.6rem 0 0}
+.ctx{font-size:.88rem;line-height:1.6;color:#444;background:#fff;border-left:3px solid #d0b0b8;padding:.5rem .9rem;margin-bottom:.4rem;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:.75rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+</style></head><body>
+<h1>New Citations — December 19, 2026</h1>
+<p class="subtitle">12 new citations found via Semantic Scholar</p>
+<h2>Citing: <em>Grounding Radiology Reports in 3D Chest CT: Results of the ReXGrounding Challenge</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.26666" target="_blank">Do Text-Promptable Models Find the Lesion They Are Told To? Towards Segmenting the Lesion a Radiologist Names</a></h3>
+<p class="meta">Benjamin Hamm, M. Rokuss, Yannick Kirchhoff, P. Full et al. (9 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> They cite the ReXGrounding Challenge results (Baharoon et al., 2026a) as evidence that text-promptable segmentation models rarely respect a lesion size stated in the prompt. This supports their broader point that these models segment by lesion class rather than isolating the one specific lesion a radiologist's finding describes.</p>
+<ul class='contexts'><li class="ctx">Text-promptable models, however, often segment by class: they tend to return other lesions of the specified type as well (Lee et al., 2026) and hardly follow a stated size (Baharoon et al., 2026a).</li></ul>
+</div><hr><h2>Citing: <em>CTLink: A Text-Prompted Segmentation Model for Linking Radiology Report Findings to 3D Chest CT Scans</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.26666" target="_blank">Do Text-Promptable Models Find the Lesion They Are Told To? Towards Segmenting the Lesion a Radiologist Names</a></h3>
+<p class="meta">Benjamin Hamm, M. Rokuss, Yannick Kirchhoff, P. Full et al. (9 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> They cite CTLink (Baharoon et al., 2026b) as one of the few sources of paired radiology-report text and segmentation masks, alongside Uhm et al. (2026), and note that such data exist only for chest CT. Their point is that training on this kind of paired data could reduce the wrong-lesion errors they observe, but it is unavailable for the other modalities in their benchmark, apart from abdominal CT (Lee et al., 2026; Jiang et al., 2026).</p>
+<ul class='contexts'><li class="ctx">Training on paired report text and masks could reduce these errors, but such data exist only for chest CT (Baharoon et al., 2026b; Uhm et al., 2026) and abdominal CT (Lee et al., 2026; Jiang et al., 2026).</li></ul>
+</div><hr><h2>Citing: <em>ReXGroundingCT: A 3D Chest CT Dataset for Segmentation of Findings from Free-Text Reports</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.26666" target="_blank">Do Text-Promptable Models Find the Lesion They Are Told To? Towards Segmenting the Lesion a Radiologist Names</a></h3>
+<p class="meta">Benjamin Hamm, M. Rokuss, Yannick Kirchhoff, P. Full et al. (9 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> No citing sentences were available, so this is inferred from the abstract rather than taken from the paper's text. ReXGroundingCT is most likely cited as prior work that grounds findings from free-text radiology reports as 3D segmentations, here in chest CT. It probably serves as a contrast to this new brain MRI, breast MRI and abdominal CT benchmark. In that benchmark, every prompt names exactly one lesion, and each predicted mask is scored by where it lands: on the named lesion, on the biggest lesion, on another lesion, on several, or on none.</p>
+
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2611.13970" target="_blank">Benchmark Prompt Leakage in Text-Guided Medical Image Segmentation: Counterfactual Audit and Evaluation Protocol</a></h3>
+<p class="meta">Niran Nataraj, Ankita Das, C. K. Mohan, Kenji Kawashima · 2026</p>
+<p class="summary"><strong>What they say:</strong> ReXGroundingCT (Baharoon et al., 2025) is cited with Liu et al. (2023) as a contrast case: a grounding setting where the model must pick out a specific finding from several candidates at the instance level. The audited text-guided segmentation benchmarks don't do this; they merge all foreground regions into one binary target mask. The authors say this explains why spatial grid tokens add little once target extent is controlled.</p>
+<ul class='contexts'><li class="ctx">…aggregate foreground regions into a single binary target mask rather than requiring instance-level referent selection among multiple candidate findings (Liu et al., 2023; Baharoon et al., 2025), which accounts for the minor contribution of spatial grid tokens once target extent is controlled.</li></ul>
+</div><hr><h2>Citing: <em>MedSAM2: Segment Anything in 3D Medical Images and Videos</em></h2><div class="card">
+<h3><a href="https://doi.org/10.1109/TIP.2026.3757245" target="_blank">SAMatch: Prompt-Centric Semi-Supervised Medical Image Segmentation</a></h3>
+<p class="meta">Jie Xu, Qiu-Shi Yang, Jun-Hu Fu, Jia-Wei Gao et al. (8 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> MedSAM2 is one of several examples of the "fully supervised adaptation of SAM" approach. That approach is data-centric: it gathers large medical datasets covering many modalities and anatomical structures, then fine-tunes SAM on them with full supervision. SAMatch contrasts this with its own label-efficient, prompt-centric semi-supervised approach.</p>
+<ul class='contexts'><li class="ctx">1) Fully Supervised Adaptation of SAM: This paradigm adopts a data-centric approach: amassing extensive medical datasets spanning diverse modalities and anatomical structures, then performing fully-supervised tuning of SAM on these curated collections [7], [9], [26], [27], [28], [29], [30].</li></ul>
+</div><hr><h2>Citing: <em>Segment Anything in Medical Images and Videos: Benchmark and Deployment</em></h2><div class="card">
+<h3><a href="https://doi.org/10.21203/rs.3.rs-9781531/v1" target="_blank">OrganSegBench: Bridging the Translational Gap for Medical Segmentation Foundation Models Through Principled Model Synergy</a></h3>
+<p class="meta">Qi Li, Yi-Zhe Zhang, Xin Guo, Hao-Sen Zhang et al. (13 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> No citation sentences were available and I didn't fetch the full paper, so this is inferred from the abstract. The paper most likely cites Ma et al.'s benchmark of SAM2 across 2D/3D medical imaging and video modalities (which also deployed the model in 3D Slicer) as an existing evaluation of segmentation foundation models. It probably groups it with the benchmarks that give overly optimistic estimates, because their test data may overlap with training data and they measure mainly segmentation accuracy, not robustness, fairness or clinical usefulness.</p>
+
+</div><div class="card">
+<h3><a href="https://www.semanticscholar.org/paper/ab752e564fa2950f16258a896d06085542e36a7b" target="_blank">Medical Image Analysis</a></h3>
+<p class="meta">Yu-Hao Huang, Xin Yang, Lian Liu, Han Zhou et al. (19 authors)</p>
+<p class="summary"><strong>What they say:</strong> No citing sentences or abstract were provided, so I can't say what this paper claims about the cited work.
+
+My best guess, which I haven't checked: the authors match Huang et al.'s *Medical Image Analysis* study "Segment anything model for medical images?" (the big SAM benchmark on medical data). If that's the paper, it most likely cites this work as related research that benchmarks SAM2 on 2D/3D medical images and videos and fine-tunes it for medical use. Treat that as speculation until the actual citation text is available.</p>
+
+</div><hr><h2>Citing: <em>ReXrank: A Public Leaderboard for AI-Powered Radiology Report Generation</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.27086" target="_blank">BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI</a></h3>
+<p class="meta">Q. Lan, Hang Zhang, Xiang-Chen Guan, J. Duan et al. (12 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> ReXrank is listed among prior work on radiology report evaluation. In the paper's comparison table it appears as a chest X-ray report-generation leaderboard covering 10k studies, with a check in only one of the four feature columns (apparently the report column). The other three columns, which likely cover features such as longitudinal or 3D input and agent or tool use, are marked as absent. That sets ReXrank apart from BrainTRACE v2's longitudinal, multi-disease brain MRI setting.</p>
+<ul class='contexts'><li class="ctx">Medical vision-language models [60, 68, 94, 99] and benchmarks have expanded from 2D images [20, 36, 41, 55, 61] to 3D volumes [5, 35], longitudinal pairs [9, 29, 40], structured reasoning [56] and report evaluation [10, 12, 42, 45, 75, 100–102].</li><li class="ctx">…patients, 227k studies ✓ ✗ ✓ ✗ chest X-ray report generation CheXpert [44] 65k patients, 224k images ( ✓ ) ✗ ✗ ✗ chest X-ray classification ReXrank [102] 10k studies ✗ ✗ ✓ ✗ chest X-ray report leaderboard Medical-Diff-VQA [40] 164k pairs, 700k QA ✓ ✗ ( ✓ ) ✗ chest X-ray pair VQA MS-CXR-T [9] 1.3k…</li></ul>
+</div><div class="card">
+<h3><a href="https://doi.org/10.21203/rs.3.rs-10119256/v1" target="_blank">RadStructAgent: agentic structuring of free-text chest X-ray reports with small language models.</a></h3>
+<p class="meta">Md Badhon Miah, L. Buess, A. Maier · 2026</p>
+<p class="summary"><strong>What they say:</strong> No sentences quoting ReXrank were available, and the abstract is cut off, so I can't say exactly what the paper claims about it. Most likely, ReXrank is cited as the public leaderboard and benchmarking framework for chest X-ray report generation. It would back up the paper's multi-institutional evaluation of Qwen2.5-VL-3B, trained on free-text versus SRRG-style structured reports, using standard report-generation metrics and datasets. This is my inference from the abstract, not a quote from the paper.</p>
+
+</div><hr><h2>Citing: <em>Evaluating General Purpose Vision Foundation Models for Medical Image Analysis: An Experimental Study of DINOv2 on Radiology Benchmarks</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.24482" target="_blank">Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models</a></h3>
+<p class="meta">Filip Wolf, Blaž Rolih, L. Č. Zajc · 2026</p>
+<p class="summary"><strong>What they say:</strong> It's cited as one of two references ([19], [20]) showing that large vision foundation models trained on over 100 million curated images, such as DINOv2 and DINOv3, have consistently improved results across many domains. In this case the domain is medical imaging, specifically radiology benchmarks. The citation supports the general point that DINO-style models carry over well to other domains, and it leads into the remark that DINOv3 puts a strong focus on Earth observation.</p>
+<ul class='contexts'><li class="ctx">Recent large VFMs, such as DINOv2 [3] and DINOv3 [5], were trained on more than 100 million curated images and have consistently improved results across various domains [19], [20], with DINOv3 demonstrating a strong focus on the EO domain.</li></ul>
+</div><div class="card">
+<h3><a href="https://doi.org/10.36040/jati.v10i6.22127" target="_blank">PERBANDINGAN KINERJA MOBILENETV3 DAN DINOV2 DALAM KLASIFIKASI TINGKAT KEMATANGAN BUAH ALPUKAT BERDASARKAN WARNA KULIT</a></h3>
+<p class="meta">Bagas Setia Tama, Ozzi Suria · 2026</p>
+<p class="summary"><strong>What they say:</strong> The paper is cited as reference [6] in a list of prior deep-learning work, right after a study that used MobileNetV2 to classify papaya ripeness. The sentence breaks off after "pada penelitian [6]" ("in study [6]"), so no finding or method from the DINOv2 radiology study is actually stated. The text moves straight to its research-gap claim: deep learning is widely used for fruit-ripeness classification and plant-disease identification, but direct comparisons of a model like MobileNetV3 against DINOv2 are still lacking.</p>
+<ul class='contexts'><li class="ctx">…V2 untuk menentukan tingkat kematangan buah pepaya dan memperoleh hasil yang cukup baik dalam proses identifikasi otomatis dan pada penelitian [6] Meskipun metode deep learning telah banyak digunakan untuk klasifikasi kematangan buah dan identifikasi penyakit tanaman, penelitian yang…</li></ul>
+</div><hr><h2>Citing: <em>Towards General Purpose Vision Foundation Models for Medical Image Analysis: An Experimental Study of DINOv2 on Radiology Benchmarks</em></h2><div class="card">
+<h3><a href="https://doi.org/10.21203/rs.3.rs-5941540/v1" target="_blank">Identification of non-invasive PET-CT features for differentiation and prognostication of lung adenocarcinoma and squamous cell carcinoma using radiomics and foundation model</a></h3>
+<p class="meta">Rajat Vashistha, Parveen Kundu, Sandeep Kumar, Harmeet Singh et al. (8 authors) · 2025</p>
+<p class="summary"><strong>What they say:</strong> They cite it as one of two references, [15, 16], for DINOv2 as a foundation model. They use it to suggest that DINOv2 fine-tuned on PET-CT data might help tell lung adenocarcinoma from squamous cell carcinoma, and that this deserves further study comparing it with radiomics and SUV-based methods.</p>
+<ul class='contexts'><li class="ctx">It will be intriguing to explore whether foundation models like DINOv2 [15, 16], fine-tuned on PET-CT data, can offer significant potential for lung cancer subtype differentiation and deserve further by comparing with radiomics and SUV-based methods.</li></ul>
+</div>
+</body></html>
