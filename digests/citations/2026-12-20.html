@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Citations — December 20, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.subtitle{font-size:.85rem;color:#888;margin-bottom:2.5rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem;margin-bottom:.75rem}
+h2 em{font-style:italic;text-transform:none;font-size:1rem;letter-spacing:0}
+h3{font-size:1.05rem;font-weight:500;margin:0 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.83rem;color:#666;margin-bottom:.5rem}
+.summary{font-size:.95rem;line-height:1.65;margin:.5rem 0}
+.contexts{list-style:none;padding:0;margin:.6rem 0 0}
+.ctx{font-size:.88rem;line-height:1.6;color:#444;background:#fff;border-left:3px solid #d0b0b8;padding:.5rem .9rem;margin-bottom:.4rem;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:.75rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+</style></head><body>
+<h1>New Citations — December 20, 2026</h1>
+<p class="subtitle">4 new citations found via Semantic Scholar</p>
+<h2>Citing: <em>MedSAM2: Segment Anything in 3D Medical Images and Videos</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.28685" target="_blank">From Sparse and Missing Labels to Expert-Validated 3D Tumor Masks: An Iterative Semi-Automated Framework for CT</a></h3>
+<p class="meta">Venkata Narayana Bommanaboina, Syed Amir Gilani, D. Fishman · 2026</p>
+<p class="summary"><strong>What they say:</strong> MedSAM2 is described as extending prompt-based segmentation to 3D lesion annotation: sparse 2D prompts are propagated through volumetric CT scans and the results are refined in a human-in-the-loop process, which cut annotation time from about 525.9 to 74.3 seconds per lesion and produced around 5,000 volumetric lesion annotations from DeepLesion. The authors contrast this with their own pipeline, where the radiologist mainly validates generated pseudo-labels instead of manually correcting each case as MedSAM2 requires.</p>
+<ul class='contexts'><li class="ctx">Unlike prior methods such as MedSAM2 [23], our pipeline requires the radiology expert primarily to validate the generated pseudo-labels rather than manually correct each case.</li><li class="ctx">This approach reduced annotation time from approximately 525.9 seconds per lesion for manual annotation to 74.3 seconds after iterative model improvement and enabled the creation of around 5,000 volumetric CT lesion annotations from DeepLesion [23].</li><li class="ctx">MedSAM2 further extended prompt-based segmentation to 3D lesion annotation by propagating sparse 2D prompts across volumetric scans and refining the result through a human-in-the-loop process [23].</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.28977" target="_blank">Your Large Vision-Language Model Already Knows How to Localize Changes</a></h3>
+<p class="meta">Jae-Woo Kim, Hyeongbeom Kim, Ue-Hwan Kim · 2026</p>
+<p class="summary"><strong>What they say:</strong> MedSAM2 (Ma et al., 2025) supplies the mask proposals for the Brain AD medical setting. The authors run its MedSAM2_latest checkpoint (SAM 2.1 Hiera-Tiny architecture) in automatic mask generation mode with points_per_side = 64 and pred_iou_thresh and stability_score_thresh both set to 0.6. Following the GeSCF approach, they binarize the change response map from the LVLM's attention heads at its mean value and keep the MedSAM2 masks that overlap it enough as the final change mask.</p>
+<ul class='contexts'><li class="ctx">For MedSAM (in Brain AD), we use the MedSAM2_latest checkpoint based on the SAM 2.1 Hiera-Tiny architecture, also in automatic mask generation mode with points_per_side =64, and set pred_iou_thresh and stability_score_thresh to 0.6.</li><li class="ctx">Finally, we binarize the obtained change response map using its mean value and select sufficiently overlapping SAM or MedSAM (Ma et al., 2025) mask proposals—following the paradigm in GeSCF (Kim &amp; Kim, 2025)—as the final change mask.</li></ul>
+</div><div class="card">
+<h3><a href="https://www.semanticscholar.org/paper/2601c69ed99cc7b4d6ac3b77d5798271be8ed243" target="_blank">Engineering Applications of Artificial Intelligence</a></h3>
+<p class="meta">Ammar Ahmed, A. Imran, Zenun Kastrati, Sher Muhammad Daudpota</p>
+<p class="summary"><strong>What they say:</strong> MedSAM2 is cited to support a warning that deep learning models can behave unreliably, so people should not over-rely on their automated decisions. The sentence says nothing specific about MedSAM2's method or results. It seems to be a general citation, possibly pointing to the human-in-the-loop correction that MedSAM2 uses to fix model errors in 3D medical image and video segmentation.</p>
+<ul class='contexts'><li class="ctx">Because of this behavior, it is not suitable for humans to over-rely on the automated decision-making of DL models.</li></ul>
+</div><hr><h2>Citing: <em>Evaluating General Purpose Vision Foundation Models for Medical Image Analysis: An Experimental Study of DINOv2 on Radiology Benchmarks</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.27853" target="_blank">SynerFuseCT: Synergistic Fusion of Vision Foundation Model and CNN for Osteoporosis Classification in HR-pQCT</a></h3>
+<p class="meta">Mohseu Rashid Subah, Aarya Sontakke, Farhan Sadik, S. Warden et al. (5 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> The work is cited as evidence that DINOv2, a task-agnostic foundation model pretrained on 142 million natural images, performs remarkably well on radiology benchmarks for medical image classification. It also supports the claim that large-scale pretraining improves generalization across domains and transfers knowledge to downstream tasks that have little labeled data.</p>
+<ul class='contexts'><li class="ctx">The large-scale pretraining allows better generalizability across domains and effective transfer of knowledge for downstream tasks with less labeled data [31].</li><li class="ctx">DINOv2 [23], a task-agnostic vision foundation model pretrained on 142 million natural images, has demonstrated remarkable performance in medical image classification, including radiology benchmarks [31], mammography [24], and dermatology [32].</li></ul>
+</div>
+</body></html>
