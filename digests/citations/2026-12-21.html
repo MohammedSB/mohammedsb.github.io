@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Citations — December 21, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.subtitle{font-size:.85rem;color:#888;margin-bottom:2.5rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem;margin-bottom:.75rem}
+h2 em{font-style:italic;text-transform:none;font-size:1rem;letter-spacing:0}
+h3{font-size:1.05rem;font-weight:500;margin:0 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.83rem;color:#666;margin-bottom:.5rem}
+.summary{font-size:.95rem;line-height:1.65;margin:.5rem 0}
+.contexts{list-style:none;padding:0;margin:.6rem 0 0}
+.ctx{font-size:.88rem;line-height:1.6;color:#444;background:#fff;border-left:3px solid #d0b0b8;padding:.5rem .9rem;margin-bottom:.4rem;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:.75rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+</style></head><body>
+<h1>New Citations — December 21, 2026</h1>
+<p class="subtitle">4 new citations found via Semantic Scholar</p>
+<h2>Citing: <em>ReXGroundingCT: A 3D Chest CT Dataset for Segmentation of Findings from Free-Text Reports</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2511.11450" target="_blank">VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation</a></h3>
+<p class="meta">M. Rokuss, M. Langenberg, Yannick Kirchhoff, F. Isensee et al. (11 authors) · 2025</p>
+<p class="summary"><strong>What they say:</strong> ReXGroundingCT is used as a public benchmark for evaluating free-text-prompted 3D segmentation, run with its official train/test splits. The authors note that it provides instance-level annotations of chest CT findings.</p>
+<ul class='contexts'><li class="ctx">We use the public ReX-GroundingCT [18] benchmark with official splits.</li><li class="ctx">This dataset is used for the ReX-GroundingCT [18] benchmark, which provides instance-level annotations.</li></ul>
+</div><hr><h2>Citing: <em>MedSAM2: Segment Anything in 3D Medical Images and Videos</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2601.03054" target="_blank">IBISAgent: Reinforcing Pixel-Level Visual Reasoning in MLLMs for Universal Biomedical Object Referring and Segmentation</a></h3>
+<p class="meta">Yan-Kai Jiang, Qiao-Ru Li, Bin Xu, Hao-Ran Sun et al. (9 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> No citing sentences were provided, so this is inferred from the abstract rather than quoted. IBISAgent most likely cites MedSAM2 as a promptable medical segmentation foundation model (extending SAM2 to 3D medical images and videos). It probably appears either as an off-the-shelf external segmentation tool that the MLLM calls with prompts such as boxes or points and refines over several rounds, or as a baseline for comparison, rather than a pixel decoder that has to be fine-tuned together with the MLLM.</p>
+
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2511.11450" target="_blank">VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation</a></h3>
+<p class="meta">M. Rokuss, M. Langenberg, Yannick Kirchhoff, F. Isensee et al. (11 authors) · 2025</p>
+<p class="summary"><strong>What they say:</strong> MedSAM2 most likely appears as an example of a SAM-style medical segmentation model that needs spatial prompts, such as points, boxes or masks, on 3D images and videos. VoxTell would set it against its own approach of segmenting from free-text clinical descriptions with no clicks or boxes.
+
+That's my inference, not something I confirmed. No citation sentences came with the request, and the attempt to fetch the paper from arXiv was blocked because web access isn't permitted in this session. The summary rests only on VoxTell's abstract and on how text-prompted segmentation papers usually cite MedSAM2. If you allow web access, I can pull the exact sentences from the paper.</p>
+
+</div><hr><h2>Citing: <em>State-of-the-Art Text-Prompted Medical Segmentation Models Struggle to Ground Chest CT Findings</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2511.11450" target="_blank">VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation</a></h3>
+<p class="meta">M. Rokuss, M. Langenberg, Yannick Kirchhoff, F. Isensee et al. (11 authors) · 2025</p>
+<p class="summary"><strong>What they say:</strong> They likely cite it as evidence that current text-prompted medical segmentation models, such as SAT, BiomedParse and similar systems, do poorly at turning free-text descriptions of chest CT findings into the right 3D regions. That gap is the motivation for VoxTell's free-text grounding of full clinical sentences and its multi-stage vision–language fusion.
+
+This is an inference, not a quote. No citing sentences were provided, and I couldn't open the VoxTell full text because the web-fetch permission wasn't granted. The claim rests only on the abstract and the cited paper's title, so treat it as tentative.</p>
+
+</div>
+</body></html>
