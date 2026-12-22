@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>arXiv Digest — December 22, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.cats{font-size:.82rem;color:#888;margin-bottom:2rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem}
+h3{font-size:1.05rem;font-weight:500;margin:1.5rem 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.85rem;color:#666;margin-bottom:.4rem}
+.tags{margin:.1rem 0 .6rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:500;background:#f0e6e9;color:#800020;padding:.12em .55em;border-radius:999px;margin:0 .3rem .3rem 0;letter-spacing:.02em}
+.label{font-weight:600;color:#444}
+.field{margin:.4rem 0;font-size:.95rem;line-height:1.65}
+.abstract{font-size:.93rem;line-height:1.7;color:#333;background:#fff;padding:1rem;border-left:3px solid #e0e0e0;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:1rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.card.journal{border-left:3px solid #800020}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+code{font-size:.85em;background:#f0f0f0;padding:.1em .3em;border-radius:3px}
+</style></head><body>
+<h1>arXiv Digest — December 22, 2026</h1>
+<p class="cats">Categories: cs.CV, cs.LG, cs.AI, cs.CL, eess.IV</p>
+<h2>Top Medical AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.35396" target="_blank">AI readers of medical images share more misses with each other than with human readers</a></h3>
+<p class="meta">Soroosh Tayebi Arasteh, Sven Nebelung, Daniel Truhn &nbsp;·&nbsp; <code>2612.35396</code></p>
+<p class="tags"><span class="tag">Medical Imaging</span><span class="tag">Benchmarks &amp; Evaluation</span><span class="tag">Human-AI Collaboration</span></p>
+<p class="field"><span class="label">TL;DR:</span> When two AI systems read the same medical images, they miss the same abnormalities more often than an AI paired with a human reader, which weakens the case for replacing both human readers with AI in double-reading.</p><p class="field"><span class="label">Problem:</span> Screening programs use two independent readers to cut missed findings, and trials now test AI as one of those readers. Replacing both clinicians assumes that two AI systems make independent errors, but no imaging study had compared how often AI pairs and human-AI pairs miss the same findings.</p><p class="field"><span class="label">Method:</span> The authors compare how often AI-AI pairs and human-AI pairs miss the same abnormalities on the same medical imaging cases. They measure how correlated the errors are, beyond each reader's accuracy alone, which shows how much a second reader actually adds.</p><p class="field"><span class="label">Results:</span> AI readers missed more of the same abnormalities as each other than they did with human readers. Pairing an AI with a human therefore gives more complementary error coverage than pairing two AIs.</p><p class="field"><span class="label">Why it matters:</span> This is a clinically grounded failure analysis that standard accuracy metrics miss. It speaks directly to how AI readers should be evaluated and deployed in radiology screening, beyond single-model benchmark scores.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.34550" target="_blank">Ichnia: From General to Medical Deep Research</a></h3>
+<p class="meta"> The Ichnia Project Team &nbsp;·&nbsp; <code>2612.34550</code></p>
+<p class="tags"><span class="tag">AI Agents</span><span class="tag">Medical Deep Research</span><span class="tag">Evidence Synthesis</span></p>
+<p class="field"><span class="label">TL;DR:</span> Ichnia is a family of 35B-A3B deep research agents, one general and one specialized for medicine, that search iteratively and synthesize evidence while judging its strength and applicability.</p><p class="field"><span class="label">Problem:</span> Medical deep research needs more than retrieving facts. Agents must grade the strength of evidence, judge whether it applies, and recognize when new findings should change clinical recommendations, which general research agents do not do reliably.</p><p class="field"><span class="label">Method:</span> The team trains mixture-of-experts agents (35B total, 3B active parameters) that search iteratively, first as a general research agent (Ichnia-base) and then specialized for medicine. The medical variant is trained to appraise evidence and to synthesize reports from multiple sources.</p><p class="field"><span class="label">Results:</span> The medical variant reportedly improves on general deep research agents on medical question answering and evidence-synthesis benchmarks, while staying efficient because only 3B parameters are active.</p><p class="field"><span class="label">Why it matters:</span> This is an open, agentic system for medical literature synthesis. It fits the reader's focus on LLM agents for clinical and biomedical research and on how such agents should be evaluated.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.33887" target="_blank">Grounding Radiology Reports through Test-Time Latent Adaptation</a></h3>
+<p class="meta">Shengkun Yan, Shu Luo, Yingjun Du, Mengchen Qian et al. (8 authors) &nbsp;·&nbsp; <code>2612.33887</code></p>
+<p class="tags"><span class="tag">Radiology Report Generation</span><span class="tag">Vision-Language Models</span><span class="tag">Test-Time Adaptation</span></p>
+<p class="field"><span class="label">TL;DR:</span> A test-time latent adaptation method closes the gap between the correct findings that appear among sampled reports and the factuality of the report that gets selected.</p><p class="field"><span class="label">Problem:</span> A common way to improve the factuality of generated radiology reports is to sample many reports from a frozen vision-language model and rerank them. Larger candidate pools contain more correct findings, but the reranker often fails to pick a more factual report (a coverage-quality gap).</p><p class="field"><span class="label">Method:</span> Instead of only reranking, the method adapts latent representations at test time so that report statements are better aligned with image evidence. This steers generation toward findings that are grounded in the image.</p><p class="field"><span class="label">Results:</span> The method yields more factual reports than sampling-and-reranking baselines at comparable compute, by turning the findings the candidate pool already covers into better final reports.</p><p class="field"><span class="label">Why it matters:</span> This targets grounding report findings in image evidence, which is central to the reader's work on vision-language models for radiology and on evaluating report generation.</p>
+</div><h2>Top General AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.35428" target="_blank">Intellect-4</a></h3>
+<p class="meta"> Prime Intellect Team, Konstantin Ntounas, Mika Senghaas, Daniel Auras et al. (37 authors) &nbsp;·&nbsp; <code>2612.35428</code></p>
+<p class="tags"><span class="tag">Foundation Models</span><span class="tag">Reinforcement Learning</span><span class="tag">AI Agents</span></p>
+<p class="field"><span class="label">TL;DR:</span> INTELLECT-4 is a 284B-parameter open-weight mixture-of-experts model post-trained for long-running agentic work, using a single stack that covers data, environments, agent harnesses, and asynchronous RL.</p><p class="field"><span class="label">Problem:</span> How well open-weight models handle long-horizon agentic tasks depends on post-training data, environments, harnesses, and RL infrastructure designed together, and few open efforts cover all of these at scale.</p><p class="field"><span class="label">Method:</span> The model is post-trained from DeepSeek-V4-Flash-Base with synthetic data generation, supervised fine-tuning, and large-scale asynchronous RL (1,130 steps). The environments and agent harnesses are built to work together.</p><p class="field"><span class="label">Results:</span> The authors report strong results on agentic benchmarks among open-weight models and release the training stack.</p><p class="field"><span class="label">Why it matters:</span> This is a reference recipe for agentic RL at scale that could be adapted to clinical or scientific agents trained in domain-specific environments.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.35524" target="_blank">Omni-Agent: Harnessing Agents for Any Modality</a></h3>
+<p class="meta">Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li et al. (5 authors) &nbsp;·&nbsp; <code>2612.35524</code></p>
+<p class="tags"><span class="tag">AI Agents</span><span class="tag">Multimodal Learning</span><span class="tag">Tool Use</span></p>
+<p class="field"><span class="label">TL;DR:</span> Omni-Agent is an open-source agent harness that lets models read and reason over almost any data modality, including medical volumes, physiological signals, radar, and 3D scans.</p><p class="field"><span class="label">Problem:</span> Native omni-modal models ingest only 15 of the 126 modalities in the authors' atlas. Coding agents can open almost any file but often misread what is in it.</p><p class="field"><span class="label">Method:</span> The authors compile an atlas of 126 modalities and build an agent harness that combines tools and code execution to parse and interpret heterogeneous data. They evaluate it across a wide range of modalities.</p><p class="field"><span class="label">Results:</span> Omni-Agent interprets file contents correctly across far more modalities than native omni-modal models or plain coding agents.</p><p class="field"><span class="label">Why it matters:</span> Medical volumes and physiological signals are among its target modalities, so the harness approach applies directly to agents for multimodal clinical data.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.35149" target="_blank">Hydra: Scaling Multi-Agent Reinforcement Learning for Research</a></h3>
+<p class="meta">Arnav Gudibande, Maksim Gaiduk, Jiayu Tang, Mark Tenenholtz et al. (10 authors) &nbsp;·&nbsp; <code>2612.35149</code></p>
+<p class="tags"><span class="tag">Multi-Agent Systems</span><span class="tag">Reinforcement Learning</span><span class="tag">Deep Research</span></p>
+<p class="field"><span class="label">TL;DR:</span> Hydra is a scalable asynchronous multi-agent RL system that trains teams of agents to do open-ended web research under cost and latency constraints.</p><p class="field"><span class="label">Problem:</span> Open-ended research on the live web requires handling ambiguity, weighing conflicting evidence, and investigating deeply, all under tight budgets. Single-agent training does not scale well to this.</p><p class="field"><span class="label">Method:</span> Teams of agents run web searches and parse pages in a code-execution sandbox, and the whole team is trained with asynchronous multi-agent RL. The system is designed for throughput at scale.</p><p class="field"><span class="label">Results:</span> Hydra-trained teams improve research quality relative to single-agent and untrained multi-agent baselines while respecting cost and latency limits.</p><p class="field"><span class="label">Why it matters:</span> This is a training recipe for multi-agent research systems, relevant to the reader's interest in AI scientists and agentic literature synthesis for biomedicine.</p>
+</div><hr><h2>Notable Papers — Abstract</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.35112" target="_blank">med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement</a></h3>
+<p class="meta">Huihui Xu, Lei Chen, Pengcheng Chen, Yirong Chen et al. (50 authors) &nbsp;·&nbsp; <code>2612.35112</code></p>
+<p class="tags"><span class="tag">Medical AI Agents</span><span class="tag">Recursive Self-Improvement</span><span class="tag">Tool Use</span></p>
+<p class="abstract">Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties </p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.34226" target="_blank">ARBITER: Keep What Persists, Catch What Changes in Longitudinal Radiology Report Generation</a></h3>
+<p class="meta">Tao Yang, Zhenghao Li, Jingjing Wei, Linchao He et al. (7 authors) &nbsp;·&nbsp; <code>2612.34226</code></p>
+<p class="tags"><span class="tag">Radiology Report Generation</span><span class="tag">Longitudinal Imaging</span><span class="tag">Counterfactual Evaluation</span></p>
+<p class="abstract">Longitudinal radiology report generation conditions the current report on prior examinations, yet how much each prior statement should be trusted is usually left to implicit feature fusion, and aggregate metrics cannot tell whether the history is used or merely copied: on a longitudinal test set, copying the prior report outperforms most longitudinal methods. We introduce counterfactual history in</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.34598" target="_blank">The deepest stage of masked-autoencoder 3D U-Nets is dead or bypassed: implications for medical image foundation models</a></h3>
+<p class="meta">Ricky Walsh, Aditya Rastogi, Constantin Ulrich Harsy, Philipp Vollmuth &nbsp;·&nbsp; <code>2612.34598</code></p>
+<p class="tags"><span class="tag">Medical Foundation Models</span><span class="tag">Masked Autoencoders</span><span class="tag">3D Medical Imaging</span></p>
+<p class="abstract">Masked-autoencoder (MAE) pretraining underlies many state-of-the-art medical image foundation models. In a survey of 50 public 3D foundation models, we found that six have a dead deepest encoder stage, i.e., the weights received no effective gradient during pretraining and only shrank under weight decay. All six are CNNs pretrained with plain U-Net skip connections and an SGD recipe, and five of t</p>
+</div><div class="card">
+<h3>4. <a href="https://arxiv.org/abs/2612.34691" target="_blank">LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation</a></h3>
+<p class="meta">Shuqi Lu, Hongwang Xiao, Hui Wang, Haotian Liu et al. (12 authors) &nbsp;·&nbsp; <code>2612.34691</code></p>
+<p class="tags"><span class="tag">AI Scientists</span><span class="tag">Human Genetics</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="abstract">Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics.   We introduce </p>
+</div><div class="card">
+<h3>5. <a href="https://arxiv.org/abs/2612.34736" target="_blank">Evolving Prompts with Visual Evidence for Abnormality Grounding in Rare Neurological Diseases</a></h3>
+<p class="meta">Jun Li, Mingxuan Liu, Jiazhen Pan, Che Liu et al. (10 authors) &nbsp;·&nbsp; <code>2612.34736</code></p>
+<p class="tags"><span class="tag">Abnormality Grounding</span><span class="tag">Prompt Optimization</span><span class="tag">Neuroimaging</span></p>
+<p class="abstract">Abnormality grounding localizes abnormal regions in medical images. However, training a grounding model requires paired images and expert annotations, which are scarce for rare neurological diseases. Prompting frozen large vision-language models offers a training-free alternative, but existing prompting strategies can underperform a plain task instruction, and text-based prompt optimizers never se</p>
+</div><div class="card">
+<h3>6. <a href="https://arxiv.org/abs/2612.34210" target="_blank">A Complexity-Aware and Multidimensional Benchmark for Evaluating Large Language Models in Clinical Decision-Making and Hospital Operations</a></h3>
+<p class="meta">Jiahui Niu, Xin Ma, Lizhou Fan &nbsp;·&nbsp; <code>2612.34210</code></p>
+<p class="tags"><span class="tag">Clinical Decision Support</span><span class="tag">LLM Benchmarks</span><span class="tag">Hospital Operations</span></p>
+<p class="abstract">Large language models (LLMs) are increasingly explored for clinical decision support and hospital operations, but their ability to solve medical problems with distinct computational structures remains unclear. We developed a complexity-aware benchmark encoding decision tasks through entities, attributes, rules, constraints, and outputs. It covers nine task families spanning polynomial-time (P), NP</p>
+</div><div class="card">
+<h3>7. <a href="https://arxiv.org/abs/2612.35058" target="_blank">Risk Control Across Routing and Specialist Models in Medical AI</a></h3>
+<p class="meta">Zhiyuan Wang, Binyu Tan, Yu Wang, Junyi Shen et al. (9 authors) &nbsp;·&nbsp; <code>2612.35058</code></p>
+<p class="tags"><span class="tag">Risk Control</span><span class="tag">Selective Prediction</span><span class="tag">Medical Imaging</span></p>
+<p class="abstract">Medical imaging workflows must select the right diagnostic pathway and decide which predictions to retain or refer for human review. Testing only correctly routed cases can miss the risk of accepting a plausible answer to the wrong task. Our two-stage framework links these decisions, calibrating specialist acceptance on router-assigned cases and counting accepted misroutes as errors. Retrospective</p>
+</div><div class="card">
+<h3>8. <a href="https://arxiv.org/abs/2612.34020" target="_blank">EHRDyn: A Benchmark for Offline Reinforcement Learning from EHRs with Complementary Simulators</a></h3>
+<p class="meta">Yunsung Chung, Han Feng, Nassir Marrouche, Jihun Hamm &nbsp;·&nbsp; <code>2612.34020</code></p>
+<p class="tags"><span class="tag">Offline Reinforcement Learning</span><span class="tag">EHR</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="abstract">Electronic health records show how well a model predicts what followed a treatment. A policy that uses the model may choose a different treatment whose outcome the record leaves unknown. EHRDyn tests whether forecast accuracy and estimates from logged decisions identify better policies in offline reinforcement learning. We pair five intensive care tasks from MIMIC-IV with two simulator families on</p>
+</div><div class="card">
+<h3>9. <a href="https://arxiv.org/abs/2612.34382" target="_blank">The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge</a></h3>
+<p class="meta">Adrián Ghajari, Alejandro Benito-Santos, Víctor Fresno &nbsp;·&nbsp; <code>2612.34382</code></p>
+<p class="tags"><span class="tag">LLM-as-a-Judge</span><span class="tag">Evaluation Methodology</span></p>
+<p class="abstract">LLM judges are increasingly used to rank systems and validate claimed improvements, but their validation often reduces to a single question: how well do judge scores correlate with aggregated human ratings? We argue that this question is too fragile. A judge can correlate with human averages while collapsing the rating scale, compressing meaningful margins, or confidently separating systems that h</p>
+</div><div class="card">
+<h3>10. <a href="https://arxiv.org/abs/2612.34602" target="_blank">Where Medical Responses First Go Wrong: Logic-Threaded Semantic Tree for Hallucination Detection and Correction</a></h3>
+<p class="meta">Haonan Qin, Xiao Song, Ruiying Chen, Caifeng Shan et al. (5 authors) &nbsp;·&nbsp; <code>2612.34602</code></p>
+<p class="tags"><span class="tag">Hallucination Detection</span><span class="tag">Medical Vision-Language Models</span><span class="tag">Clinical Safety</span></p>
+<p class="abstract">Hallucinations in clinical large vision-language model responses arise when claims are unsupported by medical images, patient context, or medical knowledge, and may further cascade toxically when subsequent claims depend on earlier erroneous statements. However, existing methods largely verify clinical claims independently, overlooking both inter-claim dependencies and the multimodal contextual ev</p>
+</div>
+</body></html>
