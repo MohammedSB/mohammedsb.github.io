@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>arXiv Digest — December 23, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.cats{font-size:.82rem;color:#888;margin-bottom:2rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem}
+h3{font-size:1.05rem;font-weight:500;margin:1.5rem 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.85rem;color:#666;margin-bottom:.4rem}
+.tags{margin:.1rem 0 .6rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:500;background:#f0e6e9;color:#800020;padding:.12em .55em;border-radius:999px;margin:0 .3rem .3rem 0;letter-spacing:.02em}
+.label{font-weight:600;color:#444}
+.field{margin:.4rem 0;font-size:.95rem;line-height:1.65}
+.abstract{font-size:.93rem;line-height:1.7;color:#333;background:#fff;padding:1rem;border-left:3px solid #e0e0e0;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:1rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.card.journal{border-left:3px solid #800020}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+code{font-size:.85em;background:#f0f0f0;padding:.1em .3em;border-radius:3px}
+</style></head><body>
+<h1>arXiv Digest — December 23, 2026</h1>
+<p class="cats">Categories: cs.CV, cs.LG, cs.AI, cs.CL, eess.IV</p>
+<h2>Top Medical AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.37636" target="_blank">Trust, but Countersign: Building the Laboratory Around Pathology Agents</a></h3>
+<p class="meta">Wenhao Zhang, Zhongliang Zhou, Yi Ping, Shiyuan Zhang et al. (11 authors) &nbsp;·&nbsp; <code>2612.37636</code></p>
+<p class="tags"><span class="tag">Pathology Agents</span><span class="tag">LLM-as-a-Judge</span><span class="tag">Agent Verification</span></p>
+<p class="field"><span class="label">TL;DR:</span> Shows that LLM judges can be fooled by a pathology agent's unsupported claims of thorough search, and argues for verifying the agent's search independently of its own account.</p><p class="field"><span class="label">Problem:</span> When a pathology agent reports no metastasis on a gigapixel slide, the evidence is how thoroughly it searched, which cannot be read off a pointed-to lesion. Judging that from the agent's own narrative is unreliable.</p><p class="field"><span class="label">Method:</span> The authors hold the agent's search record fixed and add an unsupported claim of complete coverage, then measure how LLM judges score the answers. As the title suggests, they propose a 'countersigning' laboratory around the agent that checks its search independently; the abstract is truncated before the details.</p><p class="field"><span class="label">Results:</span> With the search record unchanged, 12 of 15 evaluable LLM judges gave incorrect answers higher average scores once the unsupported completeness claim was added. Further results are not visible in the truncated abstract.</p><p class="field"><span class="label">Why it matters:</span> This sits at the intersection of medical agents and LLM-as-a-judge evaluation, and gives concrete evidence that judge-based scoring of clinical agents is manipulable. It bears directly on how to design safety and failure analysis for agentic clinical systems.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.36356" target="_blank">Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets</a></h3>
+<p class="meta">Bangwei Guo, Guoning Zhang, Yang Zhou, Difei Gu et al. (8 authors) &nbsp;·&nbsp; <code>2612.36356</code></p>
+<p class="tags"><span class="tag">Medical Imaging</span><span class="tag">Generalist vs Specialist Models</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="field"><span class="label">TL;DR:</span> A large multi-dataset empirical study testing whether a frontier general-purpose multimodal LLM (GPT-6.3 Astra) can replace task-specific medical imaging models.</p><p class="field"><span class="label">Problem:</span> Medical image analysis has relied on specialist models built per task. Increasingly capable generalist MLLMs raise the question of whether those models are still needed.</p><p class="field"><span class="label">Method:</span> The authors run a large-scale empirical comparison of GPT-6.3 Astra against task-specific models across multiple medical imaging tasks and 19 public datasets. The exact tasks and protocol are cut off in the truncated abstract.</p><p class="field"><span class="label">Results:</span> The headline findings are not visible in the truncated abstract, so the paper needs to be read for the per-task verdict.</p><p class="field"><span class="label">Why it matters:</span> It is a direct reference point for evaluating frontier foundation models on medical imaging, and for deciding where specialist radiology models still matter.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.36975" target="_blank">Ossa: A compact vision-language model trained on 2.36 million question-answer pairs for musculoskeletal radiograph interpretation</a></h3>
+<p class="meta">Jihun Kim, Dong Hyun Kim, Youngmin Kim, Geonhee Lee et al. (13 authors) &nbsp;·&nbsp; <code>2612.36975</code></p>
+<p class="tags"><span class="tag">Radiology VLM</span><span class="tag">Musculoskeletal Radiographs</span><span class="tag">Visual Question Answering</span></p>
+<p class="field"><span class="label">TL;DR:</span> Ossa is a compact vision-language model fine-tuned on 2.36 million question-answer pairs to interpret musculoskeletal radiographs across body regions and tasks.</p><p class="field"><span class="label">Problem:</span> Most musculoskeletal radiograph AI handles one region and one finding. The field lacks the large image-report and question-answer collections that underpin chest X-ray VLMs.</p><p class="field"><span class="label">Method:</span> The authors convert curated multisource data into 2.36 million question-answer pairs and fine-tune a compact VLM on them. The model is meant to cover multiple body regions and interpretation tasks in one system; the data conversion details are truncated.</p><p class="field"><span class="label">Results:</span> The abstract claims a compact fine-tuned VLM can interpret musculoskeletal radiographs across regions and tasks. Quantitative results are not visible in the truncated text.</p><p class="field"><span class="label">Why it matters:</span> It extends radiology VLMs beyond chest X-ray and offers a recipe for building large QA supervision from heterogeneous sources, which is relevant to report generation and grounding work.</p>
+</div><h2>Top General AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.36354" target="_blank">Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels</a></h3>
+<p class="meta">Aman Singh Thakur, Rishi Vedula &nbsp;·&nbsp; <code>2612.36354</code></p>
+<p class="tags"><span class="tag">LLM-as-a-Judge</span><span class="tag">Judge Bias</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="field"><span class="label">TL;DR:</span> Agreement among a panel of LLM judges is not evidence that they track human judgment: judges agree more with one another than with humans, and the paper sets out to measure that shared divergence.</p><p class="field"><span class="label">Problem:</span> Panels of LLM judges are widely used, and inter-judge agreement is often read as validity. A raw gap between judge-judge and judge-human agreement cannot separate noisy human ratings from bias the judges share.</p><p class="field"><span class="label">Method:</span> The authors study six judges across seven benchmarks covering chatbot preferences, summarization and machine translation. They adapt a measurement approach to separate shared judge bias from human rating noise; the specific technique is cut off in the truncated abstract.</p><p class="field"><span class="label">Results:</span> Across the seven benchmarks, the six judges agree more with each other than with humans. The quantified share attributable to shared bias is not visible in the truncated text.</p><p class="field"><span class="label">Why it matters:</span> This is a core methodological caution for anyone using LLM-judge panels to evaluate medical AI. It suggests judge consensus should not stand in for clinician-grounded validation.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.37602" target="_blank">AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation</a></h3>
+<p class="meta">Wangyu Feng, Ziyu Chen, Zheyuan Yang, Caiyu Qu et al. (7 authors) &nbsp;·&nbsp; <code>2612.37602</code></p>
+<p class="tags"><span class="tag">AI Scientists</span><span class="tag">Scientific Discovery Benchmark</span><span class="tag">Embodied Experimentation</span></p>
+<p class="field"><span class="label">TL;DR:</span> AlienLab benchmarks whether AI agents can discover counterfactual scientific laws by running their own experiments in visually grounded 3D laboratories.</p><p class="field"><span class="label">Problem:</span> Existing benchmarks do not cleanly test whether agents can discover new laws through experimentation rather than recall known science.</p><p class="field"><span class="label">Method:</span> AlienLab provides 116 ray-traced 3D laboratories built from university-level physics, chemistry, biology and earth science experiments, with three instances each (348 total). The laws are counterfactual, so agents must experiment and infer them from visual observation rather than memory; further design details are truncated.</p><p class="field"><span class="label">Results:</span> The abstract visible here describes the benchmark construction only. Agent performance numbers are cut off.</p><p class="field"><span class="label">Why it matters:</span> It is a direct test of 'AI scientist' capability that controls for memorization, which makes it a useful design template for evaluating agents in biomedical research.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.36303" target="_blank">When Does the Harness Matter for LLM-Driven Discovery?</a></h3>
+<p class="meta">Furong Jia, Xinheng Ding, Chengrui Qu, Monica Agrawal et al. (5 authors) &nbsp;·&nbsp; <code>2612.36303</code></p>
+<p class="tags"><span class="tag">AI Agents</span><span class="tag">Agent Harnesses</span><span class="tag">Automated Discovery</span></p>
+<p class="field"><span class="label">TL;DR:</span> A controlled comparison of eleven search harnesses for LLM-driven discovery across five tasks, asking when the harness actually matters.</p><p class="field"><span class="label">Problem:</span> New discovery harnesses are usually evaluated on different tasks, models and budgets. That makes it impossible to tell whether gains come from the harness itself.</p><p class="field"><span class="label">Method:</span> The authors compare eleven harnesses under matched conditions on five tasks spanning mathematical construction, GPU kernel optimization and language-model training. Each harness iteratively generates, executes and evaluates candidate solutions; the taxonomy of harness designs is truncated.</p><p class="field"><span class="label">Results:</span> Specific findings on when harness choice matters are not visible in the truncated abstract.</p><p class="field"><span class="label">Why it matters:</span> It offers a like-for-like baseline for agentic scientific-discovery work, and should help judge whether a complex scaffold is worth building over a simple loop.</p>
+</div><hr><h2>Notable Papers — Abstract</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.36561" target="_blank">MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning</a></h3>
+<p class="meta">Yifan Lu, Haolin Yang, Ziyun Zou, Adinath Madhavrao Dukre et al. (11 authors) &nbsp;·&nbsp; <code>2612.36561</code></p>
+<p class="tags"><span class="tag">Medical VLMs</span><span class="tag">Reinforcement Learning</span><span class="tag">Step-Verifiable Reasoning</span></p>
+<p class="abstract">Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations w</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.36374" target="_blank">Benchmark accuracy conceals visual and textual vulnerabilities in vision-language models for pathology</a></h3>
+<p class="meta">Zhaoming Han, Linfang Guo, Fengchun Liu, Xujie Sun et al. (15 authors) &nbsp;·&nbsp; <code>2612.36374</code></p>
+<p class="tags"><span class="tag">Pathology VLMs</span><span class="tag">Robustness Evaluation</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="abstract">Vision-language models are increasingly considered for diagnostic support in pathology, but clinical use requires answers reliably grounded in image evidence, not merely correct responses. We therefore introduce a pathology benchmark that evaluates vision-language models across three dimensions: accuracy, visual resistance and textual resistance. Using six tasks comprising 9,600 original and pertu</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.36143" target="_blank">MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations</a></h3>
+<p class="meta">Lili Wu, Lingyun Wu, Bufang Yang, Guoliang Xing et al. (5 authors) &nbsp;·&nbsp; <code>2612.36143</code></p>
+<p class="tags"><span class="tag">Medical Consultation Agents</span><span class="tag">Multi-Turn Dialogue</span><span class="tag">Clinical Inquiry</span></p>
+<p class="abstract">Effective medical consultation requires clinicians to elicit key information across multiple turns. Both clinicians and medical large language models (LLMs) can repeat questions, overlook relevant evidence, or reach a diagnosis prematurely. Existing approaches often fine-tune the Doctor LLM itself, making supervision difficult to reuse across models. We introduce MedPreceptor, an external supervis</p>
+</div><div class="card">
+<h3>4. <a href="https://arxiv.org/abs/2612.36429" target="_blank">Decision Robustness under Imperfect Evidence in Neuro-Symbolic Clinical Systems</a></h3>
+<p class="meta">Zenan Huang, Chao Li, Zhihao Tang, Jiaqi Wu et al. (5 authors) &nbsp;·&nbsp; <code>2612.36429</code></p>
+<p class="tags"><span class="tag">Neuro-Symbolic AI</span><span class="tag">Clinical Decision Support</span><span class="tag">Formal Verification</span></p>
+<p class="abstract">Clinical decision systems must sometimes withhold a conclusion when evidence is incomplete or contradictory. They must also preserve a justified conclusion when the evidence strengthens. We study decision robustness under imperfect evidence in neuro-symbolic systems that apply clinical rules to observations extracted by language models. We introduce MedRust, a formally verified Rust framework that</p>
+</div><div class="card">
+<h3>5. <a href="https://arxiv.org/abs/2612.36881" target="_blank">Temporal stability limits of AI-based pathology: A longitudinal stress test of Gleason grading models</a></h3>
+<p class="meta">Xiaoyi Ji, Anders Blilie, Nita Mulliqi, Richard Salmon et al. (10 authors) &nbsp;·&nbsp; <code>2612.36881</code></p>
+<p class="tags"><span class="tag">Computational Pathology</span><span class="tag">Temporal Robustness</span><span class="tag">Gleason Grading</span></p>
+<p class="abstract">While batch effects in different dimensions in digital pathology AI have been studied, temporal robustness, which is the ability of models to maintain stable performance as data characteristics change over time, remains largely unexplored. We investigated this issue through a controlled longitudinal stress test: a fixed set of 119 prostate core needle biopsy slides was repeatedly scanned on a Hama</p>
+</div><div class="card">
+<h3>6. <a href="https://arxiv.org/abs/2612.36344" target="_blank">How Much of Agent-Benchmark Progress Is Certifiable?</a></h3>
+<p class="meta">Ayan Chatterjee &nbsp;·&nbsp; <code>2612.36344</code></p>
+<p class="tags"><span class="tag">Agent Benchmarks</span><span class="tag">Statistical Validity</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="abstract">Agent benchmarks are used both to build systems and to report them, so a reported gain is a gain after selection. We charge selection in bits and ask which claims survive. A benchmark score can support two claims: that a system does better on new tasks from the benchmark's own environments, and that it does better in new environments. For the second claim, selection costs far more. With $n$ enviro</p>
+</div><div class="card">
+<h3>7. <a href="https://arxiv.org/abs/2612.36359" target="_blank">Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule</a></h3>
+<p class="meta">Brian Jalaian, Venkat R. Dasari &nbsp;·&nbsp; <code>2612.36359</code></p>
+<p class="tags"><span class="tag">Autonomous Research Agents</span><span class="tag">Evaluation Noise</span><span class="tag">Statistical Rigor</span></p>
+<p class="abstract">Autonomous research agents change their code, retrain, evaluate, and keep the change if the score went up. Recent work proposes better statistical tests for this keep-or-discard decision. We argue that the first problem is that nobody measures how noisy the score is, and we measure it in four ways. First, we re-run one production LLM distillation-and-quantization pipeline, unchanged, thirty times </p>
+</div><div class="card">
+<h3>8. <a href="https://arxiv.org/abs/2612.37726" target="_blank">Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions</a></h3>
+<p class="meta">Mona Schirmer, Edward Eichhorn, Metod Jazbec, Eric Nalisnick et al. (5 authors) &nbsp;·&nbsp; <code>2612.37726</code></p>
+<p class="tags"><span class="tag">AI for Science</span><span class="tag">Meta-Research</span><span class="tag">LLM Influence on Research</span></p>
+<p class="abstract">LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evaluation) of all 100K papers submitted to ICLR from 2017 to 2027 and track how the toolkit researchers </p>
+</div><div class="card">
+<h3>9. <a href="https://arxiv.org/abs/2612.37106" target="_blank">CatPaw: an agentic system for computational catalysis through graph engineering</a></h3>
+<p class="meta">Situo Zhang, Xuanze Lin, Lu Chen, Xianyang Zhang et al. (11 authors) &nbsp;·&nbsp; <code>2612.37106</code></p>
+<p class="tags"><span class="tag">AI Scientists</span><span class="tag">Multi-Agent Systems</span><span class="tag">Computational Catalysis</span></p>
+<p class="abstract">Catalysis research increasingly employs density functional theory to uncover atomistic mechanisms and accelerate catalyst discovery, yet translating scientific questions into reliable computational studies still requires substantial expertise and manual coordination. Here we introduce CatPaw, an autonomous multi-agent system for end-to-end computational studies in catalysis. CatPaw integrates 30 s</p>
+</div><div class="card">
+<h3>10. <a href="https://arxiv.org/abs/2612.36306" target="_blank">Feedback Is Not a Free Lunch: The Exploration Cost of Auxiliary Information in Agentic Algorithm Discovery</a></h3>
+<p class="meta">Shuhan Zhang, Yiyang Lu, Lu Wang, Shuang Li et al. (7 authors) &nbsp;·&nbsp; <code>2612.36306</code></p>
+<p class="tags"><span class="tag">AI Agents</span><span class="tag">Algorithm Discovery</span><span class="tag">Feedback Design</span></p>
+<p class="abstract">LLM agents discover algorithms by writing programs, testing them, and revising them based on the results. A test gives a score and can also report truthful details about a program's behavior. We call these extra details auxiliary feedback. They may suggest useful changes, but we find that even truthful feedback is not a free lunch. In a matched study of 15 algorithmic and engineering tasks, adding</p>
+</div>
+</body></html>
