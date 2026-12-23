@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Citations — December 23, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.subtitle{font-size:.85rem;color:#888;margin-bottom:2.5rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem;margin-bottom:.75rem}
+h2 em{font-style:italic;text-transform:none;font-size:1rem;letter-spacing:0}
+h3{font-size:1.05rem;font-weight:500;margin:0 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.83rem;color:#666;margin-bottom:.5rem}
+.summary{font-size:.95rem;line-height:1.65;margin:.5rem 0}
+.contexts{list-style:none;padding:0;margin:.6rem 0 0}
+.ctx{font-size:.88rem;line-height:1.6;color:#444;background:#fff;border-left:3px solid #d0b0b8;padding:.5rem .9rem;margin-bottom:.4rem;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:.75rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+</style></head><body>
+<h1>New Citations — December 23, 2026</h1>
+<p class="subtitle">5 new citations found via Semantic Scholar</p>
+<h2>Citing: <em>ReXGroundingCT: A 3D Chest CT Dataset for Segmentation of Findings from Free-Text Reports</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.32312" target="_blank">Where is the nodule? Refinement of nodule localisation in generated CT reports at inference time</a></h3>
+<p class="meta">Francesco Cremonesi, Giuseppe Orlando, O. Humbert, Marco Lorenzi · 2026</p>
+<p class="summary"><strong>What they say:</strong> ReXGroundingCT is presented as an example of an existing grounding dataset. Such datasets judge localisation using information outside the report itself, scoring single sentences against segmentation masks or bounding boxes. The citing paper contrasts this with its own approach, which evaluates nodule localisation directly in full free-text generated reports.</p>
+<ul class='contexts'><li class="ctx">Existing benchmarks evaluate localisation using information outside of the report: grounding datasets score single sentences against masks or boxes [4], spatial question answering benchmarks query models explicitly [3], while LLM-as-judge only give coarse location scores [5].</li></ul>
+</div><hr><h2>Citing: <em>MedSAM2: Segment Anything in 3D Medical Images and Videos</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.34268" target="_blank">EmbedWarp: Transform the Embedding, Not the Input</a></h3>
+<p class="meta">Fatma Müge Tekin, Anwai Archit, C. Pape · 2026</p>
+<p class="summary"><strong>What they say:</strong> The paper gives no context snippets, so this comes from its abstract alone. MedSAM2 is most likely cited as an example of a vision foundation model adapted for volumetric biomedical segmentation: it builds on SAM2 and segments 3D medical images and videos by propagating masks slice by slice from precomputed image embeddings. EmbedWarp's point is that such models are expensive to use when you change the input orientation, because their features don't transform with the input, so the image has to be encoded again.</p>
+
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.34191" target="_blank">From Evidence Conflict to Self-Correction in Multimodal Diagnostic Agents</a></h3>
+<p class="meta">Ting-Han Xu, Feng Liang, Nai-Fu Jiang, Pei-Kai Chen et al. (6 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> MedSAM2 serves as the segmentation tool for the BUSI breast ultrasound dataset, where it is paired with the BUS-CBM specialist classifier. It plays the same role as RetSAM, paired with JustRAIGS for REFUGE2, and MAKE, paired with DermFM-Zero-Open for HAM10000. These segmentation and specialist pairs supply the image readings and specialist predictions that the DSER diagnostic agent combines.</p>
+<ul class='contexts'><li class="ctx">We pair RetSAM [58] with JustRAIGS [55] for REFUGE2, Med-SAM2 [59] with BUS-CBM [56] for BUSI, and MAKE [60] with DermFM-Zero-Open [57] for HAM10000.</li></ul>
+</div><hr><h2>Citing: <em>Evaluating General Purpose Vision Foundation Models for Medical Image Analysis: An Experimental Study of DINOv2 on Radiology Benchmarks</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.33899" target="_blank">A foundation model for label-efficient analysis of ocular surface images</a></h3>
+<p class="meta">Mei-Lu Zhu, Zhi-Wei Wang, Yu-Xing Li, A. Mao et al. (13 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> It's cited as evidence that general-purpose self-supervised models trained on billions of natural images, such as DINOv2 (and DINOv3), have become strong baselines for medical imaging on their own, without domain-specific pretraining. That point supports the paper's choice to continue DINOv3 pretraining on ocular surface images.</p>
+<ul class='contexts'><li class="ctx">…the same time, general-purpose self-supervised models trained on billions of natural images, such as DINOv2 [17] and DINOv3 [18], have become strong baselines for medical imaging in their own right [19], and their training recipe underlies recent radiology and pathology foundation models [20, 21].</li></ul>
+</div><hr><h2>Citing: <em>Towards General Purpose Vision Foundation Models for Medical Image Analysis: An Experimental Study of DINOv2 on Radiology Benchmarks</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.35079" target="_blank">VetDINOv3: Specialising on Vet Data to Generalise To Human Radiographs</a></h3>
+<p class="meta">Nicole McNally, Xiao-Li Qiao, Tim Elsner, Andre Dourson et al. (5 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> Web search and page fetching were both blocked here, so I couldn't read the VetDINOv3 paper. I also had no citation sentences to go on. What follows is inferred from the abstract and the cited work's content, not from text in the paper.
+
+VetDINOv3 likely cites the DINOv2-on-radiology study as evidence that general-purpose, self-supervised DINO models trained on natural images transfer well to radiology tasks like classification and segmentation, across several benchmarks. That would support the authors' choice of a domain-agnostic DINO model as the starting point. They then add veterinary-specific pre-training and test whether it transfers to human radiographs.
+
+To get the exact wording, allow WebSearch/WebFetch and I'll pull the sentences that cite it.</p>
+
+</div>
+</body></html>
