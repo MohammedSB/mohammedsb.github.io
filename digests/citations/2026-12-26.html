@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Citations — December 26, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.subtitle{font-size:.85rem;color:#888;margin-bottom:2.5rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem;margin-bottom:.75rem}
+h2 em{font-style:italic;text-transform:none;font-size:1rem;letter-spacing:0}
+h3{font-size:1.05rem;font-weight:500;margin:0 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.83rem;color:#666;margin-bottom:.5rem}
+.summary{font-size:.95rem;line-height:1.65;margin:.5rem 0}
+.contexts{list-style:none;padding:0;margin:.6rem 0 0}
+.ctx{font-size:.88rem;line-height:1.6;color:#444;background:#fff;border-left:3px solid #d0b0b8;padding:.5rem .9rem;margin-bottom:.4rem;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:.75rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+</style></head><body>
+<h1>New Citations — December 26, 2026</h1>
+<p class="subtitle">6 new citations found via Semantic Scholar</p>
+<h2>Citing: <em>CRIMSON: A Clinically-Grounded LLM-Based Metric for Generative Radiology Report Evaluation</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.39475" target="_blank">RadFACETS: A Multi-Modality Resource of Physician Ratings of Generated Reports for Validating Report Evaluation Metrics</a></h3>
+<p class="meta">J. Moll, Jean-Philippe Corbeil, Ruo-Chen Li, Juampablo E. Heras Rivera et al. (34 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> CRIMSON (Baharoon et al., 2026) is grouped with CheXbert F1, RadGraph F1, SRR-BERT, RadCliQ-v1, GREEN and RadFact as a metric built on chest X-ray reports. Its agreement with experts was checked mainly on chest X-ray sets, including RadPref, which appears to come from the same Baharoon et al. 2026 citation and is noted as the only chest X-ray set that adds an overall quality rating to error annotations by type. On that basis, the paper treats CRIMSON as one of the metrics whose validity beyond chest X-ray (CT, MRI, ultrasound, histopathology) is untested, which RadFACETS is meant to check.</p>
+<ul class='contexts'><li class="ctx">Some of them use fixed label sets of chest findings (Smit et al., 2020; Delbrouck et al., 2025), others have components trained on chest X-ray reports (Jain et al., 2021; Ostmeier et al., 2024), and their agreement with experts has been established mainly on expert-annotated sets of chest X-ray reports such as ReXVal (Yu et al., 2023b) and RadPref (Baharoon et al., 2026).</li><li class="ctx">…are CheXbert F1 (Smit et al., 2020), RadGraph F1 with the original extractor (Jain et al., 2021), SRR-BERT (Delbrouck et al., 2025), RadCliQ-v1 (Yu et al., 2023a), GREEN with the released RadLlama2-7b judge (Ostmeier et al., 2024), CRIMSON (Baharoon et al., 2026) and Rad-Fact (Bannur et al., 2024).</li><li class="ctx">The chest X-ray sets in Table 1 annotate errors by type, and only RadPref adds an overall rating.</li></ul>
+</div><hr><h2>Citing: <em>ReXGroundingCT: A 3D Chest CT Dataset for Segmentation of Findings from Free-Text Reports</em></h2><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.41174" target="_blank">Acquisition-Physics-Defined Joint-Embedding Multi-View Learning for 3D Computed Tomography</a></h3>
+<p class="meta">F. Drexel, Maren Frederike Stumpf, Xiu-Feng Yang, Louca Malerba et al. (9 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> ReXGroundingCT is used as a token-level evaluation benchmark. Linear probes on held-out ReXGroundingCT scans segment nine families of chest findings, ranging from airway changes to opacities and nodules, which correspond to the dataset's categories 1a–1e and 2a–2d. The authors also note a property of the dataset's annotations: in the training split, annotators segmented at most three representative instances per finding.</p>
+<ul class='contexts'><li class="ctx">The nine finding families are the categories 1a to 1e and 2a to 2d of the dataset [44].</li><li class="ctx">At the token level, linear probes segmented organs and lesions on held-out AbdomenAtlas and CancerVerse scans and segmented nine families of chest findings, from airway changes to opacities and nodules, on held-out ReXGroundingCT scans [44].</li><li class="ctx">In the training split, annotators segmented no more than three representative instances per finding [44].</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2612.41372" target="_blank">Disease Foundation</a></h3>
+<p class="meta">P. Bassi, Szymon Płotka, Wen-Xuan Li, Fabian Ozga et al. (14 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> ReXGroundingCT is one of the datasets added to a variant of the Disease-Foundation-Set, together with CancerVerse and CT-RATE; this variant also keeps the private California CTs and drops Merlin. The authors also use it as the training set for a downstream experiment that fine-tunes Disease Foundation to segment lung nodules on chest CT.</p>
+<ul class='contexts'><li class="ctx">In relation to Disease-Foundation-Set, it excludes Mer-lin, but keeps the private CTs (California) and adds Can-cerVerse [51], CT-RATE [33], and RexGroundingCT [3].</li><li class="ctx">We also performed experiments on fine-tuning for lung nodule segmentation on chest CTs, training on the ReXGroundingCT dataset [3].</li></ul>
+</div><div class="card">
+<h3><a href="https://arxiv.org/abs/2611.13970" target="_blank">Counterfactual Analysis of Annotation Leakage in Text-Guided Medical Image Segmentation</a></h3>
+<p class="meta">Niran Nataraj, Ankita Das, C. K. Mohan, Kenji Kawashima · 2026</p>
+<p class="summary"><strong>What they say:</strong> They cite ReXGroundingCT (Baharoon et al., 2025), alongside Liu et al., 2023, as an example of referring segmentation, where the text must pick out one lesion among several candidates. The prompts in the datasets they audited don't do this, and they suggest that difference may explain why location words add little once the prompt already gives the lesion's size or extent.</p>
+<ul class='contexts'><li class="ctx">They do not ask for one of several candidate lesions, as referring segmentation does (Baharoon et al., 2025; Liu et al., 2023), which may explain why location words contribute little once the extent is given.</li></ul>
+</div><hr><h2>Citing: <em>MedSAM2: Segment Anything in 3D Medical Images and Videos</em></h2><div class="card">
+<h3><a href="https://doi.org/10.1109/EMBC60369.2026.11837451" target="_blank">Adaptive Wavelet Frequency Enhancement with Cross-Frequency Interaction for Left Ventricle Ultrasound Segmentation</a></h3>
+<p class="meta">Dong Sui, Dong-Hui Lei, Ya-Cong Li, Jin Li et al. (8 authors) · 2026</p>
+<p class="summary"><strong>What they say:</strong> The paper gives no citation sentences, so this is inferred from the abstract. MedSAM2 is most likely cited as a recent SAM-based foundation model for 3D medical image and video segmentation, including echocardiography videos. It probably appears as related work or a comparison baseline, as an example of current methods that model only the spatial domain and still struggle with blurred boundaries and subtle anatomical changes, which the frequency-aware FWEI-Net is meant to address.</p>
+
+</div><hr><h2>Citing: <em>Towards General Purpose Vision Foundation Models for Medical Image Analysis: An Experimental Study of DINOv2 on Radiology Benchmarks</em></h2><div class="card">
+<h3><a href="https://doi.org/10.36227/techrxiv.175339543.31696049/v1" target="_blank">Domain Shift and Generalization Strategies for Foundation Models in Clinical Imaging</a></h3>
+<p class="meta">Yijun Lia, Wei Chen, Fang-Fang Zhang, Ming-Hao Li et al. (8 authors) · 2025</p>
+<p class="summary"><strong>What they say:</strong> The DINOv2 radiology study is cited as the source for a "generalization curve," which plots model performance against the domain distance between training and evaluation sites to measure how much performance drops as that distance grows. The equation that should define the curve is missing from the extracted sentence, so its exact form isn't known.</p>
+<ul class='contexts'><li class="ctx">A generalization curve can be plotted as: which quantifies degradation as the domain distance between training and evaluation sites increases [55].</li></ul>
+</div>
+</body></html>
