@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>arXiv Digest — December 29, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.cats{font-size:.82rem;color:#888;margin-bottom:2rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem}
+h3{font-size:1.05rem;font-weight:500;margin:1.5rem 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.85rem;color:#666;margin-bottom:.4rem}
+.tags{margin:.1rem 0 .6rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:500;background:#f0e6e9;color:#800020;padding:.12em .55em;border-radius:999px;margin:0 .3rem .3rem 0;letter-spacing:.02em}
+.label{font-weight:600;color:#444}
+.field{margin:.4rem 0;font-size:.95rem;line-height:1.65}
+.abstract{font-size:.93rem;line-height:1.7;color:#333;background:#fff;padding:1rem;border-left:3px solid #e0e0e0;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:1rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.card.journal{border-left:3px solid #800020}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+code{font-size:.85em;background:#f0f0f0;padding:.1em .3em;border-radius:3px}
+</style></head><body>
+<h1>arXiv Digest — December 29, 2026</h1>
+<p class="cats">Categories: cs.CV, cs.LG, cs.AI, cs.CL, eess.IV</p>
+<h2>Top Medical AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.44471" target="_blank">LeGend: Towards 3D Lesion Grounding in Multimodal Large Language Models</a></h3>
+<p class="meta">Wenzhuo Xu, Yan-Jie Zhou, Tianyi Liu, Jing Xu et al. (9 authors) &nbsp;·&nbsp; <code>2612.44471</code></p>
+<p class="tags"><span class="tag">3D Lesion Grounding</span><span class="tag">Medical Vision-Language Models</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="field"><span class="label">TL;DR:</span> LeGend-Bench tests whether medical multimodal LLMs can find every required lesion in a 3D scan and back their judgments with complete spatial evidence.</p><p class="field"><span class="label">Problem:</span> Answer correctness and description-driven localization do not show whether a medical MLLM discovered all the lesions it should have, or whether its judgments rest on complete 3D evidence.</p><p class="field"><span class="label">Method:</span> The benchmark is built around complete, organ-scoped lesion discovery and scores judgments jointly with their spatial evidence. It uses shared lesion-instance annotations; the abstract is cut off before further method details.</p><p class="field"><span class="label">Results:</span> The supplied abstract is truncated before any quantitative results, so none are reported here.</p><p class="field"><span class="label">Why it matters:</span> This is directly on your core topic of grounding findings in 3D CT, and it offers an evaluation design that ties diagnostic claims to lesion-level spatial evidence.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.44310" target="_blank">Tomographic supervision expands what models learn from chest radiographs</a></h3>
+<p class="meta">Hanbin Ko, Sung Hye Kong, Gyeonghyun Cho, Yisak Kim et al. (8 authors) &nbsp;·&nbsp; <code>2612.44310</code></p>
+<p class="tags"><span class="tag">Chest X-ray</span><span class="tag">CT Supervision</span><span class="tag">Foundation Models</span></p>
+<p class="field"><span class="label">TL;DR:</span> LUCAS trains a chest-radiograph model with same-patient CT as the teacher, so it can learn findings that radiograph reports omit.</p><p class="field"><span class="label">Problem:</span> Chest-radiograph models are usually trained on and tested against radiologists' readings, yet radiographs can contain findings those reports leave out.</p><p class="field"><span class="label">Method:</span> Same-patient CT volumes and reports serve as a teacher during training only. LUCAS was trained on 167,427 real radiographs paired within one day with CT, in a controlled comparison where only the supervision changes while radiographs and network stay fixed.</p><p class="field"><span class="label">Results:</span> The abstract is truncated before the quantitative results; the title claims tomographic supervision expands what models learn from radiographs.</p><p class="field"><span class="label">Why it matters:</span> It challenges report-based labels as the ceiling for both training and evaluating radiology models, which bears on your work linking CT, reports and clinically grounded evaluation.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.44412" target="_blank">MedGlocal-Bench: Evaluating LLM Adaptation to Chinese and International Healthcare Standards Across Languages</a></h3>
+<p class="meta">Gaoyang Zhang, Xue Jiang, Song Liu, Xurui Li et al. (10 authors) &nbsp;·&nbsp; <code>2612.44412</code></p>
+<p class="tags"><span class="tag">Medical LLM Evaluation</span><span class="tag">Clinical Guidelines</span><span class="tag">Multilingual Benchmarks</span></p>
+<p class="field"><span class="label">TL;DR:</span> MedGlocal-Bench is a Chinese-English benchmark testing whether LLMs apply the right healthcare standard when the query language does not match the patient's place of care.</p><p class="field"><span class="label">Problem:</span> Healthcare standards differ across jurisdictions, so the same case may warrant different decisions depending on where care is delivered. LLMs serving users across regions may wrongly infer the applicable standard from the query language.</p><p class="field"><span class="label">Method:</span> The benchmark is bilingual and evaluates global-versus-local adaptation between Chinese and international standards. The abstract is truncated before construction details.</p><p class="field"><span class="label">Results:</span> The supplied abstract is truncated before any results.</p><p class="field"><span class="label">Why it matters:</span> It targets a clinically grounded failure mode that standard medical QA benchmarks miss, relevant to your interest in safety and failure analysis of medical LLMs.</p>
+</div><h2>Top General AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.44205" target="_blank">An Executable Benchmark for Faithful Evidence Revision in LLM-Based Scientific Synthesis</a></h3>
+<p class="meta">Siru Tao, Xin Xu, Qingze Wang &nbsp;·&nbsp; <code>2612.44205</code></p>
+<p class="tags"><span class="tag">AI Scientists</span><span class="tag">Evidence Synthesis</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="field"><span class="label">TL;DR:</span> EvidenceRevisionBench is an executable benchmark for whether LLMs revise a scientific synthesis faithfully when the underlying evidence changes.</p><p class="field"><span class="label">Problem:</span> When evidence changes, some parts of a synthesis should change and others should stay fixed. Existing evaluations do not test whether LLMs make exactly the right revisions.</p><p class="field"><span class="label">Method:</span> The benchmark introduces operation-conditioned revision contracts. These jointly evaluate numerical correctness, required state transitions and consistency across the synthesis; the abstract is truncated beyond that.</p><p class="field"><span class="label">Results:</span> The supplied abstract is truncated before any results.</p><p class="field"><span class="label">Why it matters:</span> Faithful updating is a core requirement for AI-scientist and living-review agents in biomedicine, and the executable contract design is a reusable evaluation idea.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.44534" target="_blank">Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents</a></h3>
+<p class="meta">Hamed Razavi &nbsp;·&nbsp; <code>2612.44534</code></p>
+<p class="tags"><span class="tag">Agent Benchmarks</span><span class="tag">Synthetic Data Validity</span><span class="tag">Agent Safety</span></p>
+<p class="field"><span class="label">TL;DR:</span> A preregistered audit tests whether validator-accepted synthetic benchmark items for tool-using agents actually reproduce the unsafe-action rates of a reference benchmark.</p><p class="field"><span class="label">Problem:</span> Synthetic agent benchmarks are filtered by a validator and the acceptance rate is read as quality. It is unverified whether accepted items elicit the same agent behaviour as real reference items.</p><p class="field"><span class="label">Method:</span> The authors assembled scenario pairs from 6,641 of 7,776 generation attempts by two generators with three prompts. They compared agent behaviour, measured as the rate of unsafe actions, on accepted versus rejected items against a reference benchmark.</p><p class="field"><span class="label">Results:</span> The abstract is truncated before the numbers; the title states that validator acceptance alone does not establish behavioural fidelity.</p><p class="field"><span class="label">Why it matters:</span> It is a caution for anyone building LLM-generated or LLM-filtered benchmarks, including medical agent evaluations, to validate behavioural fidelity and not just pass rates.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.44307" target="_blank">When Every Layer Says Success: Independent Measurement of Silent Policy Misses in Cross-System AI Workflows</a></h3>
+<p class="meta">Shreshta Shyamsundar, Chidambaram GS, Aniruddha Sadhukhan, Ashutosh Singh et al. (6 authors) &nbsp;·&nbsp; <code>2612.44307</code></p>
+<p class="tags"><span class="tag">AI Agents</span><span class="tag">Silent Failures</span><span class="tag">Workflow Evaluation</span></p>
+<p class="field"><span class="label">TL;DR:</span> PolicyClosureBench measures 'silent policy misses', where every layer of a cross-system agent workflow reports success but a policy-required action never happens.</p><p class="field"><span class="label">Problem:</span> Agent workflows can fail with no failed call: service contracts, agent claims, orchestrator verdicts and conventional graders all report success. Meanwhile a required approval, revocation, notification or downstream update is missing.</p><p class="field"><span class="label">Method:</span> The paper defines the silent policy miss and introduces a benchmark that measures disagreement between reported success and independently measured policy closure. The abstract is truncated before further details.</p><p class="field"><span class="label">Results:</span> The supplied abstract is truncated before any results.</p><p class="field"><span class="label">Why it matters:</span> Clinical agentic workflows have the same structure, with required orders, notifications and sign-offs, so independent outcome measurement over self-reported success matters for safety evaluation.</p>
+</div><hr><h2>Notable Papers — Abstract</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.45103" target="_blank">Auditing Confounds in Medical Classifiers with Calibrated Iterative Falsification Tests</a></h3>
+<p class="meta">Rez Samantha Z. Floresca, Edric Castel C. Hao &nbsp;·&nbsp; <code>2612.45103</code></p>
+<p class="tags"><span class="tag">Shortcut Learning</span><span class="tag">Medical Classifier Auditing</span><span class="tag">Confound Detection</span></p>
+<p class="abstract">Clinical classifiers built on frozen encoders are usually judged by an aggregate AUC, although a high AUC may come from acquisition source, patient identity, or recorded clinical variables that will not hold at a new hospital. However, existing shortcut tests examine one named cue and do not report their own error rates. We propose an iterative falsification audit for frozen-feature classifiers in</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.44131" target="_blank">SurgMotion-V2: A Video-Native Paradigm for Hour-Scale Multimodal Surgical Video Understanding</a></h3>
+<p class="meta">Jinlin Wu, Julien Quarez, Haotian Zheng, Rui Tang et al. (28 authors) &nbsp;·&nbsp; <code>2612.44131</code></p>
+<p class="tags"><span class="tag">Surgical Video Understanding</span><span class="tag">Long-Video Modeling</span><span class="tag">Multimodal Models</span></p>
+<p class="abstract">Surgical videos can span hours. Processing short clips or sparse frames can duplicate work, strain GPU memory, and separate live monitoring from post-operative review. We present SurgMotion-V2, a video-native paradigm for hour-scale multimodal surgical video understanding. Unified sequence and language modeling interleaves video frames and text in one causal stream with task-adaptive prediction sl</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.44854" target="_blank">An Entity-Criterion-Action graph for cross-specialty SGLT2 inhibitor guidance: knowledge representation and clinical decision support</a></h3>
+<p class="meta">Shiyao Xie, Pengwei Shao, Xiantong Zou, Ziyue Zhang et al. (7 authors) &nbsp;·&nbsp; <code>2612.44854</code></p>
+<p class="tags"><span class="tag">Clinical Decision Support</span><span class="tag">Computable Guidelines</span><span class="tag">Knowledge Graphs</span></p>
+<p class="abstract">Objective. To represent SGLT2 inhibitor prescribing recommendations from Chinese and international guidance as a computable, provenance-preserving Entity-Criterion-Action (ECA) graph, and to test whether an ECA graph-based computer-interpretable guideline (GCIG) with deterministic rule execution yields reliable patient-level prescribing decisions. Methods. Recommendations from 21 Chinese and 4 int</p>
+</div><div class="card">
+<h3>4. <a href="https://arxiv.org/abs/2612.44194" target="_blank">JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports</a></h3>
+<p class="meta">Yijin Li, Zixuan Deng, Hongjia Yang, Ruiqi Liu et al. (11 authors) &nbsp;·&nbsp; <code>2612.44194</code></p>
+<p class="tags"><span class="tag">Report-Conditioned Generation</span><span class="tag">Fetal Brain MRI</span><span class="tag">3D Medical Imaging</span></p>
+<p class="abstract">Fetal brain magnetic resonance imaging (MRI) provides a quantitative basis for assessing prenatal neurodevelopment and characterizing congenital anomalies. Nonetheless, representative three-dimensional (3D) datasets remain scarce due to acquisition challenges, data-sharing restrictions, and limited clinical coverage. However, report-guided 3D fetal brain MRI generation models that accurately repro</p>
+</div><div class="card">
+<h3>5. <a href="https://arxiv.org/abs/2612.45214" target="_blank">SteMy: Designing Agentic AI to Support Biology Lab Workflows</a></h3>
+<p class="meta">Enson Zheng, Yifei Qi, Winston La, Camryn Blum et al. (13 authors) &nbsp;·&nbsp; <code>2612.45214</code></p>
+<p class="tags"><span class="tag">AI Agents For Science</span><span class="tag">Biology Lab Workflows</span><span class="tag">Human-AI Interaction</span></p>
+<p class="abstract">Agentic AI is increasingly capable of supporting scientific work, yet how such agents should fit the situated, longitudinal, and physically constrained nature of laboratory research remains unclear. Through 10 months of embedded observation and co-design with eight stem cell researchers, we identified challenges in experimental work and stakeholder expectations for agentic support. These findings </p>
+</div><div class="card">
+<h3>6. <a href="https://arxiv.org/abs/2612.44748" target="_blank">ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis</a></h3>
+<p class="meta">Yu Wang, Hao Li, Gongbo Zhang, Jingjie Zhang et al. (10 authors) &nbsp;·&nbsp; <code>2612.44748</code></p>
+<p class="tags"><span class="tag">Self-Evolving Agents</span><span class="tag">AI Scientists</span><span class="tag">Biocatalysis</span></p>
+<p class="abstract">Self-evolving AI agents are reshaping scientific discovery by automating hypothesis generation, code synthesis and experimentation, yet remain largely confined to domains with deterministic verifiers or static tool orchestration. Enzymatic catalysis poses a harder frontier, spanning twelve orders of magnitude from sub-angstrom electron rearrangements and mutant kinetics to isoform selectivity and </p>
+</div><div class="card">
+<h3>7. <a href="https://arxiv.org/abs/2612.45142" target="_blank">Is AI the new calculator? Gains with the tool and learning without it</a></h3>
+<p class="meta">Seyed Mahmoud Sajjadi Mohammadabadi &nbsp;·&nbsp; <code>2612.45142</code></p>
+<p class="tags"><span class="tag">AI In Education</span><span class="tag">Learning Outcomes</span><span class="tag">Meta-Analysis</span></p>
+<p class="abstract">Generative artificial intelligence (AI) is often called the new calculator: a tool that raises performance in use without weakening what learners can do alone. We tested this claim by separating tests taken with and without the tool. Study 1 synthesized 39 randomized and quasi-experimental studies. AI raised scores on tests that allowed it (Hedges' g = 0.56), but its effect on tests without it was</p>
+</div><div class="card">
+<h3>8. <a href="https://arxiv.org/abs/2612.45094" target="_blank">Accuracy Is Not Validity: Construct Validity Auditing for LLM Essay Graders</a></h3>
+<p class="meta">Yaoshuo Wu, Haiqin Yang, Zhong Ming &nbsp;·&nbsp; <code>2612.45094</code></p>
+<p class="tags"><span class="tag">LLM-as-a-Judge</span><span class="tag">Construct Validity</span><span class="tag">Automated Essay Scoring</span></p>
+<p class="abstract">In automated English essay scoring, quadratic weighted kappa (QWK) with human scores remains the de facto standard for large language model (LLM) graders. However, QWK on unmodified essays does not reveal whether irrelevant text can inflate scores. Building on prior two-sided behavioral testing, we introduce the Construct Validity Margin (CVM), which compares score inflation from irrelevant edits </p>
+</div><div class="card">
+<h3>9. <a href="https://arxiv.org/abs/2612.44815" target="_blank">Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair</a></h3>
+<p class="meta">Xikai Yan, Chenxi Lin, Xiaolin Sun, Dong Sun et al. (6 authors) &nbsp;·&nbsp; <code>2612.44815</code></p>
+<p class="tags"><span class="tag">Coding Agents</span><span class="tag">Completion Claim Reliability</span><span class="tag">Agent Evaluation</span></p>
+<p class="abstract">LLM-based coding agents are increasingly deployed for repository-level program repair, and developers act on their completion claims to decide whether to review a patch, schedule another attempt, or close the issue. However, a passing patch and a trustworthy completion claim are different outcomes: agents can report success after nearly every attempt, and evaluations that score only patch acceptan</p>
+</div><div class="card">
+<h3>10. <a href="https://arxiv.org/abs/2612.44868" target="_blank">Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation</a></h3>
+<p class="meta">Mikhail Seleznyov, Gleb Knyshev, Elena Tutubalina &nbsp;·&nbsp; <code>2612.44868</code></p>
+<p class="tags"><span class="tag">LLM-as-a-Judge</span><span class="tag">Emergent Misalignment</span><span class="tag">Reproducible Evaluation</span></p>
+<p class="abstract">Emergent misalignment (EM) is a recently discovered phenomenon in which exposing an aligned large language model (LLM) to a narrow set of harmful examples (via fine-tuning or in-context learning) induces broadly misaligned behaviour far beyond the source domain. The de-facto EM evaluation protocol relies on a proprietary LLM judge (most often GPT-4o). This makes the assessment costly and poorly re</p>
+</div>
+</body></html>
