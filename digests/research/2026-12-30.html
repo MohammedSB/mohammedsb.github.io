@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>arXiv Digest — December 30, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.cats{font-size:.82rem;color:#888;margin-bottom:2rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem}
+h3{font-size:1.05rem;font-weight:500;margin:1.5rem 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.85rem;color:#666;margin-bottom:.4rem}
+.tags{margin:.1rem 0 .6rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:500;background:#f0e6e9;color:#800020;padding:.12em .55em;border-radius:999px;margin:0 .3rem .3rem 0;letter-spacing:.02em}
+.label{font-weight:600;color:#444}
+.field{margin:.4rem 0;font-size:.95rem;line-height:1.65}
+.abstract{font-size:.93rem;line-height:1.7;color:#333;background:#fff;padding:1rem;border-left:3px solid #e0e0e0;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:1rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.card.journal{border-left:3px solid #800020}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+code{font-size:.85em;background:#f0f0f0;padding:.1em .3em;border-radius:3px}
+</style></head><body>
+<h1>arXiv Digest — December 30, 2026</h1>
+<p class="cats">Categories: cs.CV, cs.LG, cs.AI, cs.CL, eess.IV</p>
+<h2>Top Medical AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.46587" target="_blank">Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis</a></h3>
+<p class="meta">Xuhui Zheng &nbsp;·&nbsp; <code>2612.46587</code></p>
+<p class="tags"><span class="tag">Clinical Dialogue Agents</span><span class="tag">Diagnostic Question Asking</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="field"><span class="label">TL;DR:</span> A benchmark on PreVisit-Core and MIMIC-IV that tests whether pre-visit AI assistants ask the right follow-up questions, separating better questioning from better use of the same facts.</p><p class="field"><span class="label">Problem:</span> Patients ask AI assistants what a symptom could be and whether it can wait, and the answer may hinge on a symptom they mention only if asked. Scoring the final advice alone cannot tell better questioning from better reasoning, and gives little guidance on which questions to reward.</p><p class="field"><span class="label">Method:</span> The benchmark is built on PreVisit-Core and MIMIC-IV and uses simulated patients whose disclosures are restricted, so information surfaces only when the assistant asks for it. This makes the value of each question measurable separately from the final diagnosis or triage answer. The abstract excerpt is truncated, so the training and reward details are not visible.</p><p class="field"><span class="label">Results:</span> The truncated abstract does not report quantitative results. The title indicates the authors also learn a questioning policy targeted at diagnostically relevant information.</p><p class="field"><span class="label">Why it matters:</span> It bears directly on evaluating interactive medical agents: it treats information gathering as a measurable skill and addresses simulated-patient leakage, a known weakness of dialogue-based clinical benchmarks.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.46573" target="_blank">DrugArc: Evaluating AI Agents from Scientific Investigation to Drug Development Decisions</a></h3>
+<p class="meta">Ryan Kim, Euijong Jung, Sang Lee &nbsp;·&nbsp; <code>2612.46573</code></p>
+<p class="tags"><span class="tag">AI Scientists</span><span class="tag">Drug Development</span><span class="tag">Agent Benchmarks</span></p>
+<p class="field"><span class="label">TL;DR:</span> DrugArc is an oncology-led benchmark of 191 research tasks that evaluates AI agents from scientific investigation through to justified drug development decisions.</p><p class="field"><span class="label">Problem:</span> Drug development objectives determine which scientific questions must be answered and what evidence supports the next research action. Existing agent benchmarks rarely test that full arc from evidence to decision.</p><p class="field"><span class="label">Method:</span> The 191 tasks span seven areas of therapeutic discovery and development. Each requires evidence acquisition, quantitative analysis, biological or clinical interpretation and, where appropriate, a justified decision. The excerpt is truncated before the grading protocol and the agents evaluated.</p><p class="field"><span class="label">Results:</span> The truncated abstract does not give agent performance figures.</p><p class="field"><span class="label">Why it matters:</span> It is a decision-grounded benchmark for AI-scientist agents in biomedicine, useful as a reference for designing agentic evaluations that score the quality of the decision, not just the retrieved answer.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.45907" target="_blank">MedRule: Rethinking rule-based medical image analysis in the era of large language models</a></h3>
+<p class="meta">Chulong Zhang, Chenghao Qiu, Feiyang Du, Zhenyu Yang &nbsp;·&nbsp; <code>2612.45907</code></p>
+<p class="tags"><span class="tag">LLM Agents</span><span class="tag">Medical Image Classification</span><span class="tag">Interpretable Models</span></p>
+<p class="field"><span class="label">TL;DR:</span> MedRule has LLM agents write and revise feature-extraction code and statistical classifiers for medical images, aiming for rule-based predictors competitive with neural networks.</p><p class="field"><span class="label">Problem:</span> Classical medical image classifiers learn from a fixed set of hand-designed measurements. The question is whether LLMs can design the measurements themselves and still compete with modern deep networks.</p><p class="field"><span class="label">Method:</span> Agents are given whole images and class labels and iteratively revise both the feature-extraction code and the statistical classifier built on it. The output is an executable program, not a set of learned weights. The excerpt is truncated before the datasets and loop details.</p><p class="field"><span class="label">Results:</span> The truncated abstract frames the goal as classical predictors competitive with modern neural networks but does not show the numbers.</p><p class="field"><span class="label">Why it matters:</span> It applies agentic code generation to medical imaging and yields inspectable programs, which connects the reader's interests in agentic workflows and in auditable, clinically grounded models.</p>
+</div><h2>Top General AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.45905" target="_blank">CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation</a></h3>
+<p class="meta">Keyu Zhao, Qingbin Zeng, Fengli Xu, Fanjin Zhang et al. (6 authors) &nbsp;·&nbsp; <code>2612.45905</code></p>
+<p class="tags"><span class="tag">AI Scientists</span><span class="tag">Scientific Ideation</span><span class="tag">LLM Reasoning</span></p>
+<p class="field"><span class="label">TL;DR:</span> CreaThink trains LLMs in how to think creatively when generating research ideas, instead of only wrapping them in ideation workflows or mapping a research gap straight to an idea.</p><p class="field"><span class="label">Problem:</span> Existing ideation methods either imitate the visible process of human ideation with workflows or train a direct gap-to-idea mapping. Both tell the model to think but not how, so the reasoning behind an idea stays unstructured.</p><p class="field"><span class="label">Method:</span> The paper proposes teaching the model explicit creative-thinking structure for the reasoning that leads to an idea. The excerpt is truncated before the training recipe and data are described.</p><p class="field"><span class="label">Results:</span> The truncated abstract does not report results.</p><p class="field"><span class="label">Why it matters:</span> Ideation is the first stage of automated research systems, so structured ideation reasoning is directly relevant to building and evaluating AI-scientist pipelines for biomedical research.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.45996" target="_blank">BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks</a></h3>
+<p class="meta">Xikai Yang, Xuan Liu, Dong Sun, Wenyang Wu et al. (7 authors) &nbsp;·&nbsp; <code>2612.45996</code></p>
+<p class="tags"><span class="tag">Benchmark Auditing</span><span class="tag">Construct Validity</span><span class="tag">LLM-as-a-Judge</span></p>
+<p class="field"><span class="label">TL;DR:</span> BenchAudit audits whether the scored dimensions of app-generation agent benchmarks measure what they claim and whether their judges and oracles are reliable.</p><p class="field"><span class="label">Problem:</span> Multi-dimensional benchmarks rank agents by aggregating scores for success, quality, experience, stability, aesthetics and backend completeness. What each dimension actually measures is rarely verified, so dimensions may compute unintended constructs and judges may be unreliable.</p><p class="field"><span class="label">Method:</span> The paper audits construct validity and oracle reliability per dimension in app-generation benchmarks. The excerpt is truncated before the audit procedure is detailed.</p><p class="field"><span class="label">Results:</span> The truncated abstract does not give the findings.</p><p class="field"><span class="label">Why it matters:</span> The same failure modes (invalid constructs, unreliable LLM judges) affect medical AI benchmarks, so the audit approach could transfer to clinically grounded metrics and judge validation.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.46899" target="_blank">Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems</a></h3>
+<p class="meta">Jingxian Shuai, Xiaobin Tan, Qirui Chen, Xufei Su et al. (7 authors) &nbsp;·&nbsp; <code>2612.46899</code></p>
+<p class="tags"><span class="tag">Agent Safety</span><span class="tag">Tool-Use Agents</span><span class="tag">Failure Analysis</span></p>
+<p class="field"><span class="label">TL;DR:</span> The SESA Test measures the gap between the safety stance an LLM agent states and what it actually does when executing through tools.</p><p class="field"><span class="label">Problem:</span> As LLMs power agentic systems, safeguards expressed in text may not carry over to tool-mediated execution. That stated-to-enacted discrepancy has lacked a measurement.</p><p class="field"><span class="label">Method:</span> The Stated-Enacted Safety Alignment Test compares an agent's stated safety stance with its enacted behaviour. The excerpt is truncated before the per-scenario construction is described.</p><p class="field"><span class="label">Results:</span> The truncated abstract does not report the measured gap.</p><p class="field"><span class="label">Why it matters:</span> Clinical agents are usually safety-tested through question answering. This work argues, and offers a method to check, that safety must be evaluated on actions, which matters for failure analysis of medical agents.</p>
+</div><hr><h2>Notable Papers — Abstract</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.46971" target="_blank">An Audited LLM Framework and Synthetic Text Dataset for Structuring Rectal Cancer MRI Narratives</a></h3>
+<p class="meta">Maria Batrakova, Ana Miguel Simões, João Abrantes, Pedro Gouveia et al. (5 authors) &nbsp;·&nbsp; <code>2612.46971</code></p>
+<p class="tags"><span class="tag">Structured Radiology Reporting</span><span class="tag">Rectal Cancer MRI</span><span class="tag">Synthetic Data</span></p>
+<p class="abstract">Objective: To develop an auditable framework and paired synthetic dataset for evaluating the conversion of rectal cancer MRI staging narratives into structured reports. Materials and Methods: A template based on European Society of Gastrointestinal and Abdominal Radiology recommendations, reviewed by a senior radiology resident, guided rule-based generation of structured records, of which 1,000 we</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.45919" target="_blank">Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging</a></h3>
+<p class="meta">Rushitha Santhoshi Mamidala, Adrian Kohut, John Michael Templeton, Ankur Mali &nbsp;·&nbsp; <code>2612.45919</code></p>
+<p class="tags"><span class="tag">Neuro-Symbolic AI</span><span class="tag">Cancer Staging</span><span class="tag">Clinical Guidelines</span></p>
+<p class="abstract">The 2023 revision of the FIGO staging system for endometrial cancer integrates molecular classification with anatomical and histopathological criteria. Because revised stages cannot be derived from earlier stages by a fixed mapping, existing cohorts must be restaged case by case, and automated restaging is clinically useful only if accurate, adaptable to guideline revisions, and verifiable by clin</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.46034" target="_blank">How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents</a></h3>
+<p class="meta">Daanish Aleem Qureshi, Syed Asad Rizvi, Jenel Armstrong, Aakash Patel et al. (9 authors) &nbsp;·&nbsp; <code>2612.46034</code></p>
+<p class="tags"><span class="tag">Biomedical AI Agents</span><span class="tag">Knowledge Graphs</span><span class="tag">DNA Methylation</span></p>
+<p class="abstract">AI agents answer biological questions by querying databases and knowledge graphs, yet how the storage format of that knowledge affects their accuracy and efficiency has not been measured. In this work, we conduct a controlled study of different data storage formats for DNA methylation data, a domain which requires structured retrieval. We introduce MethylGraph, a multilayer heterogeneous knowledge</p>
+</div><div class="card">
+<h3>4. <a href="https://arxiv.org/abs/2612.46970" target="_blank">Self-improving AI successfully performs spine interventions</a></h3>
+<p class="meta">Blanca Inigo, Michelle Song, Zeli Ma, Samuel Blake et al. (7 authors) &nbsp;·&nbsp; <code>2612.46970</code></p>
+<p class="tags"><span class="tag">Autonomous Surgery</span><span class="tag">Self-Improving AI</span><span class="tag">Spine Interventions</span></p>
+<p class="abstract">A growing shortage of specialized providers limits patient access to timely interventional treatment. Autonomous surgical systems offer a solution by letting a single provider simultaneously treat multiple patients. A fundamental barrier to autonomy is that contemporary artificial intelligence (AI) learns from vast amounts of human demonstrations, which are difficult or impossible to acquire in su</p>
+</div><div class="card">
+<h3>5. <a href="https://arxiv.org/abs/2612.46770" target="_blank">Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control</a></h3>
+<p class="meta">Sangzin Ahn &nbsp;·&nbsp; <code>2612.46770</code></p>
+<p class="tags"><span class="tag">Medical LLMs</span><span class="tag">Social Stigma</span><span class="tag">Patient Experience</span></p>
+<p class="abstract">Medical sociology distinguishes clinical pathology (disease), social judgment (sickness), and first-person experience (illness). Large language models (LLMs) can be prompted for these perspectives, yet whether role prompting captures social stigma or patient experience remains unclear. Ten LLMs chose which of two conditions was closer to a reference condition, with five text encoders as unprompted</p>
+</div><div class="card">
+<h3>6. <a href="https://arxiv.org/abs/2612.46110" target="_blank">OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading</a></h3>
+<p class="meta">Hehao Qin, Zhuo Sun, Rui Su, Yang Yang et al. (6 authors) &nbsp;·&nbsp; <code>2612.46110</code></p>
+<p class="tags"><span class="tag">LLM-as-a-Judge</span><span class="tag">Automated Grading</span><span class="tag">AI for Education</span></p>
+<p class="abstract">Evaluating open-ended responses is central to LLM-as-a-Judge systems, process reward modeling, and educational grading. Valid answers can differ in both reasoning and content: a student may pose a different valid question about a chart, defend an unexpected position, or identify only one of two emotions in a poem. Comparing the response with a single solution cannot reliably distinguish these case</p>
+</div><div class="card">
+<h3>7. <a href="https://arxiv.org/abs/2612.46964" target="_blank">RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience</a></h3>
+<p class="meta">Mengjie Ren, Guozhao Mo, Xingyu Li, Jie Lou &nbsp;·&nbsp; <code>2612.46964</code></p>
+<p class="tags"><span class="tag">Coding Agents</span><span class="tag">Interactive Benchmarks</span><span class="tag">Multi-Turn Evaluation</span></p>
+<p class="abstract">Strong performance on static, final-state coding benchmarks does not guarantee reliable real-world assistance, where requirements and environments evolve across turns and intermediate failures can require supervision and rework. We introduce RealCodeBench, an interactive benchmark of 100 multi-turn scenarios reconstructed from recorded contributor-agent sessions. These scenarios jointly model engi</p>
+</div><div class="card">
+<h3>8. <a href="https://arxiv.org/abs/2612.46805" target="_blank">Discovering explicit mechanics formulations with agentic AI</a></h3>
+<p class="meta">Chang Sun, Zhaoyang Hu, Daijun Hu, Hou Yi Chia et al. (5 authors) &nbsp;·&nbsp; <code>2612.46805</code></p>
+<p class="tags"><span class="tag">AI Scientists</span><span class="tag">Agentic Scientific Discovery</span><span class="tag">Symbolic Regression</span></p>
+<p class="abstract">Discovering explicit formulations in mechanics requires determining which physical mechanisms govern a response and how to represent their interactions mathematically. This work investigates whether artificial intelligence (AI) agents can undertake these scientific tasks across eight diverse mechanics problems through a common process of inquiry. Drawing on established domain knowledge and high-fi</p>
+</div><div class="card">
+<h3>9. <a href="https://arxiv.org/abs/2612.46254" target="_blank">When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks</a></h3>
+<p class="meta">Zhikai Jia, Qiufen Xia &nbsp;·&nbsp; <code>2612.46254</code></p>
+<p class="tags"><span class="tag">Efficient LLM Evaluation</span><span class="tag">Model Selection</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="abstract">Evaluating large language models typically requires every model to answer every benchmark question. To select the best model, we can stop evaluating a candidate once we have enough evidence to rule it out. Existing methods exploit correlations by asking models the same questions. We observe that when strong models err on different questions, their average score can be more stable than any individu</p>
+</div><div class="card">
+<h3>10. <a href="https://arxiv.org/abs/2612.46497" target="_blank">Large Language Measurement: Stability and Validity in LLM-Assisted Text Coding</a></h3>
+<p class="meta">Margaret J. Foster &nbsp;·&nbsp; <code>2612.46497</code></p>
+<p class="tags"><span class="tag">LLM Text Annotation</span><span class="tag">Measurement Validity</span><span class="tag">Evaluation Methodology</span></p>
+<p class="abstract">Researchers increasingly use large language models (LLMs) to code text. However, validating the resulting data remains expensive and reintroduces the bottleneck of human attention. One solution to this scaling problem is to look for validation signals that do not require human annotation, such as consistency across coding runs and models. We test how informative these signals are in corpora that s</p>
+</div>
+</body></html>
