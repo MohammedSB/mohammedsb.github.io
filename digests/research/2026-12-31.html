@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>arXiv Digest — December 31, 2026</title>
+<style>
+body{font-family:"Segoe UI",system-ui,sans-serif;max-width:860px;margin:0 auto;padding:1.5rem;color:#222;background:#f5f5f5}
+h1{font-size:1.8rem;font-weight:300;color:#800020;border-bottom:2px solid #800020;padding-bottom:.5rem;margin-bottom:.4rem}
+.cats{font-size:.82rem;color:#888;margin-bottom:2rem}
+h2{font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#800020;margin-top:2.5rem}
+h3{font-size:1.05rem;font-weight:500;margin:1.5rem 0 .25rem}
+h3 a{color:#800020;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.meta{font-size:.85rem;color:#666;margin-bottom:.4rem}
+.tags{margin:.1rem 0 .6rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:500;background:#f0e6e9;color:#800020;padding:.12em .55em;border-radius:999px;margin:0 .3rem .3rem 0;letter-spacing:.02em}
+.label{font-weight:600;color:#444}
+.field{margin:.4rem 0;font-size:.95rem;line-height:1.65}
+.abstract{font-size:.93rem;line-height:1.7;color:#333;background:#fff;padding:1rem;border-left:3px solid #e0e0e0;border-radius:0 4px 4px 0}
+.card{background:#fff;border-radius:6px;padding:1.25rem 1.5rem;margin:1rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.card.journal{border-left:3px solid #800020}
+hr{border:none;border-top:1px solid #e0e0e0;margin:2rem 0}
+code{font-size:.85em;background:#f0f0f0;padding:.1em .3em;border-radius:3px}
+</style></head><body>
+<h1>arXiv Digest — December 31, 2026</h1>
+<p class="cats">Categories: cs.CV, cs.LG, cs.AI, cs.CL, eess.IV</p>
+<h2>Top Medical AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.48673" target="_blank">"No Errors Found": Review Verdicts Shift the Threshold at Which Large Language Models Flag Medical Errors</a></h3>
+<p class="meta">Nahid Hossain, Md Faisal Kabir &nbsp;·&nbsp; <code>2612.48673</code></p>
+<p class="tags"><span class="tag">Clinical Error Detection</span><span class="tag">LLM Safety Evaluation</span><span class="tag">Medical LLMs</span></p>
+<p class="field"><span class="label">TL;DR:</span> A controlled experiment shows that uninformative review-status metadata such as "no errors found" shifts the threshold at which open-weight LLMs flag errors in clinical notes.</p><p class="field"><span class="label">Problem:</span> LLMs are proposed as a second check for errors in clinical notes, but benchmarks omit the author, signature and review status that accompany a note in deployment. It is unknown whether that context biases the model's error flagging.</p><p class="field"><span class="label">Method:</span> The authors vary only an uninformative metadata header while keeping note text, task and model fixed. They use signal detection theory to separate the components of the models' error-flagging behaviour, so a shifted flagging threshold can be told apart from a change in the ability to detect errors.</p><p class="field"><span class="label">Results:</span> Per the title, review verdicts shift the threshold at which the models flag medical errors. The abstract is truncated before any effect sizes, so the magnitude is not available here.</p><p class="field"><span class="label">Why it matters:</span> This is a clean failure analysis for clinical LLM checkers and bears directly on LLM-as-a-judge and safety evaluation for medicine. The signal-detection design is reusable for your own evaluation work.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.47583" target="_blank">ClipForest: Exploiting Anatomical Continuity for Visual Token Compression in 3D Medical Images</a></h3>
+<p class="meta">Junyu Lu, Yueqin Diao, Hao Lin, Huihui Fang et al. (5 authors) &nbsp;·&nbsp; <code>2612.47583</code></p>
+<p class="tags"><span class="tag">3D Medical Imaging</span><span class="tag">Vision-Language Models</span><span class="tag">Visual Token Compression</span></p>
+<p class="field"><span class="label">TL;DR:</span> ClipForest compresses visual tokens for 3D medical vision-language models by exploiting anatomical continuity across adjacent slices.</p><p class="field"><span class="label">Problem:</span> High-resolution 3D medical images produce long visual token sequences, which makes inference costly for medical VLMs. Existing compression selects representative slices or salient tokens and ignores continuity across slices, so repeated views of the same structure consume the token budget.</p><p class="field"><span class="label">Method:</span> ClipForest uses the continuity of anatomical structures across neighbouring slices to cut redundant tokens that repeatedly observe the same structure. The abstract is truncated before the mechanism is described in detail.</p><p class="field"><span class="label">Results:</span> The truncated abstract reports no quantitative results; the stated aim is to free the limited token budget for other content in the volume.</p><p class="field"><span class="label">Why it matters:</span> Token budget is a core bottleneck for 3D CT vision-language models, including grounding and report generation. An anatomy-aware compression scheme is directly applicable to that pipeline.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.47620" target="_blank">Learning the dynamics of clinical trajectories during hospitalization</a></h3>
+<p class="meta"> The LYNIC Project Team &nbsp;·&nbsp; <code>2612.47620</code></p>
+<p class="tags"><span class="tag">EHR Foundation Models</span><span class="tag">Clinical Trajectory Modeling</span><span class="tag">Hospital Medicine</span></p>
+<p class="field"><span class="label">TL;DR:</span> LYNIC is a model of clinical trajectories during hospitalization that aims to build unified patient representations which generalize across clinical tasks.</p><p class="field"><span class="label">Problem:</span> Heterogeneous clinical data are hard to integrate into unified patient representations that generalize across tasks. In-hospital data add high temporal density and irregular timing of observations and interventions.</p><p class="field"><span class="label">Method:</span> LYNIC learns the dynamics of inpatient trajectories from diverse clinical observations and therapeutic interventions. The abstract is truncated before the architecture and training setup are described.</p><p class="field"><span class="label">Results:</span> The truncated abstract gives no results; the paper is framed around generalization across clinical tasks.</p><p class="field"><span class="label">Why it matters:</span> This is a biomedical foundation model for inpatient EHR data. It is worth checking how the authors evaluate it, and whether any validation is real-world or prospective.</p>
+</div><h2>Top General AI Papers — Full Summary</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.48797" target="_blank">Self-evolving AI agents acquire and transfer experimental know-how</a></h3>
+<p class="meta">Kailu Zhou, Abdur-Raheem Al-Hallak, Logan Sundaram, Ruhi Yusuf et al. (9 authors) &nbsp;·&nbsp; <code>2612.48797</code></p>
+<p class="tags"><span class="tag">AI Scientists</span><span class="tag">Self-Improving Agents</span><span class="tag">Lab Automation</span></p>
+<p class="field"><span class="label">TL;DR:</span> Self-evolving AI agents acquire experimental know-how by running experiments and then transfer it, addressing knowledge that is usually tacit and travels with people.</p><p class="field"><span class="label">Problem:</span> Experimental know-how, the practical judgment that makes apparatus deliver a result, is largely tacit, so it accumulates slowly and spreads poorly. Agents now run experiments and retain experience across sessions, but it had not been shown that know-how they acquire this way can be transferred.</p><p class="field"><span class="label">Method:</span> The authors study agents that evolve their own guidance from experimental experience and test whether what they learn carries over. The abstract is truncated before the system and experimental setting are described.</p><p class="field"><span class="label">Results:</span> Per the title, the agents both acquire and transfer experimental know-how. Quantitative results are not in the truncated abstract.</p><p class="field"><span class="label">Why it matters:</span> This is directly on the AI-scientist and agentic-research theme. Transferable procedural memory is a plausible ingredient for agents working in biomedical labs or clinical workflows.</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.49090" target="_blank">Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results</a></h3>
+<p class="meta">Zhen Yang &nbsp;·&nbsp; <code>2612.49090</code></p>
+<p class="tags"><span class="tag">LLM Paper Review</span><span class="tag">Research Integrity</span><span class="tag">Benchmarks &amp; Evaluation</span></p>
+<p class="field"><span class="label">TL;DR:</span> A test of 14 current LLMs on 240 fabricated and 120 genuine results tables measures how much a model's "checked, nothing wrong" verdict is worth.</p><p class="field"><span class="label">Problem:</span> LLMs are increasingly used to check scientific papers. It is unclear how reliable a clean verdict is when the results have been fabricated.</p><p class="field"><span class="label">Method:</span> The authors plant flaws of a known kind in each fabricated table while keeping everything else consistent. They then evaluate 14 models on the fabricated tables alongside genuine ones.</p><p class="field"><span class="label">Results:</span> Models solve 70.8% of one class of items, those in which the numbers contain a particular kind of flaw; the abstract is cut off before the remaining results. The title indicates that models vouch for fabricated results.</p><p class="field"><span class="label">Why it matters:</span> This matters for LLM-as-a-judge reliability and for AI-scientist pipelines that verify their own outputs. The planted-flaw design carries over to auditing medical AI evaluations.</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.49083" target="_blank">Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation</a></h3>
+<p class="meta">Anikait Singh, Chelsea Finn, Aviral Kumar, Rémi Munos &nbsp;·&nbsp; <code>2612.49083</code></p>
+<p class="tags"><span class="tag">LLM Agents</span><span class="tag">Learned Evaluators</span><span class="tag">Task Adaptation</span></p>
+<p class="field"><span class="label">TL;DR:</span> Meta-Rubrics learns to discover rubrics at deployment time so LLM agents can adapt to under-specified tasks that have no task-specific evaluator.</p><p class="field"><span class="label">Problem:</span> Reinforcement learning and inference-time search have driven gains in verifiable domains like math and coding, but they rely on a verification-generation gap where checking is easier than producing. Open-ended deployments have under-specified objectives and no evaluator to supply that signal.</p><p class="field"><span class="label">Method:</span> The approach learns to discover rubrics at deployment, which then stand in for the missing evaluator during task adaptation. The abstract is truncated before the training procedure is described.</p><p class="field"><span class="label">Results:</span> The truncated abstract gives no numbers; the title claims efficient task adaptation.</p><p class="field"><span class="label">Why it matters:</span> Rubric discovery is closely tied to LLM-as-a-judge and clinically grounded metrics. Medicine is a domain where verifiers are scarce, so this line of work is a natural fit.</p>
+</div><hr><h2>Notable Papers — Abstract</h2><div class="card">
+<h3>1. <a href="https://arxiv.org/abs/2612.48158" target="_blank">Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries</a></h3>
+<p class="meta">Adi Simhi, Tal Haklay, Vineet Verma, Dakota Robarts et al. (9 authors) &nbsp;·&nbsp; <code>2612.48158</code></p>
+<p class="tags"><span class="tag">Biomedical RAG</span><span class="tag">Hallucination Detection</span><span class="tag">Faithfulness Evaluation</span></p>
+<p class="abstract">LLMs paired with retrieval-augmented generation are increasingly deployed to synthesize biomedical literature for drug development and clinical decision support. However, models tend to produce unfaithful statements that are hard to detect. A question-answering dataset with retrieved literature evidence was constructed from 1,403 gene-function queries. We developed an exhaustive confabulation taxo</p>
+</div><div class="card">
+<h3>2. <a href="https://arxiv.org/abs/2612.47743" target="_blank">ChrestoMed: Designing the Dataset to train a 2B Vision-Language Model for the MMBU Challenge</a></h3>
+<p class="meta">Aliaksei Kaliutau &nbsp;·&nbsp; <code>2612.47743</code></p>
+<p class="tags"><span class="tag">Biomedical VLMs</span><span class="tag">Training Data Design</span><span class="tag">Domain Adaptation</span></p>
+<p class="abstract">General vision-language models poorly perceive biomedical images, and the MMBU challenge measures this with open-ended questions over 35 imaging submodalities. We introduce ChrestoMed, a training methodology to improve domain adaptation. We more than doubled a 2B vision-language model's task accuracy on the MMBU development set without changing a single weight in its vision encoder. ChrestoMed tur</p>
+</div><div class="card">
+<h3>3. <a href="https://arxiv.org/abs/2612.48856" target="_blank">FidOpt: A frictionless research exchange for biomedical imaging</a></h3>
+<p class="meta">Valentin Boussot, Matthew McCormick &nbsp;·&nbsp; <code>2612.48856</code></p>
+<p class="tags"><span class="tag">Biomedical Imaging</span><span class="tag">Reproducible Benchmarking</span><span class="tag">Research Infrastructure</span></p>
+<p class="abstract">To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a unique preprocessing pipeline, pick splits, reimplement metrics and generate baselines. Every paper does this again, and a little differently: of the 111 papers on image registration and synthesis at MICCAI 2024 and 2025, we found only eight that use even one dataset with the same s</p>
+</div><div class="card">
+<h3>4. <a href="https://arxiv.org/abs/2612.48712" target="_blank">TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System</a></h3>
+<p class="meta">Lorenzo Mannocci, Francesca Naretto, Anna Monreale &nbsp;·&nbsp; <code>2612.48712</code></p>
+<p class="tags"><span class="tag">Clinical Decision Support</span><span class="tag">Explainable AI</span><span class="tag">Retrieval-Augmented Generation</span></p>
+<p class="abstract">The ability to explain Artificial Intelligence systems is increasingly important in healthcare, where predictive models support high-stakes decisions but can remain difficult for clinicians to interpret. Traditional explanation methods provide useful insights, but their outputs may still be difficult to understand. Large Language Models can address this limitation by generating natural-language ex</p>
+</div><div class="card">
+<h3>5. <a href="https://arxiv.org/abs/2612.48285" target="_blank">ChemScientistBench: can AI agents work as computational chemists?</a></h3>
+<p class="meta">Fangyuan Li, Hongyi Chen, Lingli Ge, Zhiyan Zhong et al. (9 authors) &nbsp;·&nbsp; <code>2612.48285</code></p>
+<p class="tags"><span class="tag">AI Scientists</span><span class="tag">Agent Benchmarks</span><span class="tag">Computational Chemistry</span></p>
+<p class="abstract">Artificial intelligence is moving from performing individual research tasks towards autonomous research. When scientists pose a question without specifying a research plan, to what extent can agents investigate it indepen?dently and draw reliable conclusions? Task success rates alone are insufficient to assess two key judgements in autonomous research, namely what evidence is needed to test a hypo</p>
+</div><div class="card">
+<h3>6. <a href="https://arxiv.org/abs/2612.48915" target="_blank">EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses</a></h3>
+<p class="meta">Yan Zhan, Ziteng Feng, Yuxiang Xie, Zhenyu Cui et al. (11 authors) &nbsp;·&nbsp; <code>2612.48915</code></p>
+<p class="tags"><span class="tag">Agent Harness Optimization</span><span class="tag">Evaluation Variance</span><span class="tag">Agent Memory</span></p>
+<p class="abstract">When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the prompts, tools, and control logic of language ag</p>
+</div><div class="card">
+<h3>7. <a href="https://arxiv.org/abs/2612.49041" target="_blank">Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget</a></h3>
+<p class="meta">Viet Vu, Lihua Lei, Zhenyu Zhao, Xiaoman Luo et al. (5 authors) &nbsp;·&nbsp; <code>2612.49041</code></p>
+<p class="tags"><span class="tag">LLM-as-a-Judge</span><span class="tag">Model Routing</span><span class="tag">Calibration</span></p>
+<p class="abstract">Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with</p>
+</div><div class="card">
+<h3>8. <a href="https://arxiv.org/abs/2612.48402" target="_blank">General-purpose LLMs outperform protein foundation models in designing protein circular permutation</a></h3>
+<p class="meta">Yikun Zhang, Kaiyi Jiang &nbsp;·&nbsp; <code>2612.48402</code></p>
+<p class="tags"><span class="tag">Protein Design</span><span class="tag">Biological Foundation Models</span><span class="tag">LLM Capabilities</span></p>
+<p class="abstract">General-purpose large language models (LLMs) have shown emerging capabilities in protein design, yet their utility remains unclear for tasks where specialized protein models already excel. Here, we ask whether general-purpose LLMs can outperform specialized models on a protein design task that remains challenging for existing approaches. We examined a protein circular permutation task, which requi</p>
+</div><div class="card">
+<h3>9. <a href="https://arxiv.org/abs/2612.48457" target="_blank">Robust Judges for Detecting Hallucinations and Biases in Multi-modal Educational Exams</a></h3>
+<p class="meta">Miriam Coccia, Renzo Degiovanni, Jordi Cabot &nbsp;·&nbsp; <code>2612.48457</code></p>
+<p class="tags"><span class="tag">LLM-as-a-Judge</span><span class="tag">AI for Education</span><span class="tag">Multimodal Evaluation</span></p>
+<p class="abstract">Assessment providers increasingly use multi-modal large language models (VLMs) both to generate image-based test items and to evaluate them before human review (MLLM-as-a-Judge). This poses risks: a judge that misses defects may expose students to invalid items or stereotype threat, whereas one that over-flags wastes reviewers' time. Testing such judges is difficult because no ground-truth oracle </p>
+</div><div class="card">
+<h3>10. <a href="https://arxiv.org/abs/2612.48240" target="_blank">Automating Planning Research with AI Agents</a></h3>
+<p class="meta">Augusto B. Corrêa, André G. Pereira, Jendrik Seipp &nbsp;·&nbsp; <code>2612.48240</code></p>
+<p class="tags"><span class="tag">AI Scientists</span><span class="tag">Research Automation</span><span class="tag">Coding Agents</span></p>
+<p class="abstract">Automated planners rely on decades of algorithmic research and engineering. So far, large language models (LLMs) have helped planning mostly by generating plans directly or writing single components inside existing planners. In this paper, we show that off-the-shelf AI agents can automate much of the research and engineering cycle, building and verifying complete planners from scratch. We present </p>
+</div>
+</body></html>
