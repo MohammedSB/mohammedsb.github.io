@@ -639,6 +639,8 @@ h1 {
     color: #800020;
     margin-bottom: 0.5rem;
     direction: rtl;
+    white-space: pre-line;
+    line-height: 1.7;
 }
 
 .proverb-english {

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mohammed Baharoon</title>
-    <link rel="stylesheet" href="styles.css?v=24">
+    <link rel="stylesheet" href="styles.css?v=25">
     <link rel="icon" type="image/png" href="visual/tea.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -153,7 +153,7 @@
     <footer class="proverb-footer">
         <p class="proverb-arabic" id="proverb-ar"></p>
         <p class="proverb-english" id="proverb-en"></p>
-        <p class="proverb-source">Source: <a href="https://faculty.kfupm.edu.sa/coe/gutub/Arabic_Misc/Hundred_Advise_Arabic.htm" target="_blank" rel="noopener noreferrer">100 حكمة عالمية وعصرية</a></p>
+        <p class="proverb-source" id="proverb-by"></p>
     </footer>
 
     <div id="imageModal" class="modal">
@@ -210,6 +210,7 @@
                 var p = proverbs[Math.floor(Math.random() * proverbs.length)];
                 document.getElementById('proverb-ar').textContent = '« ' + p.ar + ' »';
                 document.getElementById('proverb-en').textContent = p.en;
+                document.getElementById('proverb-by').textContent = p.by || '';
             })
             .catch(function() {
                 document.getElementById('proverb-ar').textContent = '« من جدّ وجد »';

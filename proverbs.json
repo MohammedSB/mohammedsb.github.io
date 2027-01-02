@@ -1,54 +1,262 @@
 [
-  { "ar": "أن تضيء شمعة صغيرة خير لك من أن تنفق عمرك تلعن الظلام", "en": "Lighting a small candle is better than spending your life cursing the darkness." },
-  { "ar": "لا يحزنك إنك فشلت مادمت تحاول الوقوف على قدميك من جديد", "en": "Do not grieve that you failed, so long as you keep trying to stand on your feet again." },
-  { "ar": "خير لك أن تسأل مرتين من أن تخطأ مرة واحدة", "en": "Better to ask twice than to err once." },
-  { "ar": "إن بيتاً يخلو من كتاب هو بيت بلا روح", "en": "A house without books is a house without a soul." },
-  { "ar": "ليس القوي من يكسب الحرب دائماً وإنما الضعيف من يخسر السلام دائماً", "en": "The strong is not he who always wins the war, but the weak is he who always loses the peace." },
-  { "ar": "من يحب الشجرة يحب أغصانها", "en": "He who loves the tree loves its branches." },
-  { "ar": "إذا اختفى العدل من الأرض لم يعد لوجود الإنسان قيمة", "en": "If justice vanishes from the earth, human existence loses its value." },
-  { "ar": "ليست السعادة في أن تعمل دائماً ما تريد بل في أن تريد ما تعمله", "en": "Happiness is not in always doing what you want, but in wanting what you do." },
-  { "ar": "صديقك من يصارحك بأخطائك لا من يجملها ليكسب رضاءك", "en": "Your true friend tells you your faults, not the one who sugarcoats them to win your approval." },
-  { "ar": "الصداقة بئر يزداد عمقاً كلما أخذت منه", "en": "Friendship is a well that deepens the more you draw from it." },
-  { "ar": "الابتسامة كلمة طيبة بغير حروف", "en": "A smile is a kind word without letters." },
-  { "ar": "لا تفكر في المفقود حتى لا تفقد الموجود", "en": "Do not dwell on what is lost, lest you lose what you still have." },
-  { "ar": "من قنع من الدنيا باليسير هان عليه كل عسير", "en": "He who is content with little finds every hardship easy." },
-  { "ar": "الكلمة الطيبة جواز مرور إلى كل القلوب", "en": "A kind word is a passport to every heart." },
-  { "ar": "إذا ازداد الغرور نقص السرور", "en": "When vanity increases, joy decreases." },
-  { "ar": "الضمير المطمئن خير وسادة للراحة", "en": "A clear conscience is the best pillow for rest." },
-  { "ar": "من يزرع المعروف يحصد الشكر", "en": "He who plants kindness harvests gratitude." },
-  { "ar": "البستان الجميل لا يخلو من الأفاعي", "en": "Even the most beautiful garden is not free of snakes." },
-  { "ar": "العمر هو الشيء الوحيد الذي كلما زاد نقص", "en": "Age is the only thing that decreases the more it increases." },
-  { "ar": "المال خادمٌ جيد لكنه سيدٌ فاسد", "en": "Money is a good servant but a bad master." },
-  { "ar": "عظمة عقلك تخلق لك الحسّاد وعظمة قلبك تخلق لك الأصدقاء", "en": "The greatness of your mind creates enviers; the greatness of your heart creates friends." },
-  { "ar": "من يقع في خطأ فهو إنسان ومن يصرّ عليه فهو شيطان", "en": "He who makes a mistake is human; he who persists in it is a devil." },
-  { "ar": "قوة السلسلة تقاس بقوة أضعف حلقاتها", "en": "The strength of a chain is measured by its weakest link." },
-  { "ar": "من اشترى ما لا يحتاج إليه باع ما يحتاج إليه", "en": "He who buys what he does not need sells what he needs." },
-  { "ar": "إذا بلغت القمة فوجّه نظرك إلى السفح لترى من عاونك في الصعود إليها", "en": "When you reach the summit, look down to see who helped you climb." },
-  { "ar": "من عاش بوجهين مات لا وجه له", "en": "He who lives with two faces dies with none." },
-  { "ar": "تكلّم وأنت غاضب فستقول أعظم حديث تندم عليه طوال حياتك", "en": "Speak while angry and you will make the greatest speech you will ever regret." },
-  { "ar": "لا تجادل بليغاً ولا سفيهاً فالبليغ يغلبك والسفيه يؤذيك", "en": "Do not argue with the eloquent or the foolish — the eloquent will defeat you and the fool will hurt you." },
-  { "ar": "حسن الخلق يستر كثيراً من السيئات كما أن سوء الخلق يغطي كثيراً من الحسنات", "en": "Good character conceals many faults, just as bad character conceals many virtues." },
-  { "ar": "قليل من العلم مع العمل به أنفع من كثير من العلم مع قلة العمل به", "en": "A little knowledge put to use is better than much knowledge left idle." },
-  { "ar": "الإنسان لا لحمه يؤكل ولا جلده يلبس فماذا فيه غير حلاوة اللسان", "en": "A person's flesh is not eaten nor skin worn — what remains but the sweetness of the tongue?" },
-  { "ar": "من ركب الحق غلب الخلق", "en": "He who rides with truth conquers all." },
-  { "ar": "عندما يمشي الكسل في الطريق فلا بدّ أن يلحق به الفقر", "en": "When laziness walks the road, poverty will surely follow." },
-  { "ar": "إذا أردت أن تحتفظ بصديق فكن أنت أولاً صديق", "en": "If you want to keep a friend, be one first." },
-  { "ar": "كن مستمعاً جيداً لتكن متحدثاً لبقاً", "en": "Be a good listener and you will be an eloquent speaker." },
-  { "ar": "كل الظلام الذي في الدنيا لا يستطيع أن يخفي ضوء شمعة مضيئة", "en": "All the darkness in the world cannot hide the light of a single candle." },
-  { "ar": "من أذنب وهو يضحك دخل النار وهو يبكي", "en": "He who sins while laughing enters the fire while weeping." },
-  { "ar": "الريش الجميل ليس كافياً ليصنع طائراً جميلاً", "en": "Beautiful feathers alone do not make a beautiful bird." },
-  { "ar": "يسخر من الجروح كل من لا يعرف الألم", "en": "He who knows no pain mocks the wounds of others." },
-  { "ar": "إذا كان لديك رغيفان فكُل أحدهما واشترِ بالآخر زهوراً", "en": "If you have two loaves of bread, eat one and buy flowers with the other." },
-  { "ar": "اختر كلامك قبل أن تتحدث فالكلمات كالثمار تحتاج لوقت كافٍ حتى تنضج", "en": "Choose your words before you speak — words, like fruit, need time to ripen." },
-  { "ar": "كن على حذر من الكريم إذا أهنته ومن اللئيم إذا أكرمته ومن العاقل إذا أحرجته", "en": "Beware the generous if you insult him, the vile if you honor him, and the wise if you embarrass him." },
-  { "ar": "من السهل أن يحترمك الناس ولكن من الصعب أن تحترم نفسك", "en": "It is easy for people to respect you, but hard to respect yourself." },
-  { "ar": "إذا استشارك عدوك فقدّم له النصيحة لأنه بالاستشارة قد خرج من معاداتك إلى موالاتك", "en": "If your enemy seeks your counsel, advise him — for by asking, he has moved from enmity to alliance." },
-  { "ar": "الوقت كالسيف إن لم تقطعه قطعك", "en": "Time is like a sword — if you don't cut it, it cuts you." },
-  { "ar": "من طلب العُلا سهر الليالي", "en": "He who seeks greatness stays up through the nights." },
-  { "ar": "في التأنّي السلامة وفي العجلة الندامة", "en": "In patience there is safety, and in haste there is regret." },
-  { "ar": "على قدر أهل العزم تأتي العزائم", "en": "Great resolve comes to those of great determination." },
-  { "ar": "من جدّ وجد", "en": "He who strives, finds." },
-  { "ar": "العلم نور", "en": "Knowledge is light." },
-  { "ar": "الصبر مفتاح الفرج", "en": "Patience is the key to relief." },
-  { "ar": "من سار على الدرب وصل", "en": "He who walks the path, arrives." }
+ {
+  "ar": "على قدر أهل العزم تأتي العزائم\nوتأتي على قدر الكرام المكارم",
+  "en": "Resolve comes in the measure of the resolute, and noble deeds in the measure of the noble.",
+  "by": "Al-Mutanabbi (915–965)"
+ },
+ {
+  "ar": "إذا غامرت في شرف مروم\nفلا تقنع بما دون النجوم",
+  "en": "If you venture after a glory worth seeking, settle for nothing short of the stars.",
+  "by": "Al-Mutanabbi (915–965)"
+ },
+ {
+  "ar": "ما كل ما يتمنى المرء يدركه\nتجري الرياح بما لا تشتهي السفن",
+  "en": "Not all that a man wishes for does he attain; the winds blow as the ships would not have them.",
+  "by": "Al-Mutanabbi (915–965)"
+ },
+ {
+  "ar": "وإذا كانت النفوس كبارا\nتعبت في مرادها الأجسام",
+  "en": "When souls are great, bodies wear themselves out in pursuit of what they desire.",
+  "by": "Al-Mutanabbi (915–965)"
+ },
+ {
+  "ar": "أعز مكان في الدنى سرج سابح\nوخير جليس في الزمان كتاب",
+  "en": "The dearest place in the world is the saddle of a swift horse, and the best companion of all time is a book.",
+  "by": "Al-Mutanabbi (915–965)"
+ },
+ {
+  "ar": "ذو العقل يشقى في النعيم بعقله\nوأخو الجهالة في الشقاوة ينعم",
+  "en": "The thinking man suffers amid comfort because of his mind, while the ignorant one is at ease in his misery.",
+  "by": "Al-Mutanabbi (915–965)"
+ },
+ {
+  "ar": "الرأي قبل شجاعة الشجعان\nهو أول وهي المحل الثاني",
+  "en": "Judgment comes before the courage of the brave; it holds first place, and courage the second.",
+  "by": "Al-Mutanabbi (915–965)"
+ },
+ {
+  "ar": "ولم أر في عيوب الناس شيئا\nكنقص القادرين على التمام",
+  "en": "Among people's faults I have seen none like falling short when one is able to finish.",
+  "by": "Al-Mutanabbi (915–965)"
+ },
+ {
+  "ar": "ومن يك ذا فم مر مريض\nيجد مرا به الماء الزلالا",
+  "en": "He whose mouth is bitter with sickness finds even the sweetest water bitter.",
+  "by": "Al-Mutanabbi (915–965)"
+ },
+ {
+  "ar": "لا خيل عندك تهديها ولا مال\nفليسعد النطق إن لم تسعد الحال",
+  "en": "You have neither horses nor wealth to give, so let your words be generous if your means are not.",
+  "by": "Al-Mutanabbi (915–965)"
+ },
+ {
+  "ar": "إذا الشعب يوما أراد الحياة\nفلا بد أن يستجيب القدر",
+  "en": "If one day a people wills to live, then fate must answer.",
+  "by": "Abu al-Qasim al-Shabbi (1909–1934)"
+ },
+ {
+  "ar": "ومن لا يحب صعود الجبال\nيعش أبد الدهر بين الحفر",
+  "en": "He who does not love climbing mountains will live forever among the hollows.",
+  "by": "Abu al-Qasim al-Shabbi (1909–1934)"
+ },
+ {
+  "ar": "نقل فؤادك حيث شئت من الهوى\nما الحب إلا للحبيب الأول",
+  "en": "Let your heart wander wherever it likes in love; love belongs only to the first beloved.",
+  "by": "Abu Tammam (d. 845)"
+ },
+ {
+  "ar": "وإذا أراد الله نشر فضيلة\nطويت أتاح لها لسان حسود",
+  "en": "When God wills a hidden virtue to be known, He grants it the tongue of an envier.",
+  "by": "Abu Tammam (d. 845)"
+ },
+ {
+  "ar": "دع الأيام تفعل ما تشاء\nوطب نفسا إذا حكم القضاء",
+  "en": "Let the days do as they please, and be at peace when fate has ruled.",
+  "by": "Attributed to Imam al-Shafi'i (767–820)"
+ },
+ {
+  "ar": "سافر تجد عوضا عمن تفارقه\nوانصب فإن لذيذ العيش في النصب",
+  "en": "Travel, and you will find others in place of those you leave; and toil, for the sweetness of life is in toil.",
+  "by": "Attributed to Imam al-Shafi'i (767–820)"
+ },
+ {
+  "ar": "إني رأيت وقوف الماء يفسده\nإن ساح طاب وإن لم يجر لم يطب",
+  "en": "I have seen that standing still spoils water: when it flows it is sweet, and when it does not, it is not.",
+  "by": "Attributed to Imam al-Shafi'i (767–820)"
+ },
+ {
+  "ar": "بقدر الكد تكتسب المعالي\nومن طلب العلا سهر الليالي",
+  "en": "Heights are earned in the measure of the effort, and whoever seeks them keeps awake through the nights.",
+  "by": "Attributed to Imam al-Shafi'i (767–820)"
+ },
+ {
+  "ar": "تعلم فليس المرء يولد عالما\nوليس أخو علم كمن هو جاهل",
+  "en": "Learn, for no one is born a scholar, and the one who knows is not like the one who does not.",
+  "by": "Attributed to Imam al-Shafi'i (767–820)"
+ },
+ {
+  "ar": "نعيب زماننا والعيب فينا\nوما لزماننا عيب سوانا",
+  "en": "We blame our times, yet the fault is in us; our times have no fault but ourselves.",
+  "by": "Attributed to Imam al-Shafi'i (767–820)"
+ },
+ {
+  "ar": "ومهما تكن عند امرئ من خليقة\nوإن خالها تخفى على الناس تعلم",
+  "en": "Whatever trait a man carries, though he thinks it hidden from people, will come to be known.",
+  "by": "Zuhayr ibn Abi Sulma (6th century)"
+ },
+ {
+  "ar": "لسان الفتى نصف ونصف فؤاده\nفلم يبق إلا صورة اللحم والدم",
+  "en": "A man is half his tongue and half his heart; what remains is only a shape of flesh and blood.",
+  "by": "Zuhayr ibn Abi Sulma (6th century)"
+ },
+ {
+  "ar": "ستبدي لك الأيام ما كنت جاهلا\nويأتيك بالأخبار من لم تزود",
+  "en": "The days will show you what you did not know, and news will reach you from one you never sent for it.",
+  "by": "Tarafa ibn al-Abd (6th century)"
+ },
+ {
+  "ar": "خفف الوطء ما أظن أديم الأرض\nإلا من هذه الأجساد",
+  "en": "Tread lightly, for I think the surface of this earth is made of nothing but these bodies.",
+  "by": "Abu al-Ala al-Ma'arri (973–1057)"
+ },
+ {
+  "ar": "وإني وإن كنت الأخير زمانه\nلآت بما لم تستطعه الأوائل",
+  "en": "Though I have come last in time, I will bring what those before me could not.",
+  "by": "Abu al-Ala al-Ma'arri (973–1057)"
+ },
+ {
+  "ar": "سيذكرني قومي إذا جد جدهم\nوفي الليلة الظلماء يفتقد البدر",
+  "en": "My people will remember me when matters turn grave; it is on the darkest night that the full moon is missed.",
+  "by": "Abu Firas al-Hamdani (932–968)"
+ },
+ {
+  "ar": "وإنما الأمم الأخلاق ما بقيت\nفإن هم ذهبت أخلاقهم ذهبوا",
+  "en": "Nations are their morals, for as long as those last; when their morals are gone, so are they.",
+  "by": "Ahmad Shawqi (1868–1932)"
+ },
+ {
+  "ar": "قم للمعلم وفه التبجيلا\nكاد المعلم أن يكون رسولا",
+  "en": "Rise for the teacher and give him his full honor; the teacher is almost a messenger.",
+  "by": "Ahmad Shawqi (1868–1932)"
+ },
+ {
+  "ar": "قف دون رأيك في الحياة مجاهدا\nإن الحياة عقيدة وجهاد",
+  "en": "Stand by your conviction in life and strive for it; life is belief and struggle.",
+  "by": "Ahmad Shawqi (1868–1932)"
+ },
+ {
+  "ar": "دقات قلب المرء قائلة له\nإن الحياة دقائق وثواني",
+  "en": "A man's heartbeats tell him that life is minutes and seconds.",
+  "by": "Ahmad Shawqi (1868–1932)"
+ },
+ {
+  "ar": "الأم مدرسة إذا أعددتها\nأعددت شعبا طيب الأعراق",
+  "en": "A mother is a school; prepare her well and you have prepared a people of good character.",
+  "by": "Hafez Ibrahim (1872–1932)"
+ },
+ {
+  "ar": "أيهذا الشاكي وما بك داء\nكن جميلا تر الوجود جميلا",
+  "en": "You who complain though nothing ails you: be beautiful, and you will see the world as beautiful.",
+  "by": "Elia Abu Madi (1890–1957)"
+ },
+ {
+  "ar": "قال السماء كئيبة وتجهما\nقلت ابتسم يكفي التجهم في السما",
+  "en": "He said the sky is gloomy, and frowned. I said: smile, the frowning in the sky is enough.",
+  "by": "Elia Abu Madi (1890–1957)"
+ },
+ {
+  "ar": "على هذه الأرض ما يستحق الحياة",
+  "en": "On this earth there is what makes life worth living.",
+  "by": "Mahmoud Darwish (1941–2008)"
+ },
+ {
+  "ar": "ويل لأمة تلبس مما لا تنسج\nوتأكل مما لا تزرع",
+  "en": "Pity the nation that wears what it does not weave and eats what it does not grow.",
+  "by": "Gibran Khalil Gibran (1883–1931)"
+ },
+ {
+  "ar": "إذا كنت في كل الأمور معاتبا\nصديقك لم تلق الذي لا تعاتبه",
+  "en": "If you reproach your friend over every matter, you will find no one left whom you do not reproach.",
+  "by": "Bashshar ibn Burd (d. 783)"
+ },
+ {
+  "ar": "أعلل النفس بالآمال أرقبها\nما أضيق العيش لولا فسحة الأمل",
+  "en": "I soothe my soul with hopes I watch for; how narrow life would be without the open space of hope.",
+  "by": "Al-Tughra'i (1061–1121)"
+ },
+ {
+  "ar": "لا تسقني ماء الحياة بذلة\nبل فاسقني بالعز كأس الحنظل",
+  "en": "Do not give me the water of life with humiliation; give me instead, with honor, a cup of bitter gourd.",
+  "by": "Antarah ibn Shaddad (6th century)"
+ },
+ {
+  "ar": "لكل شيء إذا ما تم نقصان\nفلا يغر بطيب العيش إنسان",
+  "en": "Everything, once complete, begins to wane; so let no one be deceived by the sweetness of life.",
+  "by": "Abu al-Baqa al-Rundi (1204–1285)"
+ },
+ {
+  "ar": "لا تنه عن خلق وتأتي مثله\nعار عليك إذا فعلت عظيم",
+  "en": "Do not forbid a habit and then practice it yourself; great is your shame if you do.",
+  "by": "Attributed to Abu al-Aswad al-Du'ali (d. 688)"
+ },
+ {
+  "ar": "من يفعل الخير لا يعدم جوازيه\nلا يذهب العرف بين الله والناس",
+  "en": "Whoever does good will not go without its reward; kindness is never lost between God and people.",
+  "by": "Al-Hutay'a (7th century)"
+ },
+ {
+  "ar": "أمر على الديار ديار ليلى\nأقبل ذا الجدار وذا الجدارا",
+  "en": "I pass by the dwellings, the dwellings of Layla, and kiss this wall and that wall.",
+  "by": "Attributed to Qays ibn al-Mulawwah (7th century)"
+ },
+ {
+  "ar": "قيمة كل امرئ ما يحسنه",
+  "en": "The worth of every person is in what they do well.",
+  "by": "Ali ibn Abi Talib, Nahj al-Balagha"
+ },
+ {
+  "ar": "الناس أعداء ما جهلوا",
+  "en": "People are enemies of what they do not know.",
+  "by": "Ali ibn Abi Talib, Nahj al-Balagha"
+ },
+ {
+  "ar": "من جد وجد",
+  "en": "He who strives, finds.",
+  "by": "Arabic proverb"
+ },
+ {
+  "ar": "خير الكلام ما قل ودل",
+  "en": "The best speech is brief and to the point.",
+  "by": "Arabic proverb"
+ },
+ {
+  "ar": "العلم في الصغر كالنقش على الحجر",
+  "en": "Learning in youth is like carving in stone.",
+  "by": "Arabic proverb"
+ },
+ {
+  "ar": "الوقت كالسيف إن لم تقطعه قطعك",
+  "en": "Time is like a sword: if you do not cut it, it cuts you.",
+  "by": "Arabic proverb"
+ },
+ {
+  "ar": "رب أخ لك لم تلده أمك",
+  "en": "Many a brother of yours was not born to your mother.",
+  "by": "Arabic proverb"
+ },
+ {
+  "ar": "لكل جواد كبوة",
+  "en": "Every fine horse stumbles.",
+  "by": "Arabic proverb"
+ },
+ {
+  "ar": "إن غدا لناظره قريب",
+  "en": "Tomorrow is near for the one who waits for it.",
+  "by": "Arabic proverb"
+ },
+ {
+  "ar": "ليس الخبر كالمعاينة",
+  "en": "Hearing of a thing is not like seeing it.",
+  "by": "Arabic proverb"
+ }
 ]
